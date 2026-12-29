@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brushworuld: walk into a painting</title>
+<meta name="description" content="Twelve paintings by Van Gogh, Leonardo and Munch that you can walk into. Free and open source. Watch the film and a short video of each world.">
+<meta name="theme-color" content="#17332d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Brushworuld: walk into a painting">
+<meta property="og:description" content="Experience the world as they experienced it. Twelve paintings you can walk into, free and open source.">
+<meta property="og:url" content="https://fourbit-physicist.github.io/Brushworuld/">
+<meta property="og:image" content="https://fourbit-physicist.github.io/Brushworuld/film.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23233f8c'/%3E%3Cpath d='M16 16c0-2 3-2 3 1s-5 4-7 1 0-9 5-9 9 5 7 10-9 7-13 4' fill='none' stroke='%23f4dc7a' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+:root { --wall: #17332d; --rail: #0f2521; --ink: #f3ecda; --soft: #b9c7b8; --brass: #e3bd62; --line: #35564d;
+  --serif: Baskerville, "Baskerville Old Face", "Libre Baskerville", "Palatino Linotype", Palatino, Georgia, serif; }
+* { box-sizing: border-box; }
+html { color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--wall); color: var(--ink); font: 1.125rem/1.5 var(--serif); }
+a { color: var(--brass); text-underline-offset: .2em; }
+a:hover { color: var(--ink); }
+:focus-visible { outline: 3px solid var(--brass); outline-offset: 4px; }
+.wrap { width: min(100% - 2.5rem, 78rem); margin-inline: auto; }
+.frame { position: relative; }
+video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0b1512; box-shadow: 0 1.1rem 2.2rem -1rem rgb(0 0 0 / .75); }
+.play { position: absolute; inset: 0; width: 100%; border: 0; padding: 0; background: none; cursor: pointer; }
+.play::before { content: ""; position: absolute; left: 1rem; bottom: 1rem; width: 3.25rem; height: 3.25rem; border-radius: 50%; background: rgb(15 37 33 / .82); transition: background .2s; }
+.play::after { content: ""; position: absolute; left: 2.3rem; bottom: 1.95rem; border: solid transparent; border-width: .68rem 0 .68rem 1.1rem; border-left-color: var(--ink); transition: border-color .2s; }
+.play:hover::before { background: var(--brass); }
+.play:hover::after { border-left-color: #1b2a20; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { font-weight: 400; text-wrap: balance; }
+header { padding: clamp(2.5rem, 7vw, 5rem) 0 clamp(1.75rem, 4vw, 3rem); display: grid; gap: 1.25rem 4rem; align-items: end; }
+h1 { font-size: clamp(3rem, 11vw, 7rem); line-height: .95; letter-spacing: -.02em; }
+.say { font-size: clamp(1.3rem, 3vw, 1.7rem); font-style: italic; margin-top: .9rem; }
+.about { max-width: 34rem; color: var(--soft); }
+.go { display: inline-block; margin-top: 1rem; padding: .7rem 1.3rem; background: var(--brass); color: #1b2a20; text-decoration: none; border-radius: 2px; }
+.go:hover { background: var(--ink); color: #1b2a20; }
+.under { margin-top: 1rem; color: var(--soft); }
+section { padding-top: clamp(3.5rem, 8vw, 6rem); }
+h2 { font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.1; padding-bottom: 1rem; border-bottom: 1px solid var(--line); margin-bottom: clamp(1.75rem, 4vw, 2.75rem); }
+h3 { font-size: 1.45rem; line-height: 1.2; }
+.grid { display: grid; gap: 3rem 2.25rem; }
+.label { padding-top: 1.1rem; }
+.label p { margin-top: .45rem; }
+.who { font-style: italic; }
+.where { color: var(--soft); font-size: 1rem; }
+.feature { display: grid; gap: 1.5rem 2.5rem; align-items: center; margin-bottom: clamp(3rem, 6vw, 4.5rem); }
+.feature .label { padding: 0; }
+.feature h3 { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+footer { margin-top: clamp(4rem, 9vw, 7rem); background: var(--rail); color: var(--soft); padding: 3rem 0 4rem; }
+footer .wrap { display: grid; gap: 2rem 3rem; }
+footer h2 { font-size: 1.45rem; border: 0; padding: 0; margin: 0 0 .5rem; color: var(--ink); }
+@media (min-width: 42rem) { .grid { grid-template-columns: 1fr 1fr; } footer .wrap { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 60rem) {
+  header { grid-template-columns: 1.25fr 1fr; }
+  .three { grid-template-columns: repeat(3, 1fr); }
+  .feature { grid-template-columns: 2.1fr 1fr; }
+  .last { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.25rem; }
+  .last > :first-child { grid-column: span 2; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Brushworuld</h1>
+    <p class="say">Experience the world as they experienced it</p>
+  </div>
+  <div class="about">
+    <p>Twelve paintings you can walk into, on a computer or in virtual reality. The brushstrokes are the ground, and the animals answer when you touch them. It is free and open source.</p>
+    <a class="go" href="https://github.com/fourbit-physicist/Brushworuld">Get it on GitHub</a>
+  </div>
+</header>
+<main>
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="film.jpg" src="film.mp4" aria-label="The Brushworuld film, video with sound"></video></div>
+  <p class="under">The film: all twelve worlds in two and a half minutes. It is best with sound.</p>
+
+  <section aria-labelledby="vg">
+    <h2 id="vg">Vincent van Gogh</h2>
+    <article class="feature" id="rhone-boat">
+      <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/rhone-boat.jpg" src="clips/rhone-boat.mp4" aria-label="Out on the Rhône, video with sound"></video></div>
+      <div class="label">
+        <h3>Out on the Rhône</h3>
+        <p class="who">Starry Night Over the Rhône, Vincent van Gogh, 1888</p>
+        <p>Walk past the couple on the bank and over the plank. The boat takes you out to the middle of the water, and the stars are above you and around you.</p>
+        <p class="where">The painting: Musée d’Orsay, Paris</p>
+      </div>
+    </article>
+    <div class="grid three">
+<article class="hang" id="starry-night">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/starry-night.jpg" src="clips/starry-night.mp4" aria-label="The Starry Night, video with sound"></video></div>
+  <div class="label">
+    <h3>The Starry Night</h3>
+    <p class="who">Vincent van Gogh, 1889</p>
+    <p>The wind goes through the grass, and a black cat sits in it.</p>
+    <p class="where">The painting: The Museum of Modern Art, New York</p>
+  </div>
+</article>
+<article class="hang" id="cafe-terrace">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/cafe-terrace.jpg" src="clips/cafe-terrace.mp4" aria-label="Café Terrace at Night, video with sound"></video></div>
+  <div class="label">
+    <h3>Café Terrace at Night</h3>
+    <p class="who">Vincent van Gogh, 1888</p>
+    <p>A dog on the cobbles, a horse in the lane, and the stars over the street.</p>
+    <p class="where">The painting: Kröller-Müller Museum, Otterlo</p>
+  </div>
+</article>
+<article class="hang" id="rhone">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/rhone.jpg" src="clips/rhone.mp4" aria-label="Starry Night Over the Rhône, video with sound"></video></div>
+  <div class="label">
+    <h3>Starry Night Over the Rhône</h3>
+    <p class="who">Vincent van Gogh, 1888</p>
+    <p>Gaslight on the water, a heron at its edge, and the Great Bear above.</p>
+    <p class="where">The painting: Musée d’Orsay, Paris</p>
+  </div>
+</article>
+<article class="hang" id="yellow-house">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/yellow-house.jpg" src="clips/yellow-house.mp4" aria-label="The Yellow House, video with sound"></video></div>
+  <div class="label">
+    <h3>The Yellow House</h3>
+    <p class="who">Vincent van Gogh, 1888</p>
+    <p>Hens in the square, a horse, and The Bedroom upstairs.</p>
+    <p class="where">The painting: Van Gogh Museum, Amsterdam</p>
+  </div>
+</article>
+<article class="hang" id="night-cafe">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/night-cafe.jpg" src="clips/night-cafe.mp4" aria-label="The Night Café, video with sound"></video></div>
+  <div class="label">
+    <h3>The Night Café</h3>
+    <p class="who">Vincent van Gogh, 1888</p>
+    <p>Sleepers at the tables, the landlord by the billiard table, and a mouse.</p>
+    <p class="where">The painting: Yale University Art Gallery, New Haven</p>
+  </div>
+</article>
+<article class="hang" id="night-road">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/night-road.jpg" src="clips/night-road.mp4" aria-label="Road with Cypress and Star, video with sound"></video></div>
+  <div class="label">
+    <h3>Road with Cypress and Star</h3>
+    <p class="who">Vincent van Gogh, 1890</p>
+    <p>A cart comes down the road, and an owl watches it.</p>
+    <p class="where">The painting: Kröller-Müller Museum, Otterlo</p>
+  </div>
+</article>
+<article class="hang" id="rising-sun">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/rising-sun.jpg" src="clips/rising-sun.mp4" aria-label="Enclosed Wheat Field with Rising Sun, video with sound"></video></div>
+  <div class="label">
+    <h3>Enclosed Wheat Field with Rising Sun</h3>
+    <p class="who">Vincent van Gogh, 1889</p>
+    <p>A gust over the wheat, poppies, and a hare that has just woken.</p>
+    <p class="where">The painting: Kröller-Müller Museum, Otterlo</p>
+  </div>
+</article>
+<article class="hang" id="poets-garden">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/poets-garden.jpg" src="clips/poets-garden.mp4" aria-label="The Poet’s Garden, video with sound"></video></div>
+  <div class="label">
+    <h3>The Poet’s Garden</h3>
+    <p class="who">Vincent van Gogh, 1888</p>
+    <p>A hedgehog in the grass, a dove, and the willow moving.</p>
+    <p class="where">The painting: Art Institute of Chicago</p>
+  </div>
+</article>
+<article class="hang" id="olive-trees">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/olive-trees.jpg" src="clips/olive-trees.mp4" aria-label="Olive Trees, video with sound"></video></div>
+  <div class="label">
+    <h3>Olive Trees</h3>
+    <p class="who">Vincent van Gogh, 1889</p>
+    <p>A goat under the trees, and light through the leaves.</p>
+    <p class="where">The painting: National Galleries of Scotland, Edinburgh</p>
+  </div>
+</article>
+    </div>
+  </section>
+
+  <div class="last">
+  <section aria-labelledby="lv">
+    <h2 id="lv">Leonardo da Vinci</h2>
+    <div class="grid">
+<article class="hang" id="mona-lisa">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/mona-lisa.jpg" src="clips/mona-lisa.mp4" aria-label="Mona Lisa, video with sound"></video></div>
+  <div class="label">
+    <h3>Mona Lisa</h3>
+    <p class="who">Leonardo da Vinci, about 1503 to 1519</p>
+    <p>She has company: a lute, a small dog, and Leonardo himself.</p>
+    <p class="where">The painting: Musée du Louvre, Paris</p>
+  </div>
+</article>
+<article class="hang" id="first-landscape">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/first-landscape.jpg" src="clips/first-landscape.mp4" aria-label="His first landscape, video with sound"></video></div>
+  <div class="label">
+    <h3>His first landscape</h3>
+    <p class="who">Leonardo da Vinci, 1473</p>
+    <p>A pen drawing that fills with color, from the waterfall outward.</p>
+    <p class="where">The drawing: Gallerie degli Uffizi, Florence</p>
+  </div>
+</article>
+    </div>
+  </section>
+  <section aria-labelledby="mu">
+    <h2 id="mu">Edvard Munch</h2>
+<article class="hang" id="the-scream">
+  <div class="frame"><video controls playsinline preload="none" width="1280" height="720" poster="clips/the-scream.jpg" src="clips/the-scream.mp4" aria-label="The Scream, video with sound"></video></div>
+  <div class="label">
+    <h3>The Scream</h3>
+    <p class="who">Edvard Munch, 1893</p>
+    <p>The figure, the two friends walking on, and the sky.</p>
+    <p class="where">The painting: National Museum, Oslo</p>
+  </div>
+</article>
+  </section>
+  </div>
+</main>
+</div>
+<footer>
+  <div class="wrap">
+    <div><h2>Walk in yourself</h2><p>The project opens in Unity, which is a free download. The <a href="https://github.com/fourbit-physicist/Brushworuld#open-it">steps are on GitHub</a>, for a computer and for a headset.</p></div>
+    <div><h2>Use it</h2><p>The code is under the <a href="https://github.com/fourbit-physicist/Brushworuld/blob/main/LICENSE">MIT license</a>. The art and sounds made for it are under <a href="https://github.com/fourbit-physicist/Brushworuld/blob/main/LICENSE-ART.txt">CC BY 4.0</a>.</p></div>
+    <div><h2>Credits</h2><p>The paintings are in the public domain. The Yellow House and The Bedroom hang in the Van Gogh Museum, Amsterdam. Music and sounds are made from CC0 recordings. <a href="https://github.com/fourbit-physicist/Brushworuld/blob/main/CREDITS.md">Every source is listed here</a>.</p></div>
+  </div>
+</footer>
+<script>
+// Until it is played, a video shows only its picture and one button. Without this script the browser's own controls stay.
+document.querySelectorAll(".frame").forEach(function (frame) {
+  var video = frame.firstElementChild, button = document.createElement("button");
+  video.controls = false;
+  button.className = "play";
+  button.type = "button";
+  button.setAttribute("aria-label", "Play " + video.getAttribute("aria-label"));
+  button.onclick = function () { video.controls = true; button.remove(); video.focus(); video.play(); };
+  frame.append(button);
+});
+// One video at a time: starting one pauses the others.
+document.addEventListener("play", function (now) {
+  document.querySelectorAll("video").forEach(function (v) { if (v !== now.target) v.pause(); });
+}, true);
+</script>
+</body>
+</html>

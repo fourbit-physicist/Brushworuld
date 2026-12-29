@@ -18,14 +18,15 @@ Two things to try first:
 
 ## See it
 
-Thirty seconds in each world, with sound. Click a picture to open its video.
+[The film](docs/film.mp4) goes through all twelve worlds in two and a half minutes. Below are thirty seconds in each, with sound:
+click a picture to open its video.
 
-| [![Out on the Rhône](clips/rhone-boat.jpg)](clips/rhone-boat.mp4)<br>Out on the Rhône | [![The Starry Night](clips/starry-night.jpg)](clips/starry-night.mp4)<br>The Starry Night | [![Café Terrace at Night](clips/cafe-terrace.jpg)](clips/cafe-terrace.mp4)<br>Café Terrace at Night |
+| [![Out on the Rhône](docs/clips/rhone-boat.jpg)](docs/clips/rhone-boat.mp4)<br>Out on the Rhône | [![The Starry Night](docs/clips/starry-night.jpg)](docs/clips/starry-night.mp4)<br>The Starry Night | [![Café Terrace at Night](docs/clips/cafe-terrace.jpg)](docs/clips/cafe-terrace.mp4)<br>Café Terrace at Night |
 | :---: | :---: | :---: |
-| [![Starry Night Over the Rhône](clips/rhone.jpg)](clips/rhone.mp4)<br>Starry Night Over the Rhône | [![The Yellow House](clips/yellow-house.jpg)](clips/yellow-house.mp4)<br>The Yellow House | [![The Night Café](clips/night-cafe.jpg)](clips/night-cafe.mp4)<br>The Night Café |
-| [![Road with Cypress and Star](clips/night-road.jpg)](clips/night-road.mp4)<br>Road with Cypress and Star | [![Enclosed Wheat Field with Rising Sun](clips/rising-sun.jpg)](clips/rising-sun.mp4)<br>Enclosed Wheat Field with Rising Sun | [![The Poet's Garden](clips/poets-garden.jpg)](clips/poets-garden.mp4)<br>The Poet's Garden |
-| [![The Olive Trees](clips/olive-trees.jpg)](clips/olive-trees.mp4)<br>The Olive Trees | [![Mona Lisa](clips/mona-lisa.jpg)](clips/mona-lisa.mp4)<br>Mona Lisa | [![Leonardo's first landscape](clips/first-landscape.jpg)](clips/first-landscape.mp4)<br>Leonardo's first landscape |
-| [![The Scream](clips/the-scream.jpg)](clips/the-scream.mp4)<br>The Scream |  |  |
+| [![Starry Night Over the Rhône](docs/clips/rhone.jpg)](docs/clips/rhone.mp4)<br>Starry Night Over the Rhône | [![The Yellow House](docs/clips/yellow-house.jpg)](docs/clips/yellow-house.mp4)<br>The Yellow House | [![The Night Café](docs/clips/night-cafe.jpg)](docs/clips/night-cafe.mp4)<br>The Night Café |
+| [![Road with Cypress and Star](docs/clips/night-road.jpg)](docs/clips/night-road.mp4)<br>Road with Cypress and Star | [![Enclosed Wheat Field with Rising Sun](docs/clips/rising-sun.jpg)](docs/clips/rising-sun.mp4)<br>Enclosed Wheat Field with Rising Sun | [![The Poet's Garden](docs/clips/poets-garden.jpg)](docs/clips/poets-garden.mp4)<br>The Poet's Garden |
+| [![The Olive Trees](docs/clips/olive-trees.jpg)](docs/clips/olive-trees.mp4)<br>The Olive Trees | [![Mona Lisa](docs/clips/mona-lisa.jpg)](docs/clips/mona-lisa.mp4)<br>Mona Lisa | [![Leonardo's first landscape](docs/clips/first-landscape.jpg)](docs/clips/first-landscape.mp4)<br>Leonardo's first landscape |
+| [![The Scream](docs/clips/the-scream.jpg)](docs/clips/the-scream.mp4)<br>The Scream |  |  |
 
 ## Open it
 
@@ -51,7 +52,7 @@ A built copy takes a flag: `-painting starry-night` starts inside that painting,
   open a world with `new ArtPlace(ArtLibrary.Scene("starry-night"))`. The land asks for a host by the small contract in
   `unity/Assets/Lucid/Wonder/`; `Gallery/Journey.cs` is one.
 - `unity/Assets/Gallery/`: the room, the mouse and keyboard, and the headset.
-- `clips/`: the short videos above. The project doesn't need them, so you can delete the folder.
+- `docs/`: the gallery page with the film and the short videos. The project doesn't need it, so you can delete the folder.
 - `tests/`: `python3 -m unittest discover -s tests` needs nothing but Python.
 - `GalleryEditor.Trial.Go`, run with Unity's `-batchmode -executeMethod`, plays a whole visit by itself: it walks the room, opens
   every painting, checks each step and leaves pictures in `unity/Build/Trial`.

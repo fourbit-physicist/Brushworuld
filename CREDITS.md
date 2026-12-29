@@ -79,7 +79,7 @@ All CC0: free for any use. The names are here because the people who recorded th
 
 ## The short videos
 
-The videos in `clips/` were filmed inside the worlds here, with the recordings above. The one of The Yellow House shows that
+The film and the videos in `docs/` were filmed inside the worlds here, with the recordings above. The one of The Yellow House shows that
 painting and The Bedroom, both in the Van Gogh Museum, Amsterdam, so the note above goes for it too.
 
 The music under them was written for this project and is played with CC0 recordings: VSCO 2 Community Edition by Versilian
