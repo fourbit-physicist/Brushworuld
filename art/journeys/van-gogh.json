@@ -1,0 +1,351 @@
+{
+ "schema": "lucid.art-land/1",
+ "id": "van-gogh",
+ "title": "Van Gogh's world",
+ "status": "draft: sizes of built places are read from their builders, sizes of asked ones are proposals, and nobody has walked any of it",
+ "frame": "x east, y up, z north, in meters. The origin is where he stood before the Yellow House. `yaw` turns a place's own frame into the land's, in degrees from north toward east. `bounds` is [west, east, south, north] in the place's own frame, or `radius` around its origin. `doors` are the edges one walks out by, when that is not simply the side the road is on: where its middle is, which way it faces in degrees, and half its width, in the place's own frame. A find is a spot from another of his pictures, met on the way: smaller than a place, and always there.",
+ "places": [
+  {
+   "id": "yellow-house",
+   "title": "The Yellow House",
+   "hour": 17.0,
+   "scene": "built",
+   "at": [0, 0],
+   "yaw": 0,
+   "bounds": [-61, 21, -42.5, 113]
+  },
+  {
+   "id": "poets-garden",
+   "title": "The Poet's Garden",
+   "hour": 18.5,
+   "scene": "built",
+   "at": [-102, -60],
+   "yaw": 270,
+   "bounds": [-34, 34, -22, 46],
+   "doors": [[11.5, -4, 90, 4], [-11.5, -4, 270, 4]]
+  },
+  {
+   "id": "cafe-terrace",
+   "title": "Café Terrace at Night",
+   "hour": 21.0,
+   "scene": "built",
+   "at": [-330, -420],
+   "yaw": 0,
+   "bounds": [-24.5, 18, -76, 10]
+  },
+  {
+   "id": "night-cafe",
+   "title": "The Night Café",
+   "hour": 24.17,
+   "scene": "built",
+   "inside": "cafe-terrace",
+   "at": [-322.6, -427.05],
+   "yaw": 90,
+   "bounds": [-0.94, 4.63, -4.5, 10.4]
+  },
+  {
+   "id": "rhone",
+   "title": "Starry Night Over the Rhône",
+   "hour": 25.5,
+   "scene": "built",
+   "at": [-260, 110],
+   "yaw": 240,
+   "bounds": [-21, 26, -11, 52]
+  },
+  {
+   "id": "night-road",
+   "title": "Road with Cypress and Star",
+   "hour": 27.0,
+   "scene": "built",
+   "at": [780, 60],
+   "yaw": 70,
+   "bounds": [-20, 20, -34, 62]
+  },
+  {
+   "id": "starry-night",
+   "title": "The Starry Night",
+   "hour": 28.0,
+   "scene": "built",
+   "at": [1900, 420],
+   "yaw": 0,
+   "radius": 150
+  },
+  {
+   "id": "rising-sun",
+   "title": "Wheat Field with Rising Sun",
+   "hour": 29.0,
+   "scene": "built",
+   "at": [1692, -60],
+   "yaw": 90,
+   "bounds": [-50, 50, -12, 88],
+   "doors": [[4, 84, 0, 30]]
+  },
+  {
+   "id": "olive-trees",
+   "title": "The Olive Trees",
+   "hour": 33.0,
+   "scene": "built",
+   "at": [1980, -420],
+   "yaw": 180,
+   "bounds": [-30, 32, -26, 44],
+   "doors": [[17, 5, 90, 19], [-15, 5, 270, 19]]
+  }
+ ],
+ "ground": {
+  "climb": [
+   [700, 0],
+   [850, 3],
+   [1200, 12],
+   [1600, 6]
+  ],
+  "hill": {
+   "of": "starry-night",
+   "top": 24,
+   "drop": 18,
+   "until": 190
+  },
+  "mounds": [
+   {
+    "at": [740, 640],
+    "high": 42,
+    "wide": 300
+   },
+   {
+    "at": [1130, -60],
+    "high": 14,
+    "wide": 260
+   },
+   {
+    "at": [330, -60],
+    "high": 5,
+    "wide": 180
+   }
+  ]
+ },
+ "river": {
+  "of": "rhone",
+  "level": -3.6,
+  "bank": [
+   [190, -1500],
+   [220, -200],
+   [150, -60],
+   [80, -10],
+   [32, 1.6],
+   [-10, 1.6],
+   [-15.5, 4.6],
+   [-19, 12],
+   [-21.5, 30],
+   [-26.5, 57],
+   [-30, 85],
+   [-31, 115],
+   [-28, 150],
+   [-19, 210],
+   [-4, 268],
+   [27, 285],
+   [62, 262],
+   [142, 236],
+   [230, 170],
+   [300, 60],
+   [330, -150],
+   [310, -1500]
+  ]
+ },
+ "hills": {
+  "high": 150,
+  "wide": 390,
+  "crest": [
+   [2560, 1400],
+   [2570, 450],
+   [2510, -500],
+   [2030, -1250],
+   [1200, -1500],
+   [300, -1650]
+  ]
+ },
+ "roads": [
+  {
+   "id": "garden-path",
+   "points": [
+    [-61, -20],
+    [-72, -42],
+    [-80, -60]
+   ]
+  },
+  {
+   "id": "quay-road",
+   "points": [
+    [-61, 20],
+    [-150, 70],
+    [-248, 116]
+   ]
+  },
+  {
+   "id": "garden-to-quay",
+   "points": [
+    [-135, -35],
+    [-150, 20],
+    [-150, 70]
+   ]
+  },
+  {
+   "id": "town-street",
+   "points": [
+    [-148, -60],
+    [-220, -170],
+    [-320, -300],
+    [-342, -410]
+   ]
+  },
+  {
+   "id": "tomb-lane",
+   "points": [
+    [-320, -300],
+    [-200, -312],
+    [-90, -300]
+   ]
+  },
+  {
+   "id": "bridge-road",
+   "points": [
+    [-20, -42.5],
+    [-40, -170],
+    [-90, -300],
+    [-72, -480],
+    [-60, -560],
+    [-60, -600],
+    [-60, -660]
+   ]
+  },
+  {
+   "id": "east-road",
+   "points": [
+    [21, -7],
+    [180, -5],
+    [330, 30],
+    [560, 20],
+    [748, 48]
+   ]
+  },
+  {
+   "id": "vineyard-road",
+   "points": [
+    [330, 30],
+    [400, 180],
+    [440, 280],
+    [575, 385],
+    [710, 420]
+   ]
+  },
+  {
+   "id": "north-road",
+   "points": [
+    [710, 420],
+    [960, 440],
+    [1250, 320],
+    [1400, 230]
+   ]
+  },
+  {
+   "id": "long-road",
+   "points": [
+    [843, 68],
+    [1000, 110],
+    [1200, 170],
+    [1400, 230],
+    [1560, 220],
+    [1680, 260],
+    [1765, 360]
+   ]
+  },
+  {
+   "id": "asylum-road",
+   "points": [
+    [1560, 220],
+    [1600, 100],
+    [1650, 0],
+    [1668, -60]
+   ]
+  },
+  {
+   "id": "olive-road",
+   "points": [
+    [1668, -60],
+    [1660, -150],
+    [1780, -260],
+    [1980, -390]
+   ]
+  },
+  {
+   "id": "field-road",
+   "points": [
+    [1650, 0],
+    [1710, 6],
+    [1776, 4],
+    [1784, -20],
+    [1784, -64],
+    [1790, -160],
+    [1780, -260]
+   ]
+  },
+  {
+   "id": "ravine-path",
+   "points": [
+    [1780, -260],
+    [1860, -500],
+    [1950, -625]
+   ]
+  },
+  {
+   "id": "south-road",
+   "points": [
+    [1660, -150],
+    [1420, -250],
+    [1100, -420],
+    [820, -450],
+    [580, -470],
+    [330, -245],
+    [130, -310],
+    [-40, -170]
+   ]
+  }
+ ],
+ "carriage": {
+  "speed": 5.0,
+  "stops": {
+   "yellow-house": [21, -7],
+   "poets-garden": [-80, -60],
+   "cafe-terrace": [-342, -410],
+   "rhone": [-248, 116],
+   "night-road": [748, 48],
+   "starry-night": [1765, 360],
+   "rising-sun": [1784, -64],
+   "olive-trees": [1980, -390]
+  }
+ },
+ "finds": [
+    {"id": "langlois-bridge", "title": "The Langlois Bridge", "hour": 17.0, "at": [-60, -600], "radius": 30, "picture": "Van Gogh -Die Brücke von Langlois in Arles mit Wäscherinnen.jpeg"},
+    {"id": "alyscamps", "title": "Les Alyscamps", "hour": 18.8, "at": [-90, -300], "radius": 35, "picture": "Van Gogh - Les Alyscamps, fallende Blätter.jpeg"},
+    {"id": "pink-orchard", "title": "The Pink Orchard", "hour": 17.0, "at": [130, -350], "radius": 35, "picture": "Vincent van Gogh - De roze boomgaard - Google Art Project.jpg"},
+    {"id": "sower", "title": "The Sower", "hour": 18.3, "at": [330, -280], "radius": 35, "picture": "Sower at Sunset - Vincent Van Gogh.jpg"},
+    {"id": "harvest", "title": "The Harvest", "hour": 17.0, "at": [580, -520], "radius": 45, "picture": "Vincent van Gogh - De oogst - Google Art Project.jpg"},
+    {"id": "red-vineyard", "title": "The Red Vineyard", "hour": 18.5, "at": [440, 320], "radius": 35, "picture": "Vincent van Gogh - Red Vineyard at Arles (1888).jpg"},
+    {"id": "montmajour", "title": "Sunset at Montmajour", "hour": 18.4, "at": [740, 590], "radius": 60, "picture": "Sunset at Montmajour 1888 Van Gogh.jpg"},
+    {"id": "moonrise", "title": "Evening Landscape at Moonrise", "hour": 20.8, "at": [560, 95], "radius": 35, "picture": "Evening landscape at moonrise - Van Gogh.jpg"},
+    {"id": "twilight", "title": "Landscape at Twilight", "hour": 20.2, "at": [1130, 450], "radius": 35, "picture": "Landschap bij avondschemering - s0107V1962 - Van Gogh Museum.jpg"},
+    {"id": "white-house", "title": "The White House at Night", "hour": 22.0, "at": [1440, 320], "radius": 30, "picture": "Whitehousenight.jpg"},
+    {"id": "siesta", "title": "The Siesta", "hour": 31.0, "at": [1090, -470], "radius": 30, "picture": "Vincent van Gogh - The siesta (after Millet) - Google Art Project.jpg"},
+    {"id": "poppies", "title": "Field with Poppies", "hour": 30.5, "at": [1790, -440], "radius": 35, "picture": "Vincent van Gogh - Field with Poppies (June 1889).jpg"},
+    {"id": "plane-trees", "title": "The Large Plane Trees", "hour": 31.5, "at": [1590, -290], "radius": 25, "picture": "The Large Plane Trees (Road Menders at Saint-Rémy), by Vincent van Gogh, Cleveland Museum of Art, 1947.209.jpg"},
+    {"id": "wheat-cypresses", "title": "Wheat Field with Cypresses", "hour": 33.0, "at": [1420, -290], "radius": 40, "picture": "Wheat-Field-with-Cypresses-(1889)-Vincent-van-Gogh-Met.jpg"},
+    {"id": "ravine", "title": "The Ravine", "hour": 33.0, "at": [2000, -680], "radius": 35, "picture": "Ravine - Vincent Van Gogh.jpg"}
+  ],
+ "canal": {
+  "wide": 13,
+  "points": [
+   [-700, -640],
+   [-60, -600],
+   [260, -630],
+   [560, -760]
+  ]
+ }
+}

@@ -1,0 +1,320 @@
+{
+ "schema": "lucid.art-scene/1",
+ "id": "first-landscape",
+ "title": "Leonardo's first landscape",
+ "artist": "Leonardo da Vinci",
+ "painted": {
+  "date": "1473-08-05",
+  "certainty": "exact",
+  "source": "https://www.uffizi.it/en/news/diagnostic-campaign-first-landescape-leonardo-drawing-8p-opificio-pietre-dure",
+  "note": "He wrote the day on it himself: Saint Mary of the Snow, August 5, 1473."
+ },
+ "place": {
+  "name": "The hills of Montalbano near Vinci, perhaps",
+  "lat": 43.8,
+  "lon": 10.88,
+  "source": "https://www.latoscanadileonardo.it/en/leonardo-s-maps/windsor-castle-rl-12685/montalbano-eng-rlw12685.html",
+  "note": "Scholars do not agree on the spot, and some hold the view was made up from several. The world is built from the sheet, not from a map."
+ },
+ "moment": {
+  "date": "1473-08-05",
+  "local_time": "10:00",
+  "basis": "reconstructed",
+  "note": "The day is his. The hour is ours."
+ },
+ "painting": {
+  "holder": "Gallerie degli Uffizi, Florence",
+  "catalog": [
+   "8P"
+  ],
+  "size_cm": [
+   28.5,
+   19.0
+  ],
+  "image": null
+ },
+ "frame": "x to the right, y up, z into the drawing, in meters. The brink he looks over is at z = 0. A height is above whatever one stands on at that spot.",
+ "approach": "Every painting here is a world of its own to walk in. It begins as he left it, in ink on paper, and takes on the colors of the day. The colors are ours: the sheet has none.",
+ "layout": [
+  {
+   "key": "eye_height",
+   "value": 1.62,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "On the brink this puts the far edge of the plain level with the eye, as it is on the sheet."
+  },
+  {
+   "key": "reach",
+   "value": 2400.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "How far away a thing may be and still be pointed at."
+  }
+ ],
+ "not_yet": [
+  "How far away each thing is cannot be read from the sheet; the distances here are ours."
+ ],
+ "viewpoints": [
+  {
+   "id": "brink",
+   "title": "Where he sat",
+   "basis": "invented",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "start": true,
+   "note": "From here everything lies where the sheet has it."
+  },
+  {
+   "id": "way",
+   "title": "On the way down",
+   "basis": "invented",
+   "position": [
+    14.5,
+    0.0,
+    12.5
+   ],
+   "yaw": 330.0
+  },
+  {
+   "id": "pool",
+   "title": "By the pool",
+   "basis": "invented",
+   "position": [
+    -3.1,
+    0.0,
+    48.0
+   ],
+   "yaw": 55.0
+  },
+  {
+   "id": "behind",
+   "title": "Behind the water",
+   "basis": "invented",
+   "position": [
+    8.8,
+    0.0,
+    68.4
+   ],
+   "yaw": 180.0
+  },
+  {
+   "id": "brow",
+   "title": "Above the fall",
+   "basis": "invented",
+   "position": [
+    20.0,
+    0.0,
+    59.6
+   ],
+   "yaw": 290.0
+  }
+ ],
+ "elements": [
+  {
+   "id": "painting",
+   "title": "The drawing",
+   "basis": "documented",
+   "anchor": [
+    -3.4,
+    1.25,
+    -1.6
+   ],
+   "radius": 0.45
+  },
+  {
+   "id": "writing",
+   "title": "The writing in the sky",
+   "basis": "documented",
+   "anchor": [
+    -153.0,
+    66.0,
+    364.0
+   ],
+   "radius": 30.0
+  },
+  {
+   "id": "fall",
+   "title": "The falling water",
+   "basis": "documented",
+   "anchor": [
+    9.0,
+    8.0,
+    62.2
+   ],
+   "radius": 3.2
+  },
+  {
+   "id": "lines",
+   "title": "The lines",
+   "basis": "documented",
+   "anchor": [
+    -9.5,
+    2.4,
+    29.0
+   ],
+   "radius": 1.6
+  },
+  {
+   "id": "leonardo",
+   "title": "Leonardo",
+   "basis": "reconstructed",
+   "anchor": [
+    -1.75,
+    1.12,
+    0.35
+   ],
+   "radius": 0.35
+  },
+  {
+   "id": "sheet",
+   "title": "The sheet on his knee",
+   "basis": "reconstructed",
+   "anchor": [
+    -1.72,
+    0.7,
+    0.8
+   ],
+   "radius": 0.2
+  },
+  {
+   "id": "horse",
+   "title": "The horse",
+   "basis": "invented",
+   "anchor": [
+    5.6,
+    1.5,
+    -3.0
+   ],
+   "radius": 0.7,
+   "note": "Ours. A small horse is sketched on the back of the sheet."
+  },
+  {
+   "id": "kite",
+   "title": "The kite",
+   "basis": "invented",
+   "anchor": [
+    0.0,
+    24.0,
+    34.0
+   ],
+   "radius": 0.5,
+   "note": "Ours. It moves: the anchor is where its circle is."
+  },
+  {
+   "id": "castle",
+   "title": "The castle on the spur",
+   "basis": "documented",
+   "anchor": [
+    -92.0,
+    12.0,
+    206.0
+   ],
+   "radius": 9.0
+  },
+  {
+   "id": "plain",
+   "title": "The plain",
+   "basis": "documented",
+   "anchor": [
+    -60.0,
+    3.0,
+    560.0
+   ],
+   "radius": 26.0
+  },
+  {
+   "id": "stronghold",
+   "title": "The far stronghold",
+   "basis": "documented",
+   "anchor": [
+    -232.0,
+    16.0,
+    1480.0
+   ],
+   "radius": 34.0
+  },
+  {
+   "id": "mountains",
+   "title": "The mountains",
+   "basis": "documented",
+   "anchor": [
+    70.0,
+    160.0,
+    2300.0
+   ],
+   "radius": 90.0
+  },
+  {
+   "id": "rock",
+   "title": "The beds of rock",
+   "basis": "documented",
+   "anchor": [
+    2.0,
+    10.0,
+    63.0
+   ],
+   "radius": 2.4
+  },
+  {
+   "id": "trees",
+   "title": "The trees on the bank",
+   "basis": "documented",
+   "anchor": [
+    -6.6,
+    2.9,
+    13.4
+   ],
+   "radius": 1.3
+  },
+  {
+   "id": "pool",
+   "title": "The pool",
+   "basis": "documented",
+   "anchor": [
+    6.0,
+    1.7,
+    50.0
+   ],
+   "radius": 2.0
+  },
+  {
+   "id": "cavern",
+   "title": "Behind the water",
+   "basis": "invented",
+   "anchor": [
+    8.8,
+    2.6,
+    65.4
+   ],
+   "radius": 0.9,
+   "note": "The sheet shows no hollow. It is ours, and so are the shells in it."
+  },
+  {
+   "id": "shells",
+   "title": "Shells in the rock",
+   "basis": "invented",
+   "anchor": [
+    12.2,
+    1.5,
+    67.0
+   ],
+   "radius": 0.35
+  },
+  {
+   "id": "stones",
+   "title": "Stones to throw",
+   "basis": "invented",
+   "anchor": [
+    -2.0,
+    0.15,
+    49.6
+   ],
+   "radius": 0.3,
+   "note": "Ours."
+  }
+ ]
+}

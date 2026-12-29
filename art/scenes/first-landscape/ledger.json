@@ -1,0 +1,626 @@
+{
+ "schema": "lucid.art-ledger/1",
+ "scene": "first-landscape",
+ "note": "One row per asset this scene alone uses.",
+ "rows": [
+  {
+   "id": "generated-picture-first-landscape",
+   "path": "Generated/Resources/LucidArtGen/Materials/picture-first-landscape.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-writing",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-writing.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-water",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-water.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-turf",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-turf.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-plain",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-plain.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-rock",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-rock.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-shell",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-shell.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-bark",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-bark.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-crown",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-crown.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-leaf",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-leaf.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-grass",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-grass.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-straw",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-straw.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-wall",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-wall.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-tile",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-tile.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-dark",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-dark.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-horse",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-horse.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-hair",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-hair.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-door",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-door.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-iron",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-iron.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-muzzle",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-muzzle.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-window",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-window.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-lamplit",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-lamplit.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-linen",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-linen.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-skin",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-skin.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-eyewhite",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-eyewhite.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-iris",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-iris.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-ink",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-ink.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-doublet",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-doublet.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-hose",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-hose.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-kite",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-kite.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-pale",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-pale.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-fl-wood",
+   "path": "Generated/Resources/LucidArtGen/Materials/fl-wood.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "picture-first-landscape",
+   "path": "Pictures/first-landscape.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Leonardo da Vinci, 1473; photograph by Tangopaso",
+   "license": "public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paysage_de_la_vall%C3%A9e_de_l%27Arno,_Leonard_de_Vinci_(Uffizi,_inv._8_P).jpg",
+   "attribution": "Leonardo da Vinci, landscape, August 5, 1473. Gallerie degli Uffizi, Florence, 8P. Photograph by Tangopaso, by way of Wikimedia Commons; cropped here.",
+   "retrieved": "2026-12-24",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "picture-first-landscape-writing",
+   "path": "Pictures/first-landscape-writing.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Leonardo da Vinci, 1473; photograph by Tangopaso",
+   "license": "public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Paysage_de_la_vall%C3%A9e_de_l%27Arno,_Leonard_de_Vinci_(Uffizi,_inv._8_P).jpg",
+   "attribution": "Leonardo da Vinci, landscape, August 5, 1473. Gallerie degli Uffizi, Florence, 8P. Photograph by Tangopaso, by way of Wikimedia Commons; only the writing, set apart from its paper here.",
+   "retrieved": "2026-12-24",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-waterfall",
+   "path": "Resources/LucidArtSound/waterfall.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "made_by": "art/sound/ship.py",
+   "retrieved": "2026-12-25",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-kite",
+   "path": "Resources/LucidArtLetters/first-landscape-kite.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: old words in the public domain, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the text itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-mountains",
+   "path": "Resources/LucidArtLetters/first-landscape-mountains.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: old words in the public domain, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the text itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-trees",
+   "path": "Resources/LucidArtLetters/first-landscape-trees.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: old words in the public domain, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the text itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-pool",
+   "path": "Resources/LucidArtLetters/first-landscape-pool.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: old words in the public domain, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the text itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-cavern",
+   "path": "Resources/LucidArtLetters/first-landscape-cavern.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: old words in the public domain, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the text itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-shells",
+   "path": "Resources/LucidArtLetters/first-landscape-shells.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: old words in the public domain, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the text itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  }
+ ]
+}

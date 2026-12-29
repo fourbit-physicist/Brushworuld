@@ -1,0 +1,555 @@
+{
+ "artist": "Vincent van Gogh",
+ "canvas_h": 0.92,
+ "canvas_w": 0.73,
+ "cards": [
+  {
+   "body": "Oil on canvas, 92 by 73 centimeters, painted in May 1890. It was the last picture he made in Saint-Rémy before he left the south. It is now in the Kröller-Müller Museum in Otterlo, in the Netherlands. The ring at your feet leads back to the gallery.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "Road with Cypress and Star"
+  },
+  {
+   "body": "A month later he described this picture in a letter to Paul Gauguin that he never finished: the road, the tall canes, the inn, the cart and two people out late. He thought of it alongside Gauguin's own Christ in the Garden of Olives.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting-letter",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "WebExhibits",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His unfinished letter to Paul Gauguin, June 1890 (old number 643)",
+     "url": "https://webexhibits.org/vangogh/letter/21/643.htm"
+    },
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "Van Gogh Museum and Huygens ING, The Letters",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The same letter, RM23",
+     "url": "https://vangoghletters.org/en/rm23"
+    }
+   ],
+   "title": "What he told Gauguin"
+  },
+  {
+   "body": "He painted one view, from one spot. The bank you stand on, the back of the inn, the road behind you, the owl and the fireflies are not on his canvas. The lengths are worked out from it, by taking the two walkers as men of ordinary height.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting-made",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "What is ours here"
+  },
+  {
+   "body": "It stands in the middle and hides the center of the sky. On the canvas it runs off the top edge, so its height here is ours. A year before, he had written to his brother about how hard these trees are to paint.",
+   "element": "cypress",
+   "heard": "LucidArtLetters/night-road-cypress",
+   "id": "cypress",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Saint-Rémy, 1889 and 1890, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "The dark note"
+  },
+  {
+   "body": "Nobody knows for sure. One study takes the two lights for Venus and Mercury, close to the moon on the evening of April 20, 1890. Others place the meeting in the middle of May, or name Mars and Venus. He did not say.",
+   "element": "star",
+   "heard": "",
+   "id": "star",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "Which star is it?"
+  },
+  {
+   "body": "It sits low on the left, and is easy to miss beside the great star. If the great one is Venus, this may be the planet Mercury, which never strays far from the sun and is seen only at dusk or dawn.",
+   "element": "small-star",
+   "heard": "",
+   "id": "small-star",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "The faint one"
+  },
+  {
+   "body": "In his letter he gave the moon hardly any light of its own: a thin crescent, just coming out of the dark shadow that the earth casts on it. Rest your eyes on it, and the dark part shows faintly. That last touch is ours.",
+   "element": "moon",
+   "heard": "",
+   "id": "moon",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "WebExhibits",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His unfinished letter to Paul Gauguin, June 1890 (old number 643)",
+     "url": "https://webexhibits.org/vangogh/letter/21/643.htm"
+    }
+   ],
+   "title": "A moon like a sickle"
+  },
+  {
+   "body": "He put them in his letter as two people out late on the road. On the canvas they come toward him side by side, and one carries a tool on his shoulder. Who they are, nobody wrote down.",
+   "element": "walkers",
+   "heard": "",
+   "id": "walkers",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "WebExhibits",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His unfinished letter to Paul Gauguin, June 1890 (old number 643)",
+     "url": "https://webexhibits.org/vangogh/letter/21/643.htm"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "Two late walkers"
+  },
+  {
+   "body": "A small yellow cart with one white horse, far down the road on the canvas. He named it in his letter as well. Stand before it and it stops for you.",
+   "element": "cart",
+   "heard": "",
+   "id": "cart",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "WebExhibits",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His unfinished letter to Paul Gauguin, June 1890 (old number 643)",
+     "url": "https://webexhibits.org/vangogh/letter/21/643.htm"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "The yellow cart"
+  },
+  {
+   "body": "On the canvas it is a few strokes of paint. Here it has a coat, a mane and a mind of its own. Hold out an open hand and it will lower its head.",
+   "element": "horse",
+   "heard": "",
+   "id": "horse",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "The horse"
+  },
+  {
+   "body": "He called it an old country inn with its windows lit in orange. The thatched roof and the low walls are on the canvas. The rooms behind the windows are not, and the door stays shut.",
+   "element": "inn",
+   "heard": "",
+   "id": "inn",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "WebExhibits",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His unfinished letter to Paul Gauguin, June 1890 (old number 643)",
+     "url": "https://webexhibits.org/vangogh/letter/21/643.htm"
+    }
+   ],
+   "title": "An inn with its lamps lit"
+  },
+  {
+   "body": "Many people take this for a field of wheat. In his letter he wrote of very tall yellow canes beside the road. Walk in among them, and they give way.",
+   "element": "canes",
+   "heard": "",
+   "id": "canes",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "WebExhibits",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His unfinished letter to Paul Gauguin, June 1890 (old number 643)",
+     "url": "https://webexhibits.org/vangogh/letter/21/643.htm"
+    }
+   ],
+   "title": "Tall yellow canes"
+  },
+  {
+   "body": "It is not on the canvas. Small owls like this one live in old walls and olive trees in the south of France. Come slowly, with an open hand, and it lets you stroke it.",
+   "element": "owl",
+   "heard": "",
+   "id": "owl",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "A little owl"
+  },
+  {
+   "body": "These are ours. The canvas has none, but a warm evening in late May is their time of year. Hold a hand out, open and still, and one may settle there.",
+   "element": "fireflies",
+   "heard": "",
+   "id": "fireflies",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Road with Cypress and Star",
+     "url": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star"
+    }
+   ],
+   "title": "Fireflies"
+  }
+ ],
+ "elements": [
+  {
+   "anchor": [
+    4.4,
+    1.3,
+    -21.8
+   ],
+   "basis": "documented",
+   "id": "painting",
+   "radius": 0.5,
+   "title": "The painting"
+  },
+  {
+   "anchor": [
+    -0.2,
+    3.2,
+    0.5
+   ],
+   "basis": "documented",
+   "id": "cypress",
+   "radius": 1.6,
+   "title": "The cypress"
+  },
+  {
+   "anchor": [
+    -82.0,
+    78.0,
+    200.0
+   ],
+   "basis": "documented",
+   "id": "star",
+   "radius": 12.0,
+   "title": "The great star"
+  },
+  {
+   "anchor": [
+    -115.0,
+    50.0,
+    190.0
+   ],
+   "basis": "documented",
+   "id": "small-star",
+   "radius": 7.0,
+   "title": "The small star"
+  },
+  {
+   "anchor": [
+    -5.0,
+    100.0,
+    206.0
+   ],
+   "basis": "documented",
+   "id": "moon",
+   "radius": 12.0,
+   "title": "The thin moon"
+  },
+  {
+   "anchor": [
+    1.2,
+    1.3,
+    -9.0
+   ],
+   "basis": "documented",
+   "id": "walkers",
+   "radius": 0.5,
+   "title": "The two walkers"
+  },
+  {
+   "anchor": [
+    9.0,
+    1.9,
+    22.0
+   ],
+   "basis": "documented",
+   "id": "cart",
+   "radius": 1.0,
+   "title": "The yellow cart"
+  },
+  {
+   "anchor": [
+    8.0,
+    1.5,
+    19.0
+   ],
+   "basis": "documented",
+   "id": "horse",
+   "radius": 0.6,
+   "title": "The horse"
+  },
+  {
+   "anchor": [
+    11.4,
+    1.5,
+    45.4
+   ],
+   "basis": "documented",
+   "id": "inn",
+   "radius": 1.6,
+   "title": "The old inn"
+  },
+  {
+   "anchor": [
+    -5.4,
+    1.4,
+    -9.0
+   ],
+   "basis": "documented",
+   "id": "canes",
+   "radius": 0.9,
+   "title": "The tall canes"
+  },
+  {
+   "anchor": [
+    6.6,
+    0.8,
+    -7.4
+   ],
+   "basis": "invented",
+   "id": "owl",
+   "radius": 0.25,
+   "title": "The little owl"
+  },
+  {
+   "anchor": [
+    -3.0,
+    0.8,
+    -12.0
+   ],
+   "basis": "invented",
+   "id": "fireflies",
+   "radius": 0.4,
+   "title": "The fireflies"
+  }
+ ],
+ "holder": "Kröller-Müller Museum, Otterlo",
+ "id": "night-road",
+ "lat": 43.789,
+ "layout": [
+  {
+   "basis": "estimated",
+   "key": "eye_height",
+   "value": 1.62
+  },
+  {
+   "basis": "estimated",
+   "key": "reach",
+   "value": 400.0
+  }
+ ],
+ "lon": 4.831,
+ "moment_basis": "reconstructed",
+ "moment_date": "1890-05-15",
+ "moment_time": "20:30",
+ "painted": "1890-05-15",
+ "painted_certainty": "about",
+ "place": "A road near Saint-Rémy-de-Provence",
+ "schema": "lucid.art-compiled/1",
+ "title": "Road with Cypress and Star",
+ "viewpoints": [
+  {
+   "basis": "invented",
+   "id": "easel",
+   "position": [
+    2.0,
+    0.0,
+    -20.0
+   ],
+   "start": true,
+   "title": "Where he stood",
+   "yaw": 350.0
+  },
+  {
+   "basis": "invented",
+   "id": "cypress",
+   "position": [
+    2.6,
+    0.0,
+    -2.6
+   ],
+   "start": false,
+   "title": "Under the cypress",
+   "yaw": 318.0
+  },
+  {
+   "basis": "invented",
+   "id": "canes",
+   "position": [
+    -2.2,
+    0.0,
+    -11.0
+   ],
+   "start": false,
+   "title": "At the edge of the canes",
+   "yaw": 300.0
+  },
+  {
+   "basis": "invented",
+   "id": "stone",
+   "position": [
+    5.4,
+    0.0,
+    -9.6
+   ],
+   "start": false,
+   "title": "By the milestone",
+   "yaw": 25.0
+  },
+  {
+   "basis": "invented",
+   "id": "inn",
+   "position": [
+    8.4,
+    0.0,
+    41.6
+   ],
+   "start": false,
+   "title": "Before the inn",
+   "yaw": 28.0
+  },
+  {
+   "basis": "invented",
+   "id": "back",
+   "position": [
+    9.6,
+    0.0,
+    25.0
+   ],
+   "start": false,
+   "title": "Looking back",
+   "yaw": 196.0
+  }
+ ]
+}

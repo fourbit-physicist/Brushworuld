@@ -1,0 +1,622 @@
+{
+ "artist": "Vincent van Gogh",
+ "canvas_h": 0.735,
+ "canvas_w": 0.915,
+ "cards": [
+  {
+   "body": "Oil on canvas, 91.5 by 73.5 centimeters, painted in May 1889, in his first weeks at the asylum in Saint-Rémy. It is now in the Kröller-Müller Museum in Otterlo, in the Netherlands. The ring at your feet leads back to the gallery.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "PubHist",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed wheat field with rising sun",
+     "url": "https://www.pubhist.com/w14654"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Wheat Fields",
+     "url": "https://en.wikipedia.org/wiki/Wheat_Fields"
+    }
+   ],
+   "title": "The field below his window"
+  },
+  {
+   "body": "He painted this walled field about twelve times during his year at the asylum, as the wheat grew, ripened and was cut. This is one of the first.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting-many",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Wheat Fields",
+     "url": "https://en.wikipedia.org/wiki/Wheat_Fields"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Saint-Paul Asylum, Saint-Rémy (Van Gogh series)",
+     "url": "https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)"
+    }
+   ],
+   "title": "A dozen times"
+  },
+  {
+   "body": "He painted one view, from one spot. The terrace you stand on, its steps, the asylum's wall behind you and all that lies outside the frame are not on his canvas. The lengths are worked out from it, by giving the wall an ordinary height.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting-made",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    }
+   ],
+   "title": "What is ours here"
+  },
+  {
+   "body": "On the canvas the sun is almost as pale as the sky, and a ring of darker yellow keeps it apart. Pale strokes go around it, as they go around the stars in The Starry Night, which he painted a few weeks later.",
+   "element": "sun",
+   "heard": "",
+   "id": "sun",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Wheat Fields",
+     "url": "https://en.wikipedia.org/wiki/Wheat_Fields"
+    }
+   ],
+   "title": "A sun in rings"
+  },
+  {
+   "body": "The wheat is still green in May. His strokes all lean one way, up the slope, with yellow laid between them. Reach in and it parts.",
+   "element": "wheat",
+   "heard": "",
+   "id": "wheat",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Wheat Fields",
+     "url": "https://en.wikipedia.org/wiki/Wheat_Fields"
+    }
+   ],
+   "title": "Green, not yet gold"
+  },
+  {
+   "body": "Small dabs of red are scattered over the lower half of the canvas, with white and lilac flowers between them. Each one here stands where he put a dab.",
+   "element": "poppies",
+   "heard": "",
+   "id": "poppies",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    }
+   ],
+   "title": "Red in the green"
+  },
+  {
+   "body": "A stone wall closes the field on every side. On the canvas it is lilac and gray, with a pale top where the light falls on it.",
+   "element": "wall",
+   "heard": "",
+   "id": "wall",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Wheat Fields",
+     "url": "https://en.wikipedia.org/wiki/Wheat_Fields"
+    },
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    }
+   ],
+   "title": "The wall"
+  },
+  {
+   "body": "Behind the wall stand olive trees, painted in short curls of gray green and blue. That summer he went out and painted olive trees up close as well.",
+   "element": "olives",
+   "heard": "",
+   "id": "olives",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Saint-Paul Asylum, Saint-Rémy (Van Gogh series)",
+     "url": "https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)"
+    }
+   ],
+   "title": "The olives beyond"
+  },
+  {
+   "body": "A line of blue and violet hills closes the view. They rise from left to right, and the sun comes up over their low end.",
+   "element": "hills",
+   "heard": "",
+   "id": "hills",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Wheat Fields",
+     "url": "https://en.wikipedia.org/wiki/Wheat_Fields"
+    },
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    }
+   ],
+   "title": "The hills"
+  },
+  {
+   "body": "A low white house with a gray roof stands at the top of the canvas, small and without a name. Its back, and the ground around it, are ours.",
+   "element": "farm",
+   "heard": "",
+   "id": "farm",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    }
+   ],
+   "title": "A farmhouse"
+  },
+  {
+   "body": "He saw this field from his room, through a window with iron bars. The room was upstairs, and the canvas is seen from about that height.",
+   "element": "window",
+   "heard": "LucidArtLetters/rising-sun-window",
+   "id": "window",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Saint-Rémy, 1889 and 1890, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Saint-Paul Asylum, Saint-Rémy (Van Gogh series)",
+     "url": "https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)"
+    }
+   ],
+   "title": "Bars on his window"
+  },
+  {
+   "body": "It sits on the narrow way through the wheat. Come slowly and it lets you stroke it. Hurry, and it goes on ahead. He did not paint it: it is ours.",
+   "element": "hare",
+   "heard": "",
+   "id": "hare",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    }
+   ],
+   "title": "A hare"
+  },
+  {
+   "body": "They creep along the wall by the gate while the stone is still damp, and draw in when touched. They are ours.",
+   "element": "snails",
+   "heard": "",
+   "id": "snails",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    }
+   ],
+   "title": "Snails on the wall"
+  },
+  {
+   "body": "They go from one white flower to the next. He did not paint them: they are ours.",
+   "element": "bees",
+   "heard": "",
+   "id": "bees",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    }
+   ],
+   "title": "Bees"
+  },
+  {
+   "body": "They hunt over the field in the early light. He did not paint them: they are ours.",
+   "element": "swifts",
+   "heard": "",
+   "id": "swifts",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Enclosed Wheat Field with Rising Sun, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Enclosed_Wheat_Field_with_Rising_Sun_(KM_106.596).jpg"
+    }
+   ],
+   "title": "Swifts"
+  }
+ ],
+ "elements": [
+  {
+   "anchor": [
+    1.9,
+    1.3,
+    -1.0
+   ],
+   "basis": "documented",
+   "id": "painting",
+   "radius": 0.5,
+   "title": "The painting"
+  },
+  {
+   "anchor": [
+    -240.0,
+    40.0,
+    700.0
+   ],
+   "basis": "documented",
+   "id": "sun",
+   "radius": 30.0,
+   "title": "The rising sun"
+  },
+  {
+   "anchor": [
+    4.0,
+    0.5,
+    9.0
+   ],
+   "basis": "documented",
+   "id": "wheat",
+   "radius": 0.8,
+   "title": "The green wheat"
+  },
+  {
+   "anchor": [
+    -1.6,
+    0.7,
+    5.6
+   ],
+   "basis": "documented",
+   "id": "poppies",
+   "radius": 0.4,
+   "title": "The poppies"
+  },
+  {
+   "anchor": [
+    -9.0,
+    1.2,
+    34.0
+   ],
+   "basis": "documented",
+   "id": "wall",
+   "radius": 0.8,
+   "title": "The wall"
+  },
+  {
+   "anchor": [
+    5.0,
+    2.4,
+    51.5
+   ],
+   "basis": "documented",
+   "id": "olives",
+   "radius": 1.4,
+   "title": "The olive trees"
+  },
+  {
+   "anchor": [
+    60.0,
+    30.0,
+    420.0
+   ],
+   "basis": "documented",
+   "id": "hills",
+   "radius": 20.0,
+   "title": "The blue hills"
+  },
+  {
+   "anchor": [
+    17.6,
+    2.0,
+    77.0
+   ],
+   "basis": "documented",
+   "id": "farm",
+   "radius": 1.8,
+   "title": "The white farmhouse"
+  },
+  {
+   "anchor": [
+    0.0,
+    1.9,
+    -3.3
+   ],
+   "basis": "reconstructed",
+   "id": "window",
+   "radius": 0.6,
+   "title": "His window"
+  },
+  {
+   "anchor": [
+    9.8,
+    0.2,
+    9.0
+   ],
+   "basis": "invented",
+   "id": "hare",
+   "radius": 0.35,
+   "title": "The hare"
+  },
+  {
+   "anchor": [
+    10.0,
+    1.2,
+    45.6
+   ],
+   "basis": "invented",
+   "id": "snails",
+   "radius": 0.2,
+   "title": "The snails"
+  },
+  {
+   "anchor": [
+    -1.0,
+    0.9,
+    5.0
+   ],
+   "basis": "invented",
+   "id": "bees",
+   "radius": 0.3,
+   "title": "The bees"
+  },
+  {
+   "anchor": [
+    4.0,
+    16.0,
+    20.0
+   ],
+   "basis": "invented",
+   "id": "swifts",
+   "radius": 0.6,
+   "title": "The swifts"
+  }
+ ],
+ "holder": "Kröller-Müller Museum, Otterlo",
+ "id": "rising-sun",
+ "lat": 43.7766,
+ "layout": [
+  {
+   "basis": "estimated",
+   "key": "eye_height",
+   "value": 1.62
+  },
+  {
+   "basis": "estimated",
+   "key": "reach",
+   "value": 900.0
+  }
+ ],
+ "lon": 4.8345,
+ "moment_basis": "reconstructed",
+ "moment_date": "1889-05-25",
+ "moment_time": "05:00",
+ "painted": "1889-05-25",
+ "painted_certainty": "about",
+ "place": "The walled field behind the asylum, Saint-Rémy-de-Provence",
+ "schema": "lucid.art-compiled/1",
+ "title": "Enclosed Wheat Field with Rising Sun",
+ "viewpoints": [
+  {
+   "basis": "invented",
+   "id": "easel",
+   "position": [
+    0.0,
+    0.0,
+    -0.1
+   ],
+   "start": true,
+   "title": "At his window",
+   "yaw": 0.0
+  },
+  {
+   "basis": "invented",
+   "id": "wheat",
+   "position": [
+    9.6,
+    0.0,
+    6.0
+   ],
+   "start": false,
+   "title": "In the wheat",
+   "yaw": 335.0
+  },
+  {
+   "basis": "invented",
+   "id": "corner",
+   "position": [
+    -6.4,
+    0.0,
+    40.0
+   ],
+   "start": false,
+   "title": "The far corner",
+   "yaw": 150.0
+  },
+  {
+   "basis": "invented",
+   "id": "gate",
+   "position": [
+    11.5,
+    0.0,
+    43.6
+   ],
+   "start": false,
+   "title": "At the gate",
+   "yaw": 10.0
+  },
+  {
+   "basis": "invented",
+   "id": "olives",
+   "position": [
+    11.5,
+    0.0,
+    57.0
+   ],
+   "start": false,
+   "title": "Among the olives",
+   "yaw": 250.0
+  },
+  {
+   "basis": "invented",
+   "id": "high",
+   "position": [
+    30.0,
+    0.0,
+    24.0
+   ],
+   "start": false,
+   "title": "The high side",
+   "yaw": 285.0
+  }
+ ]
+}

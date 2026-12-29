@@ -1,0 +1,265 @@
+{
+  "schema": "lucid.art-scene/1",
+  "id": "poets-garden",
+  "title": "The Poet's Garden",
+  "artist": "Vincent van Gogh",
+  "painted": {
+    "date": "1888-09-16",
+    "certainty": "about",
+    "source": "https://archive.artic.edu/vangogh/vg_list.html",
+    "note": "The middle of September 1888. The day is not known."
+  },
+  "place": {
+    "name": "The public garden on Place Lamartine, Arles",
+    "lat": 43.6838,
+    "lon": 4.6317,
+    "source": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "note": "The garden in front of his house. This is the picture, built to be walked in."
+  },
+  "moment": {
+    "date": "1888-09-16",
+    "local_time": "17:30",
+    "basis": "reconstructed",
+    "note": "Late in the day, by the low warm light from the left. The hour is ours."
+  },
+  "painting": {
+    "holder": "Art Institute of Chicago",
+    "catalog": [
+      "F468"
+    ],
+    "size_cm": [
+      92.1,
+      73.0
+    ],
+    "image": null
+  },
+  "frame": "x to the right, y up, z into the picture, in meters. A height is above the ground at that spot. The origin is where he saw it from.",
+  "approach": "Every painting here is a world of its own to walk in. Each bush, tree and flower stands where the canvas has it, seen from eyes at an ordinary height. The path, the bench and what lies outside the frame are ours.",
+  "layout": [
+    {
+      "key": "eye_height",
+      "value": 1.62,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "Someone standing on the lawn."
+    },
+    {
+      "key": "reach",
+      "value": 900.0,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "How far away a thing may be and still be pointed at."
+    }
+  ],
+  "not_yet": [
+    "His other pictures of the same garden: the cedar with the walkers, the row of cypresses with a couple, and the lovers under the fir."
+  ],
+  "viewpoints": [
+    {
+      "id": "easel",
+      "title": "Where he saw it from",
+      "basis": "invented",
+      "position": [
+        0,
+        0.0,
+        0
+      ],
+      "yaw": 0.0,
+      "start": true,
+      "note": "Where the picture is seen as he framed it."
+    },
+    {
+      "id": "weeping",
+      "title": "Under the weeping tree",
+      "basis": "invented",
+      "position": [
+        3.05,
+        0.0,
+        8.65
+      ],
+      "yaw": 200.0
+    },
+    {
+      "id": "lawn",
+      "title": "In the flowers",
+      "basis": "invented",
+      "position": [
+        0.2,
+        0.0,
+        7.4
+      ],
+      "yaw": 20.0
+    },
+    {
+      "id": "bush",
+      "title": "By the round bush",
+      "basis": "invented",
+      "position": [
+        -1.7,
+        0.0,
+        8.0
+      ],
+      "yaw": 300.0
+    },
+    {
+      "id": "oleanders",
+      "title": "Toward the oleanders",
+      "basis": "invented",
+      "position": [
+        1.0,
+        0.0,
+        19.0
+      ],
+      "yaw": 0.0
+    },
+    {
+      "id": "bench",
+      "title": "By the bench",
+      "basis": "invented",
+      "position": [
+        3.3,
+        0.0,
+        -3.6
+      ],
+      "yaw": 350.0
+    }
+  ],
+  "elements": [
+    {
+      "id": "painting",
+      "title": "The painting",
+      "basis": "documented",
+      "anchor": [
+        1.9,
+        1.3,
+        -1.0
+      ],
+      "radius": 0.5
+    },
+    {
+      "id": "weeping-tree",
+      "title": "The weeping tree",
+      "basis": "documented",
+      "anchor": [
+        2.56,
+        1.9,
+        9.1
+      ],
+      "radius": 0.7
+    },
+    {
+      "id": "bush",
+      "title": "The round bush",
+      "basis": "documented",
+      "anchor": [
+        -3.2,
+        1.0,
+        8.9
+      ],
+      "radius": 0.7
+    },
+    {
+      "id": "oleander",
+      "title": "The oleanders",
+      "basis": "documented",
+      "anchor": [
+        1.4,
+        2.2,
+        23.4
+      ],
+      "radius": 1.3
+    },
+    {
+      "id": "trees",
+      "title": "The trees",
+      "basis": "documented",
+      "anchor": [
+        -3.7,
+        3.0,
+        15.2
+      ],
+      "radius": 1.4
+    },
+    {
+      "id": "sky",
+      "title": "The lemon sky",
+      "basis": "documented",
+      "anchor": [
+        -30.0,
+        48.0,
+        110.0
+      ],
+      "radius": 14.0
+    },
+    {
+      "id": "grass",
+      "title": "The lawn",
+      "basis": "documented",
+      "anchor": [
+        0.9,
+        0.2,
+        5.6
+      ],
+      "radius": 0.4
+    },
+    {
+      "id": "tower",
+      "title": "The blue roof",
+      "basis": "documented",
+      "anchor": [
+        -33.0,
+        11.0,
+        90.0
+      ],
+      "radius": 2.5
+    },
+    {
+      "id": "bench",
+      "title": "The bench",
+      "basis": "invented",
+      "anchor": [
+        3.3,
+        0.6,
+        -4.9
+      ],
+      "radius": 0.5,
+      "note": "Ours."
+    },
+    {
+      "id": "doves",
+      "title": "The doves",
+      "basis": "invented",
+      "anchor": [
+        0.0,
+        0.1,
+        4.6
+      ],
+      "radius": 0.25,
+      "note": "Ours. They move."
+    },
+    {
+      "id": "hedgehog",
+      "title": "The hedgehog",
+      "basis": "invented",
+      "anchor": [
+        -1.75,
+        0.1,
+        8.4
+      ],
+      "radius": 0.2,
+      "note": "Ours. It moves."
+    },
+    {
+      "id": "butterflies",
+      "title": "The butterflies",
+      "basis": "invented",
+      "anchor": [
+        1.0,
+        0.5,
+        6.5
+      ],
+      "radius": 0.25,
+      "note": "Ours. They move."
+    }
+  ]
+}

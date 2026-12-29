@@ -1,0 +1,594 @@
+{
+ "schema": "lucid.art-cards/1",
+ "scene": "yellow-house",
+ "cards": [
+  {
+   "id": "painting",
+   "element": "painting",
+   "title": "The Yellow House",
+   "kind": "documented",
+   "body": "Oil on canvas, 76 by 94 centimeters, painted in Arles in September 1888 and now in the Van Gogh Museum in Amsterdam. He called it the house and its surroundings, and later the street. The ring at your feet leads back to the gallery.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-made",
+   "element": "painting",
+   "title": "How this place was made",
+   "kind": "invented",
+   "body": "The house, the square, the avenue and the bridges are laid out from the canvas, in colors read off it. The garden behind you, the street beyond the bridges and most rooms are ours. The bedroom comes from his painting of it. It is his picture, not a survey.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Bedroom in Arles",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bedroom_in_Arles",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "house",
+   "element": "house",
+   "title": "His house",
+   "kind": "documented",
+   "body": "He rented four rooms here from May 1, 1888: the right wing, with the green door. Downstairs were a studio and a kitchen, upstairs two bedrooms. The door is open, so go in. The stairs are through the hall.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "house-wrote",
+   "element": "house",
+   "title": "What he wrote",
+   "kind": "documented",
+   "body": "He sent his brother a sketch of the house under a sulfur sun and a sky of pure cobalt. It was a hard subject, and for that very reason he wanted to master it.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "Late in September, 1888, he told his brother about this picture."
+     },
+     {
+      "who": "letter",
+      "text": "The house and what is around it, under a sulfur sun, under a sky of pure cobalt... It's terrible, these yellow houses in the sunlight, and then the incomparable freshness of the blue. All the ground is yellow, too."
+     }
+    ]
+   }
+  },
+  {
+   "id": "house-gone",
+   "element": "house",
+   "title": "The house is gone",
+   "kind": "documented",
+   "body": "A bomb hit the house on June 25, 1944, in the Second World War, and it was torn down afterward. The square and the railway bridges are still there. You can go through his rooms only in pictures.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "grocer",
+   "element": "grocer",
+   "title": "The grocer's shop",
+   "kind": "documented",
+   "body": "The left wing of the same building was a grocer's. A friend of his, the soldier Milliet, found it horrible that anyone would paint so ordinary a shop. The crates outside are ours. Take an apple: someone on the square would like one.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "restaurant",
+   "element": "restaurant",
+   "title": "The pink restaurant",
+   "kind": "documented",
+   "body": "The pink house with green shutters, in the shade of a tree, is the restaurant where he had his dinner every day. The night café that he painted that same month stood just left of it, outside the picture.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "cafe",
+   "element": "cafe",
+   "title": "People in the avenue",
+   "kind": "documented",
+   "body": "On the canvas small figures sit at tables here, and others walk along the avenue. They are a few strokes each. Lay a hand on a shoulder, and someone turns around.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "sand",
+   "element": "sand",
+   "title": "The riddle of the sand",
+   "kind": "documented",
+   "body": "What are these heaps in front of his door? Researchers at the museum looked into it: the street was dug up for a gas pipe, and this is what came out of the trench. He had gas put into the house himself.",
+   "sources": [
+    {
+     "title": "The riddle of the sand at Van Gogh's Yellow House",
+     "publisher": "Van Gogh Museum",
+     "url": "https://www.vangoghmuseum.nl/en/about/knowledge-and-research/van-gogh-museum-articles/the-riddle-of-the-sand-at-van-goghs-yellow-house",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "bridge",
+   "element": "bridge",
+   "title": "Two railway bridges",
+   "kind": "documented",
+   "body": "Two lines crossed the avenue on bridges, one behind the other. The nearer one is on the canvas. Walk under it, and you come to the stretch of street that he only wrote about.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "train",
+   "element": "train",
+   "title": "The train",
+   "kind": "documented",
+   "body": "A train crosses the bridge on the canvas, dark, with a curl of pale smoke. Trains passed close to this house by day and by night. Wait a little and the next one comes.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "postman",
+   "element": "postman",
+   "title": "His friend the postman",
+   "kind": "documented",
+   "body": "Joseph Roulin worked for the post at the station. Van Gogh wrote that he lived at the end of the street on the left, between the two railway bridges. That is here. He painted him, his wife and their children many times.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "This is how he described the man, in the summer of 1888."
+     },
+     {
+      "who": "letter",
+      "text": "A postman, in a blue uniform trimmed with gold. A big, bearded face, very like Socrates... A man more interesting than a good many people."
+     }
+    ]
+   }
+  },
+  {
+   "id": "sun",
+   "element": "sun",
+   "title": "A sulfur sun",
+   "kind": "reconstructed",
+   "body": "The sun is not on the canvas, but its light is. It stood behind him, to the left, and he called it a sun of sulfur. We hung it there, with rings of paint around it like those in his other skies.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "garden",
+   "element": "garden",
+   "title": "The garden across the square",
+   "kind": "reconstructed",
+   "body": "A public garden lay in front of his house, and he painted it again and again that autumn. A visitor waking in the guest room, he promised, would see its green in the morning. How it lies here is ours.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "horse",
+   "element": "horse",
+   "title": "A horse at work",
+   "kind": "invented",
+   "body": "There is no horse on the canvas. We thought that the gas company's sand had to be carted off somehow. It stands easy. Stroke its neck or its nose, or bring it an apple from the grocer's crate.",
+   "sources": [
+    {
+     "title": "The riddle of the sand at Van Gogh's Yellow House",
+     "publisher": "Van Gogh Museum",
+     "url": "https://www.vangoghmuseum.nl/en/about/knowledge-and-research/van-gogh-museum-articles/the-riddle-of-the-sand-at-van-goghs-yellow-house",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "hens",
+   "element": "hens",
+   "title": "The hens",
+   "kind": "invented",
+   "body": "The hens are ours too. They run from quick feet and come to a hand held low. Stroke one along the back and it will sit down for you.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "studio",
+   "element": "studio",
+   "title": "The studio",
+   "kind": "reconstructed",
+   "body": "No painting shows this room, but he described it before it was ready: red floor tiles, white walls and ceiling, country chairs and a table of white wood. The window looks out on the square. We built it from his words.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "canvas",
+   "element": "canvas",
+   "title": "A canvas for you",
+   "kind": "invented",
+   "body": "He left no instructions, so try it. Take the brush from the stool, touch it to one of the six colors and draw it over the canvas. Thick paint stays where you put it.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "bedroom",
+   "element": "bedroom",
+   "title": "The bedroom",
+   "kind": "documented",
+   "body": "He painted this room in mid-October 1888, after days in bed with tired eyes. The canvas is in Amsterdam. He made two more versions a year later, now in Chicago and Paris. The room truly was crooked: its street wall ran at a slant.",
+   "sources": [
+    {
+     "title": "Bedroom in Arles",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bedroom_in_Arles",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He told his brother what the picture was meant to do."
+     },
+     {
+      "who": "letter",
+      "text": "This time it's simply my bedroom. Only here, the color must do the work... and suggest rest, or sleep, in general. In short, looking at the picture should rest the mind, or rather, the imagination."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bedroom-shadows",
+   "element": "bedroom",
+   "title": "A room without shadows",
+   "kind": "documented",
+   "body": "Look for a shadow under the chairs. He wrote that he had left them all out, and painted in flat, plain colors like those of Japanese prints. So this room has none either.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Bedroom in Arles",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bedroom_in_Arles",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "bed",
+   "element": "bed",
+   "title": "Fresh butter",
+   "kind": "documented",
+   "body": "In his letter he goes through the room color by color: walls of pale violet, a bed and chairs like fresh butter, sheet and pillows a very light lemon green, a scarlet blanket. Some of his reds have faded since, and the walls now look blue.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Bedroom in Arles",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bedroom_in_Arles",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "portraits",
+   "element": "portraits",
+   "title": "Two friends",
+   "kind": "documented",
+   "body": "Over the bed hang portraits of two friends: Eugène Boch, a painter from Belgium, whom he called the poet, and Milliet, a soldier, the lover. They were real canvases that he had finished just before.",
+   "sources": [
+    {
+     "title": "Bedroom in Arles",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bedroom_in_Arles",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "window",
+   "element": "window",
+   "title": "The green window",
+   "kind": "documented",
+   "body": "On the canvas the window is green, and he wrote that its shutters were closed. Step up to it and it opens. Then you look out over the square, to where you stood as you came here.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Bedroom in Arles",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Bedroom_in_Arles",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "sunflowers",
+   "element": "sunflowers",
+   "title": "Sunflowers for a guest",
+   "kind": "documented",
+   "body": "He got this room ready for a guest, Paul Gauguin, who came in late October and stayed nine weeks. Big yellow sunflowers were to hang on its white walls. He painted them in August, fast, from sunrise on, because the flowers wilt so quickly.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He was already promising the room to his brother, or to Gauguin."
+     },
+     {
+      "who": "letter",
+      "text": "The room will have, on its white walls, a decoration of big yellow sunflowers. In the morning, when you open the window, you see the green of the gardens, and the rising sun, and the way into the town."
+     }
+    ]
+   }
+  }
+ ]
+}

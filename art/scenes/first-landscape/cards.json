@@ -1,0 +1,527 @@
+{
+ "schema": "lucid.art-cards/1",
+ "scene": "first-landscape",
+ "note": "Every fact opens its source. Notebook lines are Richter's translation of 1888.",
+ "cards": [
+  {
+   "id": "painting",
+   "element": "painting",
+   "title": "His first dated work",
+   "kind": "documented",
+   "body": "Pen and brown ink on paper, 28.5 by 19 centimeters, kept in the Uffizi in Florence. He was twenty-one. Many experts take it for the earliest drawing by him that is known, and it is certainly the first with a date. The ring at your feet leads back to the gallery.",
+   "sources": [
+    {
+     "title": "The diagnostic campaign on the first landscape by Leonardo, drawing 8P",
+     "publisher": "Gallerie degli Uffizi",
+     "url": "https://www.uffizi.it/en/news/diagnostic-campaign-first-landescape-leonardo-drawing-8p-opificio-pietre-dure",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-made",
+   "element": "painting",
+   "title": "How this place was made",
+   "kind": "invented",
+   "body": "From the brink, everything lies where the sheet has it. How far away each thing is cannot be read from a drawing, so the distances are ours. So are the path, the hollow behind the water and every color: the sheet has only its brown inks.",
+   "sources": [
+    {
+     "title": "The diagnostic campaign on the first landscape by Leonardo, drawing 8P",
+     "publisher": "Gallerie degli Uffizi",
+     "url": "https://www.uffizi.it/en/news/diagnostic-campaign-first-landescape-leonardo-drawing-8p-opificio-pietre-dure",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-back",
+   "element": "painting",
+   "title": "What is on the back",
+   "kind": "documented",
+   "body": "On the back are another landscape, a small horse, a flower, a head and a figure, and an odd line in ordinary writing: I, Morando d'Antoni, am content. The Uffizi thinks it may come from a contract.",
+   "sources": [
+    {
+     "title": "The diagnostic campaign on the first landscape by Leonardo, drawing 8P",
+     "publisher": "Gallerie degli Uffizi",
+     "url": "https://www.uffizi.it/en/news/diagnostic-campaign-first-landescape-leonardo-drawing-8p-opificio-pietre-dure",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "writing",
+   "element": "writing",
+   "title": "The day, written backward",
+   "kind": "documented",
+   "body": "It says: day of Saint Mary of the Snow, on the fifth of August 1473. He wrote it from right to left, as he did in nearly all his notes. Keep your eyes on it for a while, and it turns around for you.",
+   "sources": [
+    {
+     "title": "The diagnostic campaign on the first landscape by Leonardo, drawing 8P",
+     "publisher": "Gallerie degli Uffizi",
+     "url": "https://www.uffizi.it/en/news/diagnostic-campaign-first-landescape-leonardo-drawing-8p-opificio-pietre-dure",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "fall",
+   "element": "fall",
+   "title": "Let the day in",
+   "kind": "invented",
+   "body": "Rest your eyes on the falling water. Color comes out of it, runs down the valley and up into the sky. Do it again later and the ink comes back. The colors are ours. The water is his: he drew it with long quick strokes that all fall together.",
+   "sources": [
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "lines",
+   "element": "lines",
+   "title": "Shade made of lines",
+   "kind": "documented",
+   "body": "He had one pen, so light and shade had to be lines: close together in the dark, wide apart in the light. Lately the museum found that he worked in two rounds with two inks, over a first sketch in lead. Our lines follow the same rule.",
+   "sources": [
+    {
+     "title": "The diagnostic campaign on the first landscape by Leonardo, drawing 8P",
+     "publisher": "Gallerie degli Uffizi",
+     "url": "https://www.uffizi.it/en/news/diagnostic-campaign-first-landescape-leonardo-drawing-8p-opificio-pietre-dure",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "leonardo",
+   "element": "leonardo",
+   "title": "Twenty-one years old",
+   "kind": "reconstructed",
+   "body": "He was born near Vinci, not far from here, and was working in Florence. Nobody wrote down how he looked at this age, so his face and clothes are ours. He holds the pen in his left hand. Come close or touch his shoulder, and he looks up.",
+   "sources": [
+    {
+     "title": "Personal life of Leonardo da Vinci",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Personal_life_of_Leonardo_da_Vinci",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "leonardo-there",
+   "element": "leonardo",
+   "title": "Was he sitting here?",
+   "kind": "documented",
+   "body": "Nobody knows. The sheet may be drawn from life, or put together from things he remembered, or both. The museum also found marks pressed in by another sheet laid on top, as happens to paper that is in everyday use.",
+   "sources": [
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The diagnostic campaign on the first landscape by Leonardo, drawing 8P",
+     "publisher": "Gallerie degli Uffizi",
+     "url": "https://www.uffizi.it/en/news/diagnostic-campaign-first-landescape-leonardo-drawing-8p-opificio-pietre-dure",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Montalbano, on the map Windsor RL 12685",
+     "publisher": "La Toscana di Leonardo, Museo Galileo",
+     "url": "https://www.latoscanadileonardo.it/en/leonardo-s-maps/windsor-castle-rl-12685/montalbano-eng-rlw12685.html",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "sheet",
+   "element": "sheet",
+   "title": "Two hands wide",
+   "kind": "reconstructed",
+   "body": "This is the size it really is. All of this land is on it: the castle, the water, the plain, and mountains made with two or three lines. Bend down and compare.",
+   "sources": [
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "horse",
+   "element": "horse",
+   "title": "The horse",
+   "kind": "invented",
+   "body": "It is ours, but there is a reason for it: a small horse is pressed into the back of the sheet with a point that left no ink. Hold out a hand and it lowers its head. Stroke its neck, its face or its side.",
+   "sources": [
+    {
+     "title": "The diagnostic campaign on the first landscape by Leonardo, drawing 8P",
+     "publisher": "Gallerie degli Uffizi",
+     "url": "https://www.uffizi.it/en/news/diagnostic-campaign-first-landescape-leonardo-drawing-8p-opificio-pietre-dure",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "kite",
+   "element": "kite",
+   "title": "The first thing he remembered",
+   "kind": "documented",
+   "body": "Leonardo wrote that his earliest memory was of a kite, the bird, that came down to his cradle. Later he studied for years how such birds steer with their tails. Hold a hand up high and keep still, and this one comes down to you.",
+   "sources": [
+    {
+     "title": "The Notebooks of Leonardo da Vinci, chapter XXI: letters and personal records (translated by Jean Paul Richter)",
+     "publisher": "Wikisource",
+     "url": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/XXI",
+     "license": "public-domain: a translation of 1888 of words from about 1500",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/XXI",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He wrote this down many years later."
+     },
+     {
+      "who": "letter",
+      "text": "Among the first recollections of my infancy, a kite came to me and opened my mouth with its tail."
+     }
+    ]
+   }
+  },
+  {
+   "id": "castle",
+   "element": "castle",
+   "title": "Which castle?",
+   "kind": "documented",
+   "body": "Some said Montevettolini, but the Museo Galileo finds that too different from the drawing. It names Larciano as a place he may have made more beautiful than it was. The towers and walls here follow his few strokes.",
+   "sources": [
+    {
+     "title": "Montalbano, on the map Windsor RL 12685",
+     "publisher": "La Toscana di Leonardo, Museo Galileo",
+     "url": "https://www.latoscanadileonardo.it/en/leonardo-s-maps/windsor-castle-rl-12685/montalbano-eng-rlw12685.html",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "plain",
+   "element": "plain",
+   "title": "The plain below",
+   "kind": "documented",
+   "body": "The sheet may show the Val di Nievole and the marshes of Fucecchio, seen from the Montalbano hills. One likely spot is above Porciano. The museum calls the view idealized. Fields, hedges and boats are only a few strokes there, and ours are laid out after them.",
+   "sources": [
+    {
+     "title": "Montalbano, on the map Windsor RL 12685",
+     "publisher": "La Toscana di Leonardo, Museo Galileo",
+     "url": "https://www.latoscanadileonardo.it/en/leonardo-s-maps/windsor-castle-rl-12685/montalbano-eng-rlw12685.html",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "stronghold",
+   "element": "stronghold",
+   "title": "The far stronghold",
+   "kind": "documented",
+   "body": "The Museo Galileo names Monsummano Alto as the stronghold in the background. On the sheet it is not as big as a grain of rice, and still one sees two towers.",
+   "sources": [
+    {
+     "title": "Montalbano, on the map Windsor RL 12685",
+     "publisher": "La Toscana di Leonardo, Museo Galileo",
+     "url": "https://www.latoscanadileonardo.it/en/leonardo-s-maps/windsor-castle-rl-12685/montalbano-eng-rlw12685.html",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "mountains",
+   "element": "mountains",
+   "title": "Far things turn blue",
+   "kind": "documented",
+   "body": "The far mountains are two or three thin lines, much lighter than the rest: already here he knew that air lies between. Later he worked out the rule and wrote it down for painters.",
+   "sources": [
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Notebooks of Leonardo da Vinci, chapter VI: perspective of color and the air (translated by Jean Paul Richter)",
+     "publisher": "Wikisource",
+     "url": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VI",
+     "license": "public-domain: a translation of 1888 of words from about 1500",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VI",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "Years later he gave the reason."
+     },
+     {
+      "who": "letter",
+      "text": "A dark object will appear bluest in proportion as it has a greater mass of luminous atmosphere between it and the eye."
+     }
+    ]
+   }
+  },
+  {
+   "id": "rock",
+   "element": "rock",
+   "title": "Rock in beds",
+   "kind": "documented",
+   "body": "Look at how the cliff is drawn: level layers one on another, with upright cracks. In places the ink is so dense that the water and the rock run into one.",
+   "sources": [
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "trees",
+   "element": "trees",
+   "title": "Trees in a few strokes",
+   "kind": "documented",
+   "body": "The trunks are single lines and the leaves are quick strokes to and fro, as if the wind were in them. Later he wrote pages on how light falls through leaves.",
+   "sources": [
+    {
+     "title": "Paesaggio con fiume",
+     "publisher": "Italian Wikipedia",
+     "url": "https://it.wikipedia.org/wiki/Paesaggio_con_fiume",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Notebooks of Leonardo da Vinci, chapter VIII: botany for painters (translated by Jean Paul Richter)",
+     "publisher": "Wikisource",
+     "url": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VIII",
+     "license": "public-domain: a translation of 1888 of words from about 1500",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VIII",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "From his notes on trees."
+     },
+     {
+      "who": "letter",
+      "text": "The shadows of plants are never black, for where the atmosphere penetrates there can never be utter darkness."
+     }
+    ]
+   }
+  },
+  {
+   "id": "pool",
+   "element": "pool",
+   "title": "Water like hair",
+   "kind": "documented",
+   "body": "He watched water all his life and drew its curls again and again. He saw that it moves the way hair falls. The curls in the pool follow that idea. Throw in a stone, or put your hand to the water.",
+   "sources": [
+    {
+     "title": "The Notebooks of Leonardo da Vinci, chapter VII: on the proportions and movements (translated by Jean Paul Richter)",
+     "publisher": "Wikisource",
+     "url": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VII",
+     "license": "public-domain: a translation of 1888 of words from about 1500",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VII",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "His notebook says it like this."
+     },
+     {
+      "who": "letter",
+      "text": "Observe the motion of the surface of the water which resembles that of hair."
+     }
+    ]
+   }
+  },
+  {
+   "id": "cavern",
+   "element": "cavern",
+   "title": "Fear and desire",
+   "kind": "documented",
+   "body": "The hollow is ours, but he wrote of standing once before the mouth of a great cavern among dark rocks, bent down and peering in. Go through beside the water.",
+   "sources": [
+    {
+     "title": "The Notebooks of Leonardo da Vinci, chapter XXI: letters and personal records (translated by Jean Paul Richter)",
+     "publisher": "Wikisource",
+     "url": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/XXI",
+     "license": "public-domain: a translation of 1888 of words from about 1500",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/XXI",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He never says where the cavern was."
+     },
+     {
+      "who": "letter",
+      "text": "After having remained there some time, two contrary emotions arose in me, fear and desire."
+     }
+    ]
+   }
+  },
+  {
+   "id": "shells",
+   "element": "shells",
+   "title": "Shells far from the sea",
+   "kind": "documented",
+   "body": "He knew of shells in the rock, high in the hills, and did not believe that a flood had carried them there. They had lived where they lay. He concluded that the land had once been under water. These shells are ours.",
+   "sources": [
+    {
+     "title": "The Notebooks of Leonardo da Vinci, chapter XVI: physical geography (translated by Jean Paul Richter)",
+     "publisher": "Wikisource",
+     "url": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/XVI",
+     "license": "public-domain: a translation of 1888 of words from about 1500",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/XVI",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He put it in one line."
+     },
+     {
+      "who": "letter",
+      "text": "The ancient bottoms of the seas have become mountain ridges."
+     }
+    ]
+   }
+  },
+  {
+   "id": "stones",
+   "element": "stones",
+   "title": "Throw one",
+   "kind": "invented",
+   "body": "Take a stone and throw it into the pool. The rings go out through one another and none of them breaks. A new stone will be lying here before long.",
+   "sources": [
+    {
+     "title": "The Notebooks of Leonardo da Vinci, chapter VII: on the proportions and movements (translated by Jean Paul Richter)",
+     "publisher": "Wikisource",
+     "url": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VII",
+     "license": "public-domain: a translation of 1888 of words from about 1500",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  }
+ ]
+}

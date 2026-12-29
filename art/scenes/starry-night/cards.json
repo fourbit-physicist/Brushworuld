@@ -1,0 +1,660 @@
+{
+ "schema": "lucid.art-cards/1",
+ "scene": "starry-night",
+ "cards": [
+  {
+   "id": "painting",
+   "element": "painting",
+   "title": "The Starry Night",
+   "kind": "documented",
+   "body": "He painted it in mid-June 1889, by day, in his ground-floor studio at the asylum of Saint-Paul near Saint-Rémy. It begins from the view out of his east-facing bedroom window. Today it hangs in the Museum of Modern Art in New York. The ring at your feet leads back to the gallery.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "File: Van Gogh - Starry Night - Google Art Project.jpg",
+     "publisher": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-made",
+   "element": "painting",
+   "title": "How this place was made",
+   "kind": "invented",
+   "body": "Everything here is built from the canvas: its eleven stars, its moon, its pigments and the way its strokes turn. The canvas shows one part of the sky. The rest of the sky, the far side of the hills, the paths and whatever moves are ours, continued in his manner.",
+   "sources": [
+    {
+     "title": "File: Van Gogh - Starry Night - Google Art Project.jpg",
+     "publisher": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-words",
+   "element": "painting",
+   "title": "What he wrote of it",
+   "kind": "documented",
+   "body": "He was hard on it. In a letter to the painter Émile Bernard late in November 1889 he called it a failure, and said he had once more let himself be led astray into reaching for stars that are too big.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "morning-star",
+   "element": "morning-star",
+   "title": "What he wrote",
+   "kind": "documented",
+   "body": "Early in June 1889 he wrote to his brother Theo that he had seen the countryside from his window long before sunrise, with nothing but the morning star, which looked very big. Venus was near its brightest at dawn that spring. The large white star right of the cypress is taken to be Venus.",
+   "sources": [
+    {
+     "title": "His letter to Theo, June 1889, in his French (old number 593)",
+     "publisher": "Brieven aan zijn broeder, 1914, at DBNL",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Letter to Theo van Gogh, Saint-Rémy, about 31 May to 6 June 1889 (old number 593, new number 777)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/20/593.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "In June, 1889, he wrote to his brother, Theo."
+     },
+     {
+      "who": "letter",
+      "text": "This morning, long before the sun was up, I looked out over the countryside from my window. And there was only the morning star. It seemed very large."
+     }
+    ]
+   },
+   "reviewed": null
+  },
+  {
+   "id": "moon",
+   "element": "moon",
+   "title": "A moon he did not see",
+   "kind": "documented",
+   "body": "When he wrote that the picture was done, the Moon was waning gibbous, so this crescent is not the Moon of that night. One astronomer reads the sky as 25 May 1889, a study of 2026 as 22 July, and others as a composite of several nights. They do not agree.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Nights of Vincent van Gogh (3): The Starry Night of Saint-Rémy-de-Provence",
+     "publisher": "Jean-Pierre Luminet, Futura",
+     "url": "https://blogs.futura-sciences.com/e-luminet/?p=2334",
+     "license": "all rights reserved; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Van Gogh's Starry Night shows a real night sky, study suggests",
+     "publisher": "Astronomy magazine",
+     "url": "https://www.astronomy.com/science/van-goghs-starry-night-shows-a-real-night-sky-study-suggests/",
+     "license": "all rights reserved; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "great-swirl",
+   "element": "great-swirl",
+   "title": "The great swirl",
+   "kind": "documented",
+   "body": "Nobody knows what it is. The astronomer Charles Whitney thought the swirls could be wind, the mistral that blew through his months in Provence. Jean-Pierre Luminet thinks cloud more likely than a spiral nebula.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Nights of Vincent van Gogh (4): The Starry Night of Saint-Rémy-de-Provence, continued",
+     "publisher": "Jean-Pierre Luminet, Futura",
+     "url": "https://blogs.futura-sciences.com/e-luminet/?p=2397",
+     "license": "all rights reserved; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "great-swirl-moves",
+   "element": "great-swirl",
+   "title": "Why the sky moves",
+   "kind": "invented",
+   "body": "The canvas is still. Here every stroke lies along one wind that turns around each star and coils into the swirl, and the strokes drift along it. The directions are read from the canvas; the motion is ours.",
+   "sources": [
+    {
+     "title": "File: Van Gogh - Starry Night - Google Art Project.jpg",
+     "publisher": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "stars",
+   "element": "stars",
+   "title": "Eleven stars",
+   "kind": "documented",
+   "body": "The canvas has eleven stars and the Moon. The art historian Albert Boime found the constellation Aries among them; the astronomer Charles Whitney doubted it. Both agree Venus was in that sky. The stars beyond the canvas's edge are ours.",
+   "sources": [
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "heard": {
+    "from": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "In September, 1888, he wrote to his sister."
+     },
+     {
+      "who": "letter",
+      "text": "It often seems to me, that the night is even richer in color than the day."
+     },
+     {
+      "who": "letter",
+      "text": "Look closely... and you'll see that some stars are lemon yellow. Others burn pink, or green... or the blue of forget-me-nots."
+     }
+    ]
+   },
+   "reviewed": null
+  },
+  {
+   "id": "sky",
+   "element": "sky",
+   "title": "The blues and yellows",
+   "kind": "documented",
+   "body": "Analysis of the canvas found ultramarine and cobalt blue in the sky, and Indian yellow with zinc yellow in the stars and the Moon. The colors here were read from a photograph of the canvas, stroke by stroke where we could.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "File: Van Gogh - Starry Night - Google Art Project.jpg",
+     "publisher": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "cypress",
+   "element": "cypress",
+   "title": "The cypress",
+   "kind": "documented",
+   "body": "He painted the view from his window twenty-one times, and cypresses stand beyond the field's far wall in fifteen. Here and in one other he made them far larger and nearer than they were. Scholars disagree on whether any could be seen to the east at all.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "cypress-words",
+   "element": "cypress",
+   "title": "What he wrote",
+   "kind": "documented",
+   "body": "A week after this picture he wrote to Theo that the cypresses were always in his thoughts, that he wanted to make something of them like his sunflower canvases, and that it astonished him nobody had yet painted them as he saw them. He called their green a difficult bottle green.",
+   "sources": [
+    {
+     "title": "His letter to Theo, June 1889, in his French (old number 596)",
+     "publisher": "Brieven aan zijn broeder, 1914, at DBNL",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "A week after this picture, he wrote to Theo."
+     },
+     {
+      "who": "letter",
+      "text": "The cypresses are always on my mind. I'd like to make something of them, like the canvases of the sunflowers. It astonishes me, that no one has painted them yet, the way I see them."
+     },
+     {
+      "who": "letter",
+      "text": "In their lines, and their proportions... they're as beautiful as an Egyptian obelisk."
+     }
+    ]
+   },
+   "reviewed": null
+  },
+  {
+   "id": "village",
+   "element": "village",
+   "title": "A village that is not there",
+   "kind": "documented",
+   "body": "The village is the one thing in the picture that could not be seen from his window. It comes from a sketch made on a hillside above Saint-Rémy, or from memory of the Netherlands. Either way he added it. Its lit windows and its lanes are ours to walk.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Nights of Vincent van Gogh (4): The Starry Night of Saint-Rémy-de-Provence, continued",
+     "publisher": "Jean-Pierre Luminet, Futura",
+     "url": "https://blogs.futura-sciences.com/e-luminet/?p=2397",
+     "license": "all rights reserved; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "steeple",
+   "element": "steeple",
+   "title": "The steeple",
+   "kind": "documented",
+   "body": "The curator Ronald Pickvance found the steeple more Dutch than Provençal, a blend of several he had drawn in Nuenen years before. Luminet notes that its needle spire is unlike the church of Saint-Rémy.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Nights of Vincent van Gogh (4): The Starry Night of Saint-Rémy-de-Provence, continued",
+     "publisher": "Jean-Pierre Luminet, Futura",
+     "url": "https://blogs.futura-sciences.com/e-luminet/?p=2397",
+     "license": "all rights reserved; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "hills",
+   "element": "hills",
+   "title": "The Alpilles",
+   "kind": "documented",
+   "body": "The hills are the Alpilles, the low range beside Saint-Rémy. Luminet finds their outline on the canvas fairly faithful to the real one. How far they stand from you here is our guess.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Nights of Vincent van Gogh (4): The Starry Night of Saint-Rémy-de-Provence, continued",
+     "publisher": "Jean-Pierre Luminet, Futura",
+     "url": "https://blogs.futura-sciences.com/e-luminet/?p=2397",
+     "license": "all rights reserved; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "wheat",
+   "element": "wheat",
+   "title": "What he wrote",
+   "kind": "documented",
+   "body": "About 23 May 1889 he wrote to Theo that through the iron-barred window he could see an enclosed square of wheat. That field is the ground of all twenty-one pictures of this view. The canvas shows none of it at night, so the wheat on this hill is ours.",
+   "sources": [
+    {
+     "title": "His letter to Theo, May 1889, in his French (old number 592)",
+     "publisher": "Brieven aan zijn broeder, 1914, at DBNL",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Letter to Theo van Gogh, Saint-Rémy, about 23 May 1889 (old number 592, new number 776)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/20/592.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "In May, 1889, from the asylum, he wrote to Theo."
+     },
+     {
+      "who": "letter",
+      "text": "Through the iron-barred window, I can see a square of wheat, in an enclosure... And above it, in the morning, I see the sun rise in its glory."
+     }
+    ]
+   },
+   "reviewed": null
+  },
+  {
+   "id": "olive-trees",
+   "element": "olive-trees",
+   "title": "The olive trees",
+   "kind": "documented",
+   "body": "In the letter that reports this picture he sets it beside a landscape of olive trees he had just painted, and speaks of the two together as kin in feeling to the new work of Gauguin and Bernard. The rounded trees below the hills are taken from the canvas.",
+   "sources": [
+    {
+     "title": "Letter to Theo van Gogh, Saint-Rémy, on or about 18 June 1889 (old number 595, new number 782)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/20/595.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "his-window",
+   "element": "his-window",
+   "title": "His window",
+   "kind": "documented",
+   "body": "He lived in the asylum of Saint-Paul de Mausole from 8 May 1889 to 16 May 1890. His bedroom was on the upper floor, facing east, behind an iron-barred window; he was not allowed to paint there, only to draw. The building here is a plain stand-in, set where it suits this place.",
+   "sources": [
+    {
+     "title": "The Starry Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/The_Starry_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Saint-Paul de Mausole",
+     "publisher": "Saint-Paul de Mausole, official site",
+     "url": "https://www.saintpauldemausole.fr/",
+     "license": "all rights reserved; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Letter to Theo van Gogh, Saint-Rémy, about 23 May 1889 (old number 592, new number 776)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/20/592.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "irises",
+   "element": "irises",
+   "title": "Irises",
+   "kind": "documented",
+   "body": "He painted Irises in May 1889, shortly after he arrived at the asylum, from the flowers of its walled garden. The picture is in the J. Paul Getty Museum in Los Angeles. The Starry Night has no flowers. These are his irises, set beside where you first stand.",
+   "sources": [
+    {
+     "title": "Irises (painting)",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Irises_(painting)",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "poppies",
+   "element": "poppies",
+   "title": "Poppies",
+   "kind": "documented",
+   "body": "Poppies and Butterflies, painted in April or May 1890, shows red poppies and pale yellow butterflies on twisting dark stems. It is in the Van Gogh Museum in Amsterdam. The Starry Night has no flowers. These are his poppies, set in this wheat, dark red by night. They bend when you pass.",
+   "sources": [
+    {
+     "title": "Butterflies (Van Gogh series)",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Butterflies_(Van_Gogh_series)",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "lantern",
+   "element": "lantern",
+   "title": "A lantern to carry",
+   "kind": "invented",
+   "body": "This lantern is ours; there is none on the canvas. Close your hand on its ring to take it, or point at it and close your hand to call it. The strokes around you turn to his yellows, as the walls do under the village's lit windows. Moths will find it.",
+   "sources": [
+    {
+     "title": "File: Van Gogh - Starry Night - Google Art Project.jpg",
+     "publisher": "Wikimedia Commons",
+     "url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "cat",
+   "element": "cat",
+   "title": "The black cat",
+   "kind": "documented",
+   "body": "In July 1890, at Auvers, he painted Daubigny's Garden with a black cat crossing the grass in front. In a second version the cat was later painted over. The Starry Night has no animals. This cat is his, brought here to keep you company.",
+   "sources": [
+    {
+     "title": "Daubigny's Garden",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Daubigny%27s_Garden",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "cat-ways",
+   "element": "cat",
+   "title": "What the cat does",
+   "kind": "invented",
+   "body": "It follows when you walk and sits when you stop. Hold a hand near its head and it pushes up into it. Throw a stone and it goes after it. None of that is from his painting: it is how a cat is.",
+   "sources": [
+    {
+     "title": "Daubigny's Garden",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Daubigny%27s_Garden",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "crows",
+   "element": "crows",
+   "title": "The crows",
+   "kind": "documented",
+   "body": "Wheatfield with Crows, painted at Auvers in July 1890, shows a dark sky full of crows over ripe wheat. It is often called his last painting, though his letters suggest it was finished around 10 July, before others. The Starry Night has no birds. These are his crows, hidden in this wheat until you come near.",
+   "sources": [
+    {
+     "title": "Wheatfield with Crows",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Wheatfield_with_Crows",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "moths",
+   "element": "moths",
+   "title": "The great moth",
+   "kind": "documented",
+   "body": "In May 1889, in the asylum's garden, he began a painting of a very large moth, which he called a death's head moth. The picture is now known as the Great Peacock Moth, or Emperor Moth. That moth is Europe's largest, with wings up to 20 centimeters across. Here its kind comes to whatever is lit.",
+   "sources": [
+    {
+     "title": "Butterflies (Van Gogh series)",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Butterflies_(Van_Gogh_series)",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Saturnia pyri",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Saturnia_pyri",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "almond-tree",
+   "element": "almond-tree",
+   "title": "Almond blossom",
+   "kind": "documented",
+   "body": "On 31 January 1890 his brother Theo wrote that a son had been born and named Vincent. He began a picture for the child's room: branches of white almond blossom against a blue sky. Almond trees flower at winter's end. This one flowers in June, because this place is a picture and not a season.",
+   "sources": [
+    {
+     "title": "Almond Blossoms",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Almond_Blossoms",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  }
+ ]
+}

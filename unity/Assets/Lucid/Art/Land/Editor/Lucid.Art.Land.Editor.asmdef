@@ -1,0 +1,12 @@
+{
+    "name": "Lucid.Art.Land.Editor",
+    "rootNamespace": "LucidArtEditor",
+    "references": [
+        "Lucid.Art",
+        "Lucid.Wonder"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "autoReferenced": false
+}

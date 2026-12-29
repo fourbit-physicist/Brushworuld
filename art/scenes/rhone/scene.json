@@ -1,0 +1,301 @@
+{
+ "schema": "lucid.art-scene/1",
+ "id": "rhone",
+ "title": "Starry Night Over the Rhône",
+ "artist": "Vincent van Gogh",
+ "painted": {
+  "date": "1888-09-28",
+  "certainty": "about",
+  "source": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+  "note": "He described the finished canvas to his brother at the end of September 1888."
+ },
+ "place": {
+  "name": "The bank of the Rhône by Place Lamartine, Arles",
+  "lat": 43.6825,
+  "lon": 4.6303,
+  "source": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+  "note": "This is the picture, built to be walked in, and not a survey of the real river."
+ },
+ "moment": {
+  "date": "1888-09-28",
+  "local_time": "22:00",
+  "basis": "reconstructed",
+  "note": "He painted at night by gaslight. The hour is ours, and the true place of the Great Bear is worked out for it."
+ },
+ "painting": {
+  "holder": "Musée d'Orsay, Paris",
+  "catalog": [
+   "F474",
+   "JH1592"
+  ],
+  "size_cm": [
+   92.0,
+   72.5
+  ],
+  "image": null
+ },
+ "frame": "x to the right, y up, z into the picture, in meters. The origin is where he stood on the quay. A height is above the ground at that spot, or above the quay out over the river.",
+ "approach": "Every painting here is a world of its own to walk in. What lies behind him and beyond the frame is not on the canvas and is ours.",
+ "layout": [
+  {
+   "key": "eye_height",
+   "value": 1.62,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "He stood up on the quay. The couple's heads lie so far below the far water's edge that they must be a little over three meters lower."
+  },
+  {
+   "key": "reach",
+   "value": 400.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "How far away a thing may be and still be pointed at."
+  }
+ ],
+ "not_yet": [
+  "The two small sketches he sent in letters, with a longer sandbank."
+ ],
+ "viewpoints": [
+  {
+   "id": "easel",
+   "title": "Where he stood",
+   "basis": "invented",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0,
+   "start": true,
+   "note": "Where the picture is seen as he framed it."
+  },
+  {
+   "id": "bank",
+   "title": "On the bank",
+   "basis": "invented",
+   "position": [
+    0.6,
+    0.0,
+    6.0
+   ],
+   "yaw": 20.0
+  },
+  {
+   "id": "boats",
+   "title": "By the boats",
+   "basis": "invented",
+   "position": [
+    1.9,
+    0.0,
+    19.4
+   ],
+   "yaw": 340.0
+  },
+  {
+   "id": "stones",
+   "title": "At the water's edge",
+   "basis": "invented",
+   "position": [
+    6.6,
+    0.0,
+    15.6
+   ],
+   "yaw": 30.0
+  },
+  {
+   "id": "afloat",
+   "title": "In the boat",
+   "basis": "invented",
+   "position": [
+    -2.2,
+    0.0,
+    21.4
+   ],
+   "yaw": 340.0,
+   "note": "Ours. It moves: the spot goes with the boat."
+  },
+  {
+   "id": "quay",
+   "title": "Along the quay",
+   "basis": "invented",
+   "position": [
+    -21.6,
+    0.0,
+    12.0
+   ],
+   "yaw": 40.0
+  },
+  {
+   "id": "north",
+   "title": "Facing north",
+   "basis": "invented",
+   "position": [
+    18.0,
+    0.0,
+    -4.0
+   ],
+   "yaw": 120.0
+  }
+ ],
+ "elements": [
+  {
+   "id": "painting",
+   "title": "The painting",
+   "basis": "documented",
+   "anchor": [
+    1.7,
+    1.3,
+    -2.3
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "bear",
+   "title": "The Great Bear",
+   "basis": "documented",
+   "anchor": [
+    6.0,
+    27.5,
+    97.0
+   ],
+   "radius": 15.0
+  },
+  {
+   "id": "lights",
+   "title": "Gold on the water",
+   "basis": "documented",
+   "anchor": [
+    -3.1,
+    -3.5,
+    37.0
+   ],
+   "radius": 2.6
+  },
+  {
+   "id": "lovers",
+   "title": "The two lovers",
+   "basis": "documented",
+   "anchor": [
+    3.1,
+    -1.9,
+    9.8
+   ],
+   "radius": 0.5,
+   "note": "They move: the anchor is where they stand on the canvas."
+  },
+  {
+   "id": "boats",
+   "title": "The boats",
+   "basis": "documented",
+   "anchor": [
+    -0.75,
+    -3.0,
+    21.3
+   ],
+   "radius": 1.3
+  },
+  {
+   "id": "sand",
+   "title": "The heaps of sand",
+   "basis": "documented",
+   "anchor": [
+    3.3,
+    -2.9,
+    17.7
+   ],
+   "radius": 1.1
+  },
+  {
+   "id": "gaslight",
+   "title": "The gaslight",
+   "basis": "documented",
+   "anchor": [
+    -1.9,
+    3.3,
+    -1.1
+   ],
+   "radius": 0.4
+  },
+  {
+   "id": "town",
+   "title": "The town",
+   "basis": "documented",
+   "anchor": [
+    -54.0,
+    9.5,
+    118.0
+   ],
+   "radius": 7.0
+  },
+  {
+   "id": "bridge",
+   "title": "The iron bridge",
+   "basis": "documented",
+   "anchor": [
+    42.0,
+    2.6,
+    248.0
+   ],
+   "radius": 14.0
+  },
+  {
+   "id": "quay",
+   "title": "The quay",
+   "basis": "documented",
+   "anchor": [
+    -20.3,
+    0.1,
+    16.0
+   ],
+   "radius": 1.4
+  },
+  {
+   "id": "true-bear",
+   "title": "The Bear as it stood",
+   "basis": "reconstructed",
+   "anchor": [
+    84.0,
+    24.5,
+    -49.0
+   ],
+   "radius": 15.0,
+   "note": "Worked out from the places of the seven stars for Arles at ten in the evening on 28 September 1888."
+  },
+  {
+   "id": "frogs",
+   "title": "The frogs",
+   "basis": "invented",
+   "anchor": [
+    7.9,
+    -3.3,
+    15.0
+   ],
+   "radius": 0.3,
+   "note": "Ours. They move."
+  },
+  {
+   "id": "heron",
+   "title": "The heron",
+   "basis": "invented",
+   "anchor": [
+    -11.9,
+    -2.9,
+    10.3
+   ],
+   "radius": 0.5,
+   "note": "Ours. It moves."
+  },
+  {
+   "id": "stones",
+   "title": "The flat stones",
+   "basis": "invented",
+   "anchor": [
+    7.3,
+    -3.35,
+    15.4
+   ],
+   "radius": 0.35,
+   "note": "Ours."
+  }
+ ]
+}

@@ -1,0 +1,270 @@
+{
+ "schema": "lucid.art-scene/1",
+ "id": "night-road",
+ "title": "Road with Cypress and Star",
+ "artist": "Vincent van Gogh",
+ "painted": {
+  "date": "1890-05-15",
+  "certainty": "about",
+  "source": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star",
+  "note": "May 1890, in his last days in Saint-Rémy. The day is not known."
+ },
+ "place": {
+  "name": "A road near Saint-Rémy-de-Provence",
+  "lat": 43.789,
+  "lon": 4.831,
+  "source": "https://en.wikipedia.org/wiki/Road_with_Cypress_and_Star",
+  "note": "No such road is known for certain. This is the picture, built to be walked in."
+ },
+ "moment": {
+  "date": "1890-05-15",
+  "local_time": "20:30",
+  "basis": "reconstructed",
+  "note": "An evening with a thin moon. The hour is ours."
+ },
+ "painting": {
+  "holder": "Kröller-Müller Museum, Otterlo",
+  "catalog": [
+   "F683",
+   "JH1982"
+  ],
+  "size_cm": [
+   73.0,
+   92.0
+  ],
+  "image": null
+ },
+ "frame": "x to the right, y up, z into the picture, in meters. A height is above the ground at that spot. The origin is on the road, a little before the cypress.",
+ "approach": "Every painting here is a world of its own to walk in. What lies behind him and beyond the frame is not on the canvas and is ours.",
+ "layout": [
+  {
+   "key": "eye_height",
+   "value": 1.62,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "He stood on a bank: the two men are seen from above."
+  },
+  {
+   "key": "reach",
+   "value": 400.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "How far away a thing may be and still be pointed at."
+  }
+ ],
+ "not_yet": [
+  "The little drawing of this picture in his letter to Gauguin."
+ ],
+ "viewpoints": [
+  {
+   "id": "easel",
+   "title": "Where he stood",
+   "basis": "invented",
+   "position": [
+    2.0,
+    0.0,
+    -20.0
+   ],
+   "yaw": 350.0,
+   "start": true,
+   "note": "Where the picture is seen as he framed it."
+  },
+  {
+   "id": "cypress",
+   "title": "Under the cypress",
+   "basis": "invented",
+   "position": [
+    2.6,
+    0.0,
+    -2.6
+   ],
+   "yaw": 318.0
+  },
+  {
+   "id": "canes",
+   "title": "At the edge of the canes",
+   "basis": "invented",
+   "position": [
+    -2.2,
+    0.0,
+    -11.0
+   ],
+   "yaw": 300.0
+  },
+  {
+   "id": "stone",
+   "title": "By the milestone",
+   "basis": "invented",
+   "position": [
+    5.4,
+    0.0,
+    -9.6
+   ],
+   "yaw": 25.0
+  },
+  {
+   "id": "inn",
+   "title": "Before the inn",
+   "basis": "invented",
+   "position": [
+    8.4,
+    0.0,
+    41.6
+   ],
+   "yaw": 28.0
+  },
+  {
+   "id": "back",
+   "title": "Looking back",
+   "basis": "invented",
+   "position": [
+    9.6,
+    0.0,
+    25.0
+   ],
+   "yaw": 196.0
+  }
+ ],
+ "elements": [
+  {
+   "id": "painting",
+   "title": "The painting",
+   "basis": "documented",
+   "anchor": [
+    4.4,
+    1.3,
+    -21.8
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "cypress",
+   "title": "The cypress",
+   "basis": "documented",
+   "anchor": [
+    -0.2,
+    3.2,
+    0.5
+   ],
+   "radius": 1.6
+  },
+  {
+   "id": "star",
+   "title": "The great star",
+   "basis": "documented",
+   "anchor": [
+    -82.0,
+    78.0,
+    200.0
+   ],
+   "radius": 12.0,
+   "note": "It hangs with the sky: the place says where."
+  },
+  {
+   "id": "small-star",
+   "title": "The small star",
+   "basis": "documented",
+   "anchor": [
+    -115.0,
+    50.0,
+    190.0
+   ],
+   "radius": 7.0,
+   "note": "It hangs with the sky: the place says where."
+  },
+  {
+   "id": "moon",
+   "title": "The thin moon",
+   "basis": "documented",
+   "anchor": [
+    -5.0,
+    100.0,
+    206.0
+   ],
+   "radius": 12.0,
+   "note": "It hangs with the sky: the place says where."
+  },
+  {
+   "id": "walkers",
+   "title": "The two walkers",
+   "basis": "documented",
+   "anchor": [
+    1.2,
+    1.3,
+    -9.0
+   ],
+   "radius": 0.5,
+   "note": "They move."
+  },
+  {
+   "id": "cart",
+   "title": "The yellow cart",
+   "basis": "documented",
+   "anchor": [
+    9.0,
+    1.9,
+    22.0
+   ],
+   "radius": 1.0,
+   "note": "It moves."
+  },
+  {
+   "id": "horse",
+   "title": "The horse",
+   "basis": "documented",
+   "anchor": [
+    8.0,
+    1.5,
+    19.0
+   ],
+   "radius": 0.6,
+   "note": "It moves."
+  },
+  {
+   "id": "inn",
+   "title": "The old inn",
+   "basis": "documented",
+   "anchor": [
+    11.4,
+    1.5,
+    45.4
+   ],
+   "radius": 1.6
+  },
+  {
+   "id": "canes",
+   "title": "The tall canes",
+   "basis": "documented",
+   "anchor": [
+    -5.4,
+    1.4,
+    -9.0
+   ],
+   "radius": 0.9
+  },
+  {
+   "id": "owl",
+   "title": "The little owl",
+   "basis": "invented",
+   "anchor": [
+    6.6,
+    0.8,
+    -7.4
+   ],
+   "radius": 0.25,
+   "note": "Ours."
+  },
+  {
+   "id": "fireflies",
+   "title": "The fireflies",
+   "basis": "invented",
+   "anchor": [
+    -3.0,
+    0.8,
+    -12.0
+   ],
+   "radius": 0.4,
+   "note": "Ours. They move."
+  }
+ ]
+}

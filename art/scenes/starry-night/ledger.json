@@ -1,0 +1,1392 @@
+{
+ "schema": "lucid.art-ledger/1",
+ "scene": "starry-night",
+ "note": "One row per asset this scene alone uses.",
+ "rows": [
+  {
+   "id": "generated-sn-blossom",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-blossom.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-bush",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-bush.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-cat",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-cat.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-church",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-church.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-cobble",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-cobble.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-crow",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-crow.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-cypress",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-cypress.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-door",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-door.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-eye",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-eye.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-frame",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-frame.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-grass",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-grass.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-ground",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-ground.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-hill",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-hill.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-iris",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-iris.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-iron",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-iron.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-lantern",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-lantern.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-leaf",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-leaf.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-moth",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-moth.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-olive",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-olive.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-pane",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-pane.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-path",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-path.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-pebble",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-pebble.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-poppy",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-poppy.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-pot",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-pot.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-rock",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-rock.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-roof",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-roof.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-shade",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-shade.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-shutter",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-shutter.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-sky",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-sky.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-heaven",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-heaven.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-stone",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-stone.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-trunk",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-trunk.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-wall-green",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-wall-green.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-wall-warm",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-wall-warm.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-wall",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-wall.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-wheat",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-wheat.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-window",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-window.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-paint-strokes",
+   "path": "Generated/Resources/LucidArtGen/paint-strokes.png",
+   "type": "texture",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-air",
+   "path": "Resources/LucidArtSound/air.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0904.html",
+   "attribution": "Wind in trees (0904), two moments of it, one for each ear. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-bell-0",
+   "path": "Resources/LucidArtSound/bell-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3446.html",
+   "attribution": "Church bell at one o'clock (3446), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-bell-1",
+   "path": "Resources/LucidArtSound/bell-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3445.html",
+   "attribution": "Church bell at five o'clock (3445), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-crickets",
+   "path": "Resources/LucidArtSound/crickets.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/Render.cs, then ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-crow-0",
+   "path": "Resources/LucidArtSound/crow-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3462.html",
+   "attribution": "Carrion crow (3462), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-crow-1",
+   "path": "Resources/LucidArtSound/crow-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3465.html",
+   "attribution": "Carrion crow (3465), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-crow-2",
+   "path": "Resources/LucidArtSound/crow-2.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3465.html",
+   "attribution": "Carrion crow (3465), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-crow-3",
+   "path": "Resources/LucidArtSound/crow-3.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3462.html",
+   "attribution": "Carrion crow (3462), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-grass-0",
+   "path": "Resources/LucidArtSound/grass-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0854.html",
+   "attribution": "Steps in short grass (0854), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-grass-1",
+   "path": "Resources/LucidArtSound/grass-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0854.html",
+   "attribution": "Steps in short grass (0854), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-grass-2",
+   "path": "Resources/LucidArtSound/grass-2.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0854.html",
+   "attribution": "Steps in short grass (0854), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-grass-3",
+   "path": "Resources/LucidArtSound/grass-3.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0854.html",
+   "attribution": "Steps in short grass (0854), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-grass-4",
+   "path": "Resources/LucidArtSound/grass-4.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0854.html",
+   "attribution": "Steps in short grass (0854), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-grass-5",
+   "path": "Resources/LucidArtSound/grass-5.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0854.html",
+   "attribution": "Steps in short grass (0854), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-grass-6",
+   "path": "Resources/LucidArtSound/grass-6.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0854.html",
+   "attribution": "Steps in short grass (0854), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-grass-7",
+   "path": "Resources/LucidArtSound/grass-7.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0854.html",
+   "attribution": "Steps in short grass (0854), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-owl-0",
+   "path": "Resources/LucidArtSound/owl-0.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/Render.cs, then ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-owl-1",
+   "path": "Resources/LucidArtSound/owl-1.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/Render.cs, then ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-owl-2",
+   "path": "Resources/LucidArtSound/owl-2.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/Render.cs, then ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-owl-3",
+   "path": "Resources/LucidArtSound/owl-3.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/Render.cs, then ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-path-0",
+   "path": "Resources/LucidArtSound/path-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3216.html",
+   "attribution": "Steps on a mountain path (3216), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-path-1",
+   "path": "Resources/LucidArtSound/path-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3216.html",
+   "attribution": "Steps on a mountain path (3216), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-path-2",
+   "path": "Resources/LucidArtSound/path-2.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3216.html",
+   "attribution": "Steps on a mountain path (3216), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-path-3",
+   "path": "Resources/LucidArtSound/path-3.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3216.html",
+   "attribution": "Steps on a mountain path (3216), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-path-4",
+   "path": "Resources/LucidArtSound/path-4.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3216.html",
+   "attribution": "Steps on a mountain path (3216), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-path-5",
+   "path": "Resources/LucidArtSound/path-5.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3216.html",
+   "attribution": "Steps on a mountain path (3216), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-path-6",
+   "path": "Resources/LucidArtSound/path-6.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3216.html",
+   "attribution": "Steps on a mountain path (3216), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-path-7",
+   "path": "Resources/LucidArtSound/path-7.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3216.html",
+   "attribution": "Steps on a mountain path (3216), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-piano",
+   "path": "Resources/LucidArtSound/piano.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Versilian Studios, Sam Gossner",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE",
+   "attribution": "Piano of VSCO 2 Community Edition, playing the opening of Erik Satie's first Gymnopedie (1888), itself in the public domain. Versilian Studios, Sam Gossner.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-purr",
+   "path": "Resources/LucidArtSound/purr.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s1010.html",
+   "attribution": "Cat purring (1010), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-stone-0",
+   "path": "Resources/LucidArtSound/stone-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0606.html",
+   "attribution": "A shoe on a stone staircase (0606), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-stone-1",
+   "path": "Resources/LucidArtSound/stone-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0606.html",
+   "attribution": "A shoe on a stone staircase (0606), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-stone-2",
+   "path": "Resources/LucidArtSound/stone-2.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0606.html",
+   "attribution": "A shoe on a stone staircase (0606), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-stone-3",
+   "path": "Resources/LucidArtSound/stone-3.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0606.html",
+   "attribution": "A shoe on a stone staircase (0606), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-stone-4",
+   "path": "Resources/LucidArtSound/stone-4.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0606.html",
+   "attribution": "A shoe on a stone staircase (0606), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-stone-5",
+   "path": "Resources/LucidArtSound/stone-5.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0606.html",
+   "attribution": "A shoe on a stone staircase (0606), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-stone-6",
+   "path": "Resources/LucidArtSound/stone-6.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0606.html",
+   "attribution": "A shoe on a stone staircase (0606), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-stone-7",
+   "path": "Resources/LucidArtSound/stone-7.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0606.html",
+   "attribution": "A shoe on a stone staircase (0606), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-strings",
+   "path": "Resources/LucidArtSound/strings.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Versilian Studios, Sam Gossner",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://github.com/sgossner/VSCO-2-CE",
+   "attribution": "Cello, viola and violin of VSCO 2 Community Edition, played from a score written here. Versilian Studios, Sam Gossner.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-trees",
+   "path": "Resources/LucidArtSound/trees.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0904.html",
+   "attribution": "Wind in trees (0904), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-wheat",
+   "path": "Resources/LucidArtSound/wheat.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0908.html",
+   "attribution": "Wind in tall grass (0908), with a dry hiss made in code laid under it. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-morning-star",
+   "path": "Resources/LucidArtLetters/starry-night-morning-star.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: our translation of his French, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the letter itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-stars",
+   "path": "Resources/LucidArtLetters/starry-night-stars.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: our translation of his French, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the letter itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-cypress-words",
+   "path": "Resources/LucidArtLetters/starry-night-cypress-words.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: our translation of his French, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the letter itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-wheat",
+   "path": "Resources/LucidArtLetters/starry-night-wheat.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: our translation of his French, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the letter itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "picture-starry-night",
+   "path": "Pictures/starry-night.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1889; photograph from the Google Art Project",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg",
+   "attribution": "Vincent van Gogh, The Starry Night, 1889. The Museum of Modern Art, New York. Google Art Project, by way of Wikimedia Commons; made smaller here.",
+   "retrieved": "2026-12-24",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-picture-starry-night",
+   "path": "Generated/Resources/LucidArtGen/Materials/picture-starry-night.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  }
+ ]
+}

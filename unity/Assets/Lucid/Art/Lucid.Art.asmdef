@@ -1,0 +1,19 @@
+{
+    "name": "Lucid.Art",
+    "rootNamespace": "Lucid.Art",
+    "references": [
+        "UnityEngine.UI",
+        "Lucid.Wonder",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

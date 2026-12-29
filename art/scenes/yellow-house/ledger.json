@@ -1,0 +1,2068 @@
+{
+ "schema": "lucid.art-ledger/1",
+ "scene": "yellow-house",
+ "note": "One row per asset this scene alone uses.",
+ "rows": [
+  {
+   "id": "generated-picture-yellow-house",
+   "path": "Generated/Resources/LucidArtGen/Materials/picture-yellow-house.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-bedroom",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-bedroom.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-orchard",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-orchard.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-farm",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-farm.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-lemons",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-lemons.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-peach",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-peach.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-boch",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-boch.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-milliet",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-milliet.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-tree",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-tree.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-sky",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-sky.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-heaven",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-heaven.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-shade",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-shade.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-wall",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-wall.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-line",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-line.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-ochre",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-ochre.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-ochre-line",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-ochre-line.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-cream",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-cream.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-pale",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-pale.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-pink",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-pink.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-terra",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-terra.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-bridge",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-bridge.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-frame",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-frame.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-shutter",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-shutter.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-door",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-door.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-gray",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-gray.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-ochredoor",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-ochredoor.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-pane",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-pane.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-window",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-window.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-stone",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-stone.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-roof",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-roof.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-iron",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-iron.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-lamp",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-lamp.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-ground",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-ground.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-dab",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-dab.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-dab-pale",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-dab-pale.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-sand",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-sand.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-pavement",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-pavement.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-curb",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-curb.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-awning",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-awning.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-wood",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-wood.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-red",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-red.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-lemon",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-lemon.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-blue",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-blue.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-bark",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-bark.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-leaf",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-leaf.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-leaf-dark",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-leaf-dark.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-leaf-ochre",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-leaf-ochre.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-grass",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-grass.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-lawn",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-lawn.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-rose",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-rose.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-petal",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-petal.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-seed",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-seed.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-wheat",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-wheat.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-hills",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-hills.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-marble",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-marble.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-steam",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-steam.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-train",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-train.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-sulfur",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-sulfur.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-white",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-white.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-violet",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-violet.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-lilac",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-lilac.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-green",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-green.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-day",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-day.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-limepane",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-limepane.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-tile",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-tile.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-redfloor",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-redfloor.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-joint",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-joint.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-plank",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-plank.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-pine",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-pine.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-walnut",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-walnut.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-butter",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-butter.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-rush",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-rush.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-orange",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-orange.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-scarlet",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-scarlet.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-bluecover",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-bluecover.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-sheet",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-sheet.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-pillow",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-pillow.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-linen",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-linen.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-basin",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-basin.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-glass",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-glass.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-blueline",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-blueline.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-jug",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-jug.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-bluepot",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-bluepot.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-print",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-print.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-smock",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-smock.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-canvas-yellow",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-canvas-yellow.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-canvas-blue",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-canvas-blue.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-skin",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-skin.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-hair",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-hair.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-coat",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-coat.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-jacket",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-jacket.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-dress",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-dress.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-shawl",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-shawl.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-straw",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-straw.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-uniform",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-uniform.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-gold",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-gold.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-beard",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-beard.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-horse",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-horse.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-muzzle",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-muzzle.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-lamplit",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-lamplit.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-cart",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-cart.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-absinthe",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-absinthe.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-wine",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-wine.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-hen",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-hen.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-hen-dark",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-hen-dark.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-comb",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-comb.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-yh-swift",
+   "path": "Generated/Resources/LucidArtGen/Materials/yh-swift.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "picture-yellow-house",
+   "path": "Pictures/yellow-house.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1888; photograph of the painting",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_yellow_house_(%27The_street%27).jpg",
+   "attribution": "Vincent van Gogh, The Yellow House (The Street), 1888. Van Gogh Museum, Amsterdam. By way of Wikimedia Commons; made smaller here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "picture-bedroom",
+   "path": "Pictures/bedroom.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1888; photograph of the painting",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
+   "attribution": "Vincent van Gogh, The Bedroom, 1888. Van Gogh Museum, Amsterdam. By way of Wikimedia Commons; made smaller here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "picture-house-boch",
+   "path": "Pictures/house-boch.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1888; photograph of the painting",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
+   "attribution": "Vincent van Gogh, The Bedroom, 1888, a detail: the portrait of Eugène Boch on its wall. Van Gogh Museum, Amsterdam. By way of Wikimedia Commons; cut out and made smaller here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "picture-house-milliet",
+   "path": "Pictures/house-milliet.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1888; photograph of the painting",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
+   "attribution": "Vincent van Gogh, The Bedroom, 1888, a detail: the portrait of Milliet on its wall. Van Gogh Museum, Amsterdam. By way of Wikimedia Commons; cut out and made smaller here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "picture-house-tree",
+   "path": "Pictures/house-tree.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1888; photograph of the painting",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg",
+   "attribution": "Vincent van Gogh, The Bedroom, 1888, a detail: the landscape on its wall. Van Gogh Museum, Amsterdam. By way of Wikimedia Commons; cut out and made smaller here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "picture-house-orchard",
+   "path": "Pictures/house-orchard.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1889; photograph of the painting",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bloeiende_boomgaard_-_s0038V1962_-_Van_Gogh_Museum.jpg",
+   "attribution": "Vincent van Gogh, Orchard in Blossom, 1889. Van Gogh Museum, Amsterdam. By way of Wikimedia Commons; made smaller here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "picture-house-farm",
+   "path": "Pictures/house-farm.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1888; photograph of the painting",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Farmhouse_in_Provence,_1888,_Vincent_van_Gogh,_NGA.jpg",
+   "attribution": "Vincent van Gogh, Farmhouse in Provence, 1888. National Gallery of Art, Washington. By way of Wikimedia Commons; made smaller here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "picture-house-lemons",
+   "path": "Pictures/house-lemons.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1888; photograph of the painting",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Helene_hethemelsbreedeverschil_vincentvangogh_mandmetcitroenenenfles_1888.jpeg",
+   "attribution": "Vincent van Gogh, Basket of Lemons and Bottle, 1888. Kröller-Müller Museum, Otterlo. By way of Wikimedia Commons; made smaller here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "picture-house-peach",
+   "path": "Pictures/house-peach.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1888; photograph of the painting",
+   "license": "public domain: a faithful photograph of a work in the public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Bloeiende_perzikboom_-_s0035V1962_-_Van_Gogh_Museum.jpg",
+   "attribution": "Vincent van Gogh, Peach Tree in Blossom, 1888. Van Gogh Museum, Amsterdam. By way of Wikimedia Commons; made smaller here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "sound-train",
+   "path": "Resources/LucidArtSound/train.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3009.html",
+   "attribution": "Steam locomotive, passage (3009), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-whistle-0",
+   "path": "Resources/LucidArtSound/whistle-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3009.html",
+   "attribution": "Steam locomotive, passage (3009), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-whistle-1",
+   "path": "Resources/LucidArtSound/whistle-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3009.html",
+   "attribution": "Steam locomotive, passage (3009), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-hinge-0",
+   "path": "Resources/LucidArtSound/hinge-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN & Axeline T., bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3205.html",
+   "attribution": "Creaking door #2 (3205), cut and leveled. Joseph SARDIN & Axeline T., bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-hinge-1",
+   "path": "Resources/LucidArtSound/hinge-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN & Axeline T., bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s3205.html",
+   "attribution": "Creaking door #2 (3205), cut and leveled. Joseph SARDIN & Axeline T., bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-crunch-0",
+   "path": "Resources/LucidArtSound/crunch-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0620.html",
+   "attribution": "Horse eats in a bucket (0620), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-crunch-1",
+   "path": "Resources/LucidArtSound/crunch-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0620.html",
+   "attribution": "Horse eats in a bucket (0620), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-swift-0",
+   "path": "Resources/LucidArtSound/swift-0.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "sound-swift-1",
+   "path": "Resources/LucidArtSound/swift-1.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "sound-swift-2",
+   "path": "Resources/LucidArtSound/swift-2.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "sound-hen-0",
+   "path": "Resources/LucidArtSound/hen-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0975.html",
+   "attribution": "Hen lays #1 (0975), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-hen-1",
+   "path": "Resources/LucidArtSound/hen-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0975.html",
+   "attribution": "Hen lays #1 (0975), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-hen-2",
+   "path": "Resources/LucidArtSound/hen-2.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0975.html",
+   "attribution": "Hen lays #1 (0975), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-hen-3",
+   "path": "Resources/LucidArtSound/hen-3.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s0975.html",
+   "attribution": "Hen lays #1 (0975), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-house-wrote",
+   "path": "Resources/LucidArtLetters/yellow-house-house-wrote.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: our translation of his French, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the letter itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-postman",
+   "path": "Resources/LucidArtLetters/yellow-house-postman.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: our translation of his French, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the letter itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-bedroom",
+   "path": "Resources/LucidArtLetters/yellow-house-bedroom.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: our translation of his French, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the letter itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "letter-sunflowers",
+   "path": "Resources/LucidArtLetters/yellow-house-sunflowers.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid: our translation of his French, read by made voices (Kokoro, Apache-2.0)",
+   "license": "own work, no third-party terms; the letter itself is in the public domain",
+   "retrieved": "2026-12-24",
+   "made_by": "art/sound/letters.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  }
+ ]
+}

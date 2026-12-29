@@ -1,0 +1,954 @@
+{
+  "schema": "lucid.art-ledger/1",
+  "scene": "poets-garden",
+  "note": "One row per asset this scene alone uses.",
+  "rows": [
+    {
+      "id": "generated-picture-poets-garden",
+      "path": "Generated/Resources/LucidArtGen/Materials/picture-poets-garden.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-sky",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-sky.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-heaven",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-heaven.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-shade",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-shade.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-lawn",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-lawn.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-lawndab",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-lawndab.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-lawnlight",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-lawnlight.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-lawnbrown",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-lawnbrown.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-lawnblue",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-lawnblue.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-earth",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-earth.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-gravel",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-gravel.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-gravelpale",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-gravelpale.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-gravelpink",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-gravelpink.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-stem",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-stem.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-longblade",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-longblade.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-paleblue",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-paleblue.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-yellow",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-yellow.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-rustflower",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-rustflower.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-flowerheart",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-flowerheart.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-heart",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-heart.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-warmheart",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-warmheart.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-tallheart",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-tallheart.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-bushdark",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-bushdark.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-bush",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-bush.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-bushrust",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-bushrust.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-bushlight",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-bushlight.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-trunkred",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-trunkred.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-twig",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-twig.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-trunk",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-trunk.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-trunkgreen",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-trunkgreen.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-weepdark",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-weepdark.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-weep",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-weep.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-weepgold",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-weepgold.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-weepblue",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-weepblue.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-dark",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-dark.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-darker",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-darker.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-darkochre",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-darkochre.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-rust",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-rust.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-rustdark",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-rustdark.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-ochre",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-ochre.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-ochrepale",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-ochrepale.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-orange",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-orange.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-tall",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-tall.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-oleander",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-oleander.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-pink",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-pink.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-blossom",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-blossom.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-conifer",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-conifer.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-post",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-post.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-tower",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-tower.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-bench",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-bench.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-iron",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-iron.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-wood",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-wood.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-doverose",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-doverose.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-doverust",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-doverust.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-dovedark",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-dovedark.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-dovegray",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-dovegray.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-dovefoot",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-dovefoot.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-hog",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-hog.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-hogpale",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-hogpale.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-hogface",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-hogface.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-25",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "generated-pg-pupil",
+      "path": "Generated/Resources/LucidArtGen/Materials/pg-pupil.mat",
+      "type": "material",
+      "origin": "generated-here",
+      "author": "Lucid, made in code",
+      "license": "own work, no third-party terms",
+      "retrieved": "2026-12-28",
+      "made_by": "LucidArtEditor.ArtSetup.Run",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "picture-poets-garden",
+      "path": "Pictures/poets-garden.jpg",
+      "type": "image",
+      "origin": "third-party",
+      "author": "Vincent van Gogh, 1888; photograph of the painting",
+      "license": "public domain: a faithful photograph of a work in the public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg",
+      "attribution": "Vincent van Gogh, The Poet's Garden, 1888. Art Institute of Chicago, 1933.433. By way of Wikimedia Commons; made smaller here.",
+      "retrieved": "2026-12-25",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    },
+    {
+      "id": "letter-tree",
+      "path": "Resources/LucidArtLetters/poets-garden-tree.ogg",
+      "type": "sound",
+      "origin": "generated-here",
+      "author": "Lucid: our translation of his French, read by made voices (Kokoro, Apache-2.0)",
+      "license": "own work, no third-party terms; the letter itself is in the public domain",
+      "retrieved": "2026-12-25",
+      "made_by": "art/sound/letters.py",
+      "flags": {
+        "noncommercial": false,
+        "sharealike": false,
+        "territorial": false
+      }
+    }
+  ]
+}

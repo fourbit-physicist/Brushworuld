@@ -1,0 +1,324 @@
+{
+ "schema": "lucid.art-scene/1",
+ "id": "cafe-terrace",
+ "title": "Café Terrace at Night",
+ "artist": "Vincent van Gogh",
+ "painted": {
+  "date": "1888-09-16",
+  "certainty": "about",
+  "source": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+  "note": "He describes it to his sister in a letter of 9 to 16 September 1888 as just painted."
+ },
+ "place": {
+  "name": "Place du Forum, Arles",
+  "lat": 43.6777,
+  "lon": 4.6277,
+  "source": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+  "note": "This is the picture, built to be walked in, and not a survey of the square."
+ },
+ "moment": {
+  "date": "1888-09-16",
+  "local_time": "22:30",
+  "basis": "reconstructed",
+  "note": "Scholars who match the painted stars to the sky give an hour between ten and eleven."
+ },
+ "painting": {
+  "holder": "Kröller-Müller Museum, Otterlo",
+  "catalog": [
+   "F467",
+   "JH1580"
+  ],
+  "size_cm": [
+   65.3,
+   80.7
+  ],
+  "image": null
+ },
+ "frame": "x east, y up, z north, in meters. The origin is where he stood, looking south. A height is above the ground at that spot, except above 60 m, which is sky and is measured from the origin.",
+ "approach": "Every painting here is a world of its own to walk in. This replaces a first trial that rebuilt the real square.",
+ "layout": [
+  {
+   "key": "eye_height",
+   "value": 1.6,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "The heads of the people standing lie on one line of the canvas: that is the height of his eyes."
+  },
+  {
+   "key": "reach",
+   "value": 400.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "How far away a thing may be and still be pointed at."
+  }
+ ],
+ "not_yet": [
+  "Glasses, chairs on boards and hooves: these want recordings."
+ ],
+ "viewpoints": [
+  {
+   "id": "easel",
+   "title": "Where he stood",
+   "basis": "invented",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 180.0,
+   "start": true,
+   "note": "Where the picture is seen as he framed it."
+  },
+  {
+   "id": "table",
+   "title": "Among the tables",
+   "basis": "invented",
+   "position": [
+    1.2,
+    0.1,
+    -7.0
+   ],
+   "yaw": 190.0
+  },
+  {
+   "id": "counter",
+   "title": "At the counter",
+   "basis": "invented",
+   "position": [
+    6.9,
+    0.1,
+    -8.4
+   ],
+   "yaw": 270.0
+  },
+  {
+   "id": "tree",
+   "title": "Under the tree",
+   "basis": "invented",
+   "position": [
+    -7.6,
+    0.0,
+    -9.4
+   ],
+   "yaw": 80.0
+  },
+  {
+   "id": "street",
+   "title": "Down the dark street",
+   "basis": "invented",
+   "position": [
+    -2.0,
+    0.0,
+    -36.0
+   ],
+   "yaw": 0.0,
+   "note": "Turned back to see the light he painted, from the dark."
+  },
+  {
+   "id": "fountain",
+   "title": "By the fountain",
+   "basis": "invented",
+   "position": [
+    -1.0,
+    0.0,
+    -65.4
+   ],
+   "yaw": 0.0
+  },
+  {
+   "id": "lane",
+   "title": "In the lane behind",
+   "basis": "invented",
+   "position": [
+    -22.5,
+    0.0,
+    -44.0
+   ],
+   "yaw": 0.0
+  }
+ ],
+ "elements": [
+  {
+   "id": "painting",
+   "title": "The painting",
+   "basis": "documented",
+   "anchor": [
+    -2.3,
+    1.3,
+    -0.9
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "lantern",
+   "title": "The lantern",
+   "basis": "documented",
+   "anchor": [
+    1.9,
+    2.55,
+    -11.6
+   ],
+   "radius": 0.35
+  },
+  {
+   "id": "awning",
+   "title": "The awning",
+   "basis": "documented",
+   "anchor": [
+    1.0,
+    3.7,
+    -9.5
+   ],
+   "radius": 1.0
+  },
+  {
+   "id": "terrace",
+   "title": "The terrace",
+   "basis": "documented",
+   "anchor": [
+    1.9,
+    0.9,
+    -5.6
+   ],
+   "radius": 0.4
+  },
+  {
+   "id": "waiter",
+   "title": "The waiter",
+   "basis": "documented",
+   "anchor": [
+    1.2,
+    1.5,
+    -12.6
+   ],
+   "radius": 0.4,
+   "note": "He moves: the anchor is near where he painted him."
+  },
+  {
+   "id": "stones",
+   "title": "The stones",
+   "basis": "documented",
+   "anchor": [
+    -2.2,
+    0.05,
+    -4.6
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "stars",
+   "title": "The stars",
+   "basis": "documented",
+   "anchor": [
+    -30.0,
+    150.0,
+    -330.0
+   ],
+   "radius": 24.0
+  },
+  {
+   "id": "street",
+   "title": "The dark street",
+   "basis": "documented",
+   "anchor": [
+    -2.0,
+    3.2,
+    -40.0
+   ],
+   "radius": 2.2
+  },
+  {
+   "id": "tower",
+   "title": "The tower",
+   "basis": "documented",
+   "anchor": [
+    -4.6,
+    20.0,
+    -80.0
+   ],
+   "radius": 3.0
+  },
+  {
+   "id": "houses",
+   "title": "The blue houses",
+   "basis": "documented",
+   "anchor": [
+    -7.0,
+    8.0,
+    -23.0
+   ],
+   "radius": 1.6
+  },
+  {
+   "id": "tree",
+   "title": "The tree",
+   "basis": "documented",
+   "anchor": [
+    -6.4,
+    5.6,
+    -12.6
+   ],
+   "radius": 1.4
+  },
+  {
+   "id": "inside",
+   "title": "Inside the café",
+   "basis": "invented",
+   "anchor": [
+    7.9,
+    1.6,
+    -8.4
+   ],
+   "radius": 0.6,
+   "note": "On the canvas only the light of it is seen."
+  },
+  {
+   "id": "cab",
+   "title": "The cab",
+   "basis": "invented",
+   "anchor": [
+    -2.3,
+    1.7,
+    -28.4
+   ],
+   "radius": 0.8,
+   "note": "Dark shapes stand in the street there on the canvas. That one of them is a cab is ours."
+  },
+  {
+   "id": "dog",
+   "title": "The dog",
+   "basis": "invented",
+   "anchor": [
+    -1.6,
+    0.4,
+    -5.2
+   ],
+   "radius": 0.3,
+   "note": "Ours. It moves: the anchor is where it first lies."
+  },
+  {
+   "id": "candle",
+   "title": "A candle",
+   "basis": "invented",
+   "anchor": [
+    0.42,
+    0.85,
+    -5.37
+   ],
+   "radius": 0.12,
+   "note": "Ours: his letter speaks of what a single one does."
+  },
+  {
+   "id": "fountain",
+   "title": "The fountain",
+   "basis": "invented",
+   "anchor": [
+    -3.0,
+    1.5,
+    -68.0
+   ],
+   "radius": 1.0,
+   "note": "Ours, as is the whole square at the end of the street."
+  }
+ ]
+}

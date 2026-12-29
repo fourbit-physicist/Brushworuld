@@ -1,0 +1,492 @@
+{
+  "schema": "lucid.art-cards/1",
+  "scene": "mona-lisa",
+  "cards": [
+    {
+      "id": "painting",
+      "element": "painting",
+      "title": "The panel",
+      "kind": "documented",
+      "body": "Oil on a poplar board 77 by 53 centimeters, begun about 1503 and never handed over. He still had it with him in France, and King Francis the First acquired it. It hangs in the Louvre. The ring at your feet leads back to the gallery.",
+      "sources": [
+        {
+          "title": "Portrait de Lisa Gherardini, INV 779",
+          "publisher": "Musée du Louvre",
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+          "license": "facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "painting-made",
+      "element": "painting",
+      "title": "How this place was made",
+      "kind": "invented",
+      "body": "From where he stood, she, the parapet and the land lie where the panel has them. The panel shows only the feet of two columns. The rest of the loggia, the room behind, the way down and every distance are ours.",
+      "sources": [
+        {
+          "title": "Portrait de Lisa Gherardini, INV 779",
+          "publisher": "Musée du Louvre",
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+          "license": "facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "painting-stolen",
+      "element": "painting",
+      "title": "Two years in a lodging",
+      "kind": "documented",
+      "body": "In the night of August 20 to 21, 1911, Vincenzo Peruggia took her from the Louvre. She lay in his Paris lodging for 28 months. She was found again in Florence in 1913, and on January 4, 1914 she was back in the Louvre.",
+      "sources": [
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Gioconda",
+          "publisher": "Italian Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Gioconda",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "lisa",
+      "element": "lisa",
+      "title": "Lisa del Giocondo",
+      "kind": "documented",
+      "body": "Born Lisa Gherardini in Florence on June 15, 1479, she was 24 in 1503. At fifteen she married Francesco del Giocondo, who dealt in cloth and silk. They had bought a house that spring, and a son, Andrea, had been born. The portrait may have marked both.",
+      "sources": [
+        {
+          "title": "Lisa del Giocondo",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lisa_del_Giocondo",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "lisa-smile",
+      "element": "lisa",
+      "title": "The smile that hides",
+      "kind": "documented",
+      "body": "Look at her mouth, then at her eyes. The Harvard neurobiologist Margaret Livingstone says she seems merrier when you look at her eyes, because the edge of our sight takes in soft shadows that its center misses. Here we made it true: she stops smiling when you look at her mouth.",
+      "sources": [
+        {
+          "title": "Ways of seeing",
+          "publisher": "The Harvard Gazette",
+          "url": "https://news.harvard.edu/gazette/story/2012/11/ways-of-seeing",
+          "license": "facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "lisa-smoke",
+      "element": "lisa",
+      "title": "Without lines",
+      "kind": "documented",
+      "body": "He let one tone pass into the next, with no lines or borders, in the manner of smoke. The word for it is sfumato. X-ray measurements in 2010 found shadows built from coats of glaze only one or two thousandths of a millimeter thick.",
+      "sources": [
+        {
+          "title": "Sfumato",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sfumato",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "lisa-brows",
+      "element": "lisa",
+      "title": "No eyebrows",
+      "kind": "documented",
+      "body": "She has none today. In 2007 the engineer Pascal Cotte scanned the panel and reported that he had found traces of brows and lashes, painted once and lost since. We show her as she is now.",
+      "sources": [
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "lisa-dress",
+      "element": "lisa",
+      "title": "Dark dress, thin veil",
+      "kind": "documented",
+      "body": "The veil and the dark clothes were once read as mourning. They are now taken for a fashion that came from Spain. The panel is dark today, so the green and gold you see here are a guess, helped by the brighter copy in the Prado.",
+      "sources": [
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Mona Lisa (Prado)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa_(Prado)",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "lisa-who",
+      "element": "lisa",
+      "title": "Is it she?",
+      "kind": "documented",
+      "body": "In October 1503 a clerk named Agostino Vespucci wrote in the margin of a book that Leonardo was at work on the head of Lisa del Giocondo. The note was found in 2005. A Louvre curator holds that this proves the portrait, and not that ours is that portrait.",
+      "sources": [
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Lisa del Giocondo",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lisa_del_Giocondo",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "leonardo",
+      "element": "leonardo",
+      "title": "Leonardo, about 51",
+      "kind": "reconstructed",
+      "body": "He was back in Florence, famous, and slow. Vasari, writing decades later, told that he toiled over her for four years and left her unfinished. No sure portrait shows him at this age, so his face and clothes are ours.",
+      "sources": [
+        {
+          "title": "Lives of the Painters, volume IV, translated by Gaston de Vere, 1913",
+          "publisher": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/cache/epub/28420/pg28420-images.html",
+          "license": "public-domain: the translation is of 1912 to 1914",
+          "retrieved": "2026-12-25",
+          "confidence": "read",
+          "quote": "after toiling over it for four years, he left it unfinished"
+        },
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "music",
+      "element": "music",
+      "title": "Music while she sat",
+      "kind": "documented",
+      "body": "Vasari tells that he kept people by her to play or sing, and jesters, so that she would not look sad. It is his story, told decades later. The player and his tune are ours. Draw a finger over the strings, and he will let you play.",
+      "sources": [
+        {
+          "title": "Lives of the Painters, volume IV, translated by Gaston de Vere, 1913",
+          "publisher": "Project Gutenberg",
+          "url": "https://www.gutenberg.org/cache/epub/28420/pg28420-images.html",
+          "license": "public-domain: the translation is of 1912 to 1914",
+          "retrieved": "2026-12-25",
+          "confidence": "read",
+          "quote": "persons to play or sing, and jesters"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "dog",
+      "element": "dog",
+      "title": "A small dog",
+      "kind": "invented",
+      "body": "Nobody recorded a dog. We put one here because a sitting is long. Crouch down or hold out a hand and it comes. Stroke it for a while and it rolls over.",
+      "sources": [
+        {
+          "title": "Portrait de Lisa Gherardini, INV 779",
+          "publisher": "Musée du Louvre",
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+          "license": "facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "columns",
+      "element": "columns",
+      "title": "The two columns",
+      "kind": "documented",
+      "body": "At both edges of the panel you can see the foot of a column. She sits in a chair with a round back, in front of a low wall, in what seems to be an open loggia high above the land.",
+      "sources": [
+        {
+          "title": "Portrait de Lisa Gherardini, INV 779",
+          "publisher": "Musée du Louvre",
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+          "license": "facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "twin",
+      "element": "twin",
+      "title": "The pupil's twin",
+      "kind": "documented",
+      "body": "A copy in the Prado was painted on walnut in his workshop. Its first drawing has the same changes as his, so it grew beside hers. When black overpaint came off in 2012, brighter colors appeared. Here the pupil has only begun.",
+      "sources": [
+        {
+          "title": "Mona Lisa (Prado)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa_(Prado)",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "table",
+      "element": "table",
+      "title": "The colors",
+      "kind": "invented",
+      "body": "What stood in his room in 1503 is not known. The pans hold the colors we found on the panel when we mixed this place. In real life they would have been ground by hand and bound with oil.",
+      "sources": [
+        {
+          "title": "Portrait de Lisa Gherardini, INV 779",
+          "publisher": "Musée du Louvre",
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+          "license": "facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "road",
+      "element": "road",
+      "title": "The winding road",
+      "kind": "documented",
+      "body": "On the panel it bends away over her shoulder and is lost among the rocks. We carried it on: out of the loggia by the opening on your left as you look at her, past the rocks, along the lake and over the bridge.",
+      "sources": [
+        {
+          "title": "Portrait de Lisa Gherardini, INV 779",
+          "publisher": "Musée du Louvre",
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+          "license": "facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "bridge",
+      "element": "bridge",
+      "title": "Which bridge?",
+      "kind": "documented",
+      "body": "It is the only thing in the land that people built, apart from the road. Laterina, Bobbio and Lecco have all been named as its place, and none has been agreed on. Many scholars think that he made the whole view up.",
+      "sources": [
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Gioconda",
+          "publisher": "Italian Wikipedia",
+          "url": "https://it.wikipedia.org/wiki/Gioconda",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "mountains",
+      "element": "mountains",
+      "title": "Blue with air",
+      "kind": "documented",
+      "body": "The far peaks are the color of the air in front of them. He wrote about this more than once, and gave painters a rule for it: the farther away a thing is, the bluer it must be.",
+      "sources": [
+        {
+          "title": "The Notebooks of Leonardo da Vinci, chapter VI, translated by Jean Paul Richter, 1888",
+          "publisher": "Wikisource",
+          "url": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VI",
+          "license": "public-domain: the translation is of 1888",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null,
+      "heard": {
+        "from": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VI",
+        "lines": [
+          {
+            "who": "guide",
+            "text": "Leonardo, in his notes on color."
+          },
+          {
+            "who": "letter",
+            "text": "The medium lying between the eye and the object seen, tinges that object with its color, as the blueness of the atmosphere makes the distant mountains appear blue."
+          }
+        ]
+      }
+    },
+    {
+      "id": "river",
+      "element": "river",
+      "title": "Water like hair",
+      "kind": "documented",
+      "body": "He drew water for years, and saw in it what he saw in curls. The river below the bridge moves here the way he describes, and so do the locks beside her face.",
+      "sources": [
+        {
+          "title": "The Notebooks of Leonardo da Vinci, chapter VII, translated by Jean Paul Richter, 1888",
+          "publisher": "Wikisource",
+          "url": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VII",
+          "license": "public-domain: the translation is of 1888",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null,
+      "heard": {
+        "from": "https://en.wikisource.org/wiki/The_Notebooks_of_Leonardo_Da_Vinci/VII",
+        "lines": [
+          {
+            "who": "guide",
+            "text": "Leonardo, on hair falling down in curls."
+          },
+          {
+            "who": "letter",
+            "text": "Observe the motion of the surface of the water which resembles that of hair, and has two motions, of which one goes on with the flow of the surface, the other forms the lines of the eddies."
+          }
+        ]
+      }
+    },
+    {
+      "id": "lake",
+      "element": "lake",
+      "title": "Two lakes, two heights",
+      "kind": "documented",
+      "body": "The water on the left lies far lower than the water on the right, so the two halves of the land do not quite meet behind her head. Built in the round, that takes a step in the hills. You can see it from the road.",
+      "sources": [
+        {
+          "title": "Mona Lisa",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mona_Lisa",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Portrait de Lisa Gherardini, INV 779",
+          "publisher": "Musée du Louvre",
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+          "license": "facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "ducks",
+      "element": "ducks",
+      "title": "Ducks",
+      "kind": "invented",
+      "body": "The panel has no living thing but her. The ducks are ours. From the low bank below the bridge, hold a hand out over the water and wait.",
+      "sources": [
+        {
+          "title": "Portrait de Lisa Gherardini, INV 779",
+          "publisher": "Musée du Louvre",
+          "url": "https://collections.louvre.fr/en/ark:/53355/cl010062370",
+          "license": "facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    }
+  ]
+}

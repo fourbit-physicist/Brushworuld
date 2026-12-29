@@ -1,0 +1,18 @@
+{
+    "name": "Lucid.Art.Editor",
+    "rootNamespace": "LucidArtEditor",
+    "references": [
+        "Lucid.Art"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

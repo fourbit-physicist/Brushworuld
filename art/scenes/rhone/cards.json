@@ -1,0 +1,616 @@
+{
+ "schema": "lucid.art-cards/1",
+ "scene": "rhone",
+ "cards": [
+  {
+   "id": "painting",
+   "element": "painting",
+   "title": "Starry Night Over the Rhône",
+   "kind": "documented",
+   "body": "Oil on canvas, 72.5 by 92 centimeters, painted in Arles at the end of September 1888 and now in the Musée d'Orsay in Paris. The more famous Starry Night came nine months later. The ring at your feet leads back to the gallery.",
+   "sources": [
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-night",
+   "element": "painting",
+   "title": "Painted in the dark",
+   "kind": "documented",
+   "body": "He took his canvas out to the river at night and worked by a gas lamp, a few minutes' walk from the Yellow House. He probably went on with it in his studio afterward. The tale that he wore candles on his hat came up much later, and is doubted.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "At the end of September, 1888, he told his brother."
+     },
+     {
+      "who": "letter",
+      "text": "At last, the starry sky, painted in the night itself, under a gas lamp. The sky is blue-green, the water royal blue, the ground mauve. The town is blue and violet."
+     }
+    ]
+   }
+  },
+  {
+   "id": "painting-shown",
+   "element": "painting",
+   "title": "Shown in his lifetime",
+   "kind": "documented",
+   "body": "People could see this picture while he still lived. Theo hung it in Paris in 1889, at the exhibition of the Independents, together with his Irises. Vincent heard that it had been given a poor spot.",
+   "sources": [
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Nights of Vincent van Gogh (2): Starry Night over the Rhône (Jean-Pierre Luminet)",
+     "publisher": "Futura Sciences",
+     "url": "https://blogs.futura-sciences.com/e-luminet/2020/05/02/the-starry-nights-of-vincent-van-gogh-2-starry-night-over-the-rhone/",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-made",
+   "element": "painting",
+   "title": "How this place was made",
+   "kind": "invented",
+   "body": "We measured the river from the canvas: the bend of the quay, the boats, how far below him the couple walks. The colors follow his letter, which is brighter than the photograph. The stairs, the garden behind you and the rest of the sky are ours.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "bear",
+   "element": "bear",
+   "title": "The Great Bear",
+   "kind": "documented",
+   "body": "Seven stars of the Great Bear, which many call the Big Dipper, hang over the town. Rest your eyes on them for a while and a thread of light will join them.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He described the stars to his brother."
+     },
+     {
+      "who": "letter",
+      "text": "On the blue-green field of the sky, the Great Bear sparkles green and pink, and its quiet paleness stands against the brutal gold of the gas."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bear-religion",
+   "element": "bear",
+   "title": "Why he went out",
+   "kind": "documented",
+   "body": "In the same letter he wrote why he came out here after dark. He dreamed of one more picture, of a group of friends under such a sky.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "From the same letter, to Theo."
+     },
+     {
+      "who": "letter",
+      "text": "I have a terrible need of, shall I say the word, religion. So I go out at night to paint the stars."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bear-star",
+   "element": "bear",
+   "title": "A train to a star",
+   "kind": "documented",
+   "body": "That summer, looking at the stars had made him think of the dots on a map that stand for towns. He asked why those bright points should be any harder to reach.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He wrote this in the summer of 1888."
+     },
+     {
+      "who": "letter",
+      "text": "If we take the train to get to Tarascon or to Rouen, we take death to go to a star."
+     }
+    ]
+   }
+  },
+  {
+   "id": "true-bear",
+   "element": "true-bear",
+   "title": "Where it really was",
+   "kind": "reconstructed",
+   "body": "He looked southwest, over the town, and the Great Bear never stands there. It was behind him, low in the north, where you see it now, worked out for ten in the evening on 28 September. He moved it to where he wanted it.",
+   "sources": [
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Nights of Vincent van Gogh (2): Starry Night over the Rhône (Jean-Pierre Luminet)",
+     "publisher": "Futura Sciences",
+     "url": "https://blogs.futura-sciences.com/e-luminet/2020/05/02/the-starry-nights-of-vincent-van-gogh-2-starry-night-over-the-rhone/",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "lights",
+   "element": "lights",
+   "title": "Gold on the water",
+   "kind": "documented",
+   "body": "Each lamp of the town lets a ladder of gold down into the river. Walk along the bank: every ladder turns to follow you, as a real reflection does. The real lamps were weak and hardly shone in the river. He made them blaze.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "These are his words for them."
+     },
+     {
+      "who": "letter",
+      "text": "The gaslight is yellow, and its reflections are red gold, and go down to a green bronze."
+     }
+    ]
+   }
+  },
+  {
+   "id": "lights-changed",
+   "element": "lights",
+   "title": "Where sand used to be",
+   "kind": "documented",
+   "body": "His first sketches show a longer sandbank at the lower left. Later he painted river over it, and the lights got more room. On the real canvas those strokes run in other directions than the ones around them.",
+   "sources": [
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "lovers",
+   "element": "lovers",
+   "title": "The two lovers",
+   "kind": "documented",
+   "body": "He wears a straw hat and a blue coat, and she a shawl. He put them in his first sketch too. Who they are, nobody knows. Some have wanted to see the painter himself in the man. Go down to them, and they will stop for you.",
+   "sources": [
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Nights of Vincent van Gogh (2): Starry Night over the Rhône (Jean-Pierre Luminet)",
+     "publisher": "Futura Sciences",
+     "url": "https://blogs.futura-sciences.com/e-luminet/2020/05/02/the-starry-nights-of-vincent-van-gogh-2-starry-night-over-the-rhone/",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He gave them one line."
+     },
+     {
+      "who": "letter",
+      "text": "Two small colored figures of lovers, in the foreground."
+     }
+    ]
+   }
+  },
+  {
+   "id": "boats",
+   "element": "boats",
+   "title": "Boats at the bank",
+   "kind": "documented",
+   "body": "Two boats lie moored behind the sand, their sails down. He had drawn boats here in August, from up on the quay. Lay a hand on the side of one and it rocks. The river gives you a ring for it.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "In August he had written of boats at this quay."
+     },
+     {
+      "who": "letter",
+      "text": "Just now I am working on a study like this, of boats seen from above, from a quay."
+     }
+    ]
+   }
+  },
+  {
+   "id": "sand",
+   "element": "sand",
+   "title": "Sand from the river",
+   "kind": "documented",
+   "body": "Boats were loaded and unloaded on this bank. In August he drew a workman here who took sand ashore with a barrow. We left the barrow and a shovel for him.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "gaslight",
+   "element": "gaslight",
+   "title": "Under a gas lamp",
+   "kind": "reconstructed",
+   "body": "He wrote that he painted this under a gas lamp. This one is ours, set where he would have needed it. The lamps along the river stood about a hundred meters apart, and each gave less light than a small bulb does today.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "gaslight-night",
+   "element": "gaslight",
+   "title": "The colors of night",
+   "kind": "documented",
+   "body": "Three weeks earlier, while he worked on the Night Café, he had written down what the dark was teaching him.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He wrote this to his brother in early September."
+     },
+     {
+      "who": "letter",
+      "text": "It often seems to me that the night is far more alive, and more richly colored, than the day."
+     }
+    ]
+   }
+  },
+  {
+   "id": "town",
+   "element": "town",
+   "title": "The towers of Arles",
+   "kind": "documented",
+   "body": "The old town lies on the left. The towers that stand up out of it are said to be those of Saint-Julien and either Saint-Trophime or Saint-Martin. He gave the whole town a few dark strokes of blue and violet.",
+   "sources": [
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Starry Nights of Vincent van Gogh (2): Starry Night over the Rhône (Jean-Pierre Luminet)",
+     "publisher": "Futura Sciences",
+     "url": "https://blogs.futura-sciences.com/e-luminet/2020/05/02/the-starry-nights-of-vincent-van-gogh-2-starry-night-over-the-rhone/",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "bridge",
+   "element": "bridge",
+   "title": "The bridge to Trinquetaille",
+   "kind": "documented",
+   "body": "Where the river bends, a thin dark line crosses it. It is the iron bridge from Arles to Trinquetaille, the suburb on the right bank. He had painted it by day too, and called the sky and the river there the color of absinthe.",
+   "sources": [
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "quay",
+   "element": "quay",
+   "title": "The bend of the river",
+   "kind": "documented",
+   "body": "The Rhône turns here, and the stone quay turns with it, so that he could look along the whole front of the town from one spot. You can walk that way, under the lamps, and look back at where he stood.",
+   "sources": [
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "Van Gogh's Starry Night is back in Arles, revealing some of its mysteries (Martin Bailey)",
+     "publisher": "The Art Newspaper",
+     "url": "https://www.theartnewspaper.com/2025/08/22/van-goghs-starry-night-is-back-in-arles-revealing-some-of-its-mysteries",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "stones",
+   "element": "stones",
+   "title": "Skip a stone",
+   "kind": "invented",
+   "body": "The stones are ours. Take a flat one and throw it low and fast over the river, and it will skip. The river gives it back after a while. On a screen, tap the water.",
+   "sources": [
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "frogs",
+   "element": "frogs",
+   "title": "The frogs",
+   "kind": "invented",
+   "body": "The frogs are ours. They jump for the river when someone runs at them. Hold an open hand low and still beside one, and it may climb in. Close your hand or swing it, and off it goes.",
+   "sources": [
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "heron",
+   "element": "heron",
+   "title": "The heron",
+   "kind": "invented",
+   "body": "The heron is ours too. It fishes in the reeds and does not like company. Go too near and it flies out over the river, in a wide turn, to the reeds on the other side.",
+   "sources": [
+    {
+     "title": "Starry Night Over the Rhône",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/Starry_Night_Over_the_Rh%C3%B4ne",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  }
+ ]
+}

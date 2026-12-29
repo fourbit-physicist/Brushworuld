@@ -1,0 +1,378 @@
+{
+ "schema": "lucid.art-scene/1",
+ "id": "yellow-house",
+ "title": "The Yellow House",
+ "artist": "Vincent van Gogh",
+ "painted": {
+  "date": "1888-09-28",
+  "certainty": "about",
+  "source": "https://en.wikipedia.org/wiki/The_Yellow_House",
+  "note": "He sends his brother a sketch of it in a letter of late September 1888. The bedroom upstairs is the canvas of mid-October 1888."
+ },
+ "place": {
+  "name": "2 Place Lamartine, Arles",
+  "lat": 43.6838,
+  "lon": 4.6317,
+  "source": "https://en.wikipedia.org/wiki/The_Yellow_House",
+  "note": "This is the picture, built to be walked in. The house itself was bombed in 1944 and is gone."
+ },
+ "moment": {
+  "date": "1888-09-28",
+  "local_time": "15:00",
+  "basis": "invented",
+  "note": "A sunny afternoon. The hour is ours."
+ },
+ "painting": {
+  "holder": "Van Gogh Museum, Amsterdam",
+  "catalog": [
+   "F464",
+   "JH1589"
+  ],
+  "size_cm": [
+   94.0,
+   76.0
+  ],
+  "image": null
+ },
+ "frame": "x east, y up, z north, in meters. The origin is where he stood on the square. A height is above the floor or ground at that spot, except above 60 m, which is sky and is measured from the origin.",
+ "approach": "Every painting here is a world of its own to walk in. The Bedroom is a room in this house and not a world apart, because it was.",
+ "layout": [
+  {
+   "key": "eye_height",
+   "value": 1.6,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "The heads of the people on the square lie near one line of the canvas."
+  },
+  {
+   "key": "reach",
+   "value": 400.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "How far away a thing may be and still be pointed at."
+  }
+ ],
+ "not_yet": [
+  "The night he also wished to paint it in, with a lit window under stars."
+ ],
+ "viewpoints": [
+  {
+   "id": "easel",
+   "title": "Where he stood",
+   "basis": "invented",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 336.0,
+   "start": true,
+   "note": "Where the picture is seen as he framed it."
+  },
+  {
+   "id": "corner",
+   "title": "At his door",
+   "basis": "invented",
+   "position": [
+    -10.5,
+    0.0,
+    18.6
+   ],
+   "yaw": 20.0
+  },
+  {
+   "id": "avenue",
+   "title": "Under the bridge",
+   "basis": "invented",
+   "position": [
+    4.5,
+    0.0,
+    72.0
+   ],
+   "yaw": 180.0
+  },
+  {
+   "id": "postman",
+   "title": "At the postman's",
+   "basis": "invented",
+   "position": [
+    -2.4,
+    0.0,
+    95.4
+   ],
+   "yaw": 290.0
+  },
+  {
+   "id": "garden",
+   "title": "In the garden",
+   "basis": "invented",
+   "position": [
+    -20.0,
+    0.0,
+    2.0
+   ],
+   "yaw": 20.0
+  },
+  {
+   "id": "studio",
+   "title": "In the studio",
+   "basis": "invented",
+   "position": [
+    -11.0,
+    0.0,
+    25.4
+   ],
+   "yaw": 190.0
+  },
+  {
+   "id": "bedroom",
+   "title": "In the bedroom",
+   "basis": "invented",
+   "position": [
+    -11.75,
+    3.05,
+    26.3
+   ],
+   "yaw": 184.0,
+   "note": "Where he stood to paint his own room."
+  },
+  {
+   "id": "guest",
+   "title": "In the guest room",
+   "basis": "invented",
+   "position": [
+    -9.2,
+    3.05,
+    25.9
+   ],
+   "yaw": 180.0
+  }
+ ],
+ "elements": [
+  {
+   "id": "painting",
+   "title": "The painting",
+   "basis": "documented",
+   "anchor": [
+    1.74,
+    1.3,
+    1.76
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "house",
+   "title": "The Yellow House",
+   "basis": "documented",
+   "anchor": [
+    -10.9,
+    5.3,
+    21.4
+   ],
+   "radius": 1.0
+  },
+  {
+   "id": "grocer",
+   "title": "The grocer's shop",
+   "basis": "documented",
+   "anchor": [
+    -20.2,
+    2.6,
+    21.2
+   ],
+   "radius": 0.8
+  },
+  {
+   "id": "restaurant",
+   "title": "The pink restaurant",
+   "basis": "documented",
+   "anchor": [
+    -26.0,
+    3.6,
+    41.0
+   ],
+   "radius": 1.4
+  },
+  {
+   "id": "cafe",
+   "title": "The café in the avenue",
+   "basis": "documented",
+   "anchor": [
+    -9.6,
+    3.4,
+    50.0
+   ],
+   "radius": 1.4
+  },
+  {
+   "id": "sand",
+   "title": "The heaps of sand",
+   "basis": "documented",
+   "anchor": [
+    -6.0,
+    0.8,
+    6.6
+   ],
+   "radius": 0.7
+  },
+  {
+   "id": "bridge",
+   "title": "The railway bridge",
+   "basis": "documented",
+   "anchor": [
+    4.5,
+    6.4,
+    80.0
+   ],
+   "radius": 1.4
+  },
+  {
+   "id": "train",
+   "title": "The train",
+   "basis": "documented",
+   "anchor": [
+    20.0,
+    10.0,
+    84.0
+   ],
+   "radius": 2.2,
+   "note": "It moves: the anchor is where it runs on the canvas."
+  },
+  {
+   "id": "postman",
+   "title": "The postman",
+   "basis": "reconstructed",
+   "anchor": [
+    -4.7,
+    1.6,
+    96.2
+   ],
+   "radius": 0.35,
+   "note": "He lived there. That he stands at his door today is ours."
+  },
+  {
+   "id": "sun",
+   "title": "The sulfur sun",
+   "basis": "reconstructed",
+   "anchor": [
+    -162.0,
+    238.0,
+    -216.0
+   ],
+   "radius": 22.0,
+   "note": "The canvas shows its light and not the sun itself."
+  },
+  {
+   "id": "garden",
+   "title": "The public garden",
+   "basis": "reconstructed",
+   "anchor": [
+    -24.0,
+    1.2,
+    -3.0
+   ],
+   "radius": 1.2
+  },
+  {
+   "id": "horse",
+   "title": "The horse and cart",
+   "basis": "invented",
+   "anchor": [
+    8.0,
+    1.5,
+    12.4
+   ],
+   "radius": 0.8,
+   "note": "Ours: someone had to bring the sand."
+  },
+  {
+   "id": "hens",
+   "title": "The hens",
+   "basis": "invented",
+   "anchor": [
+    -21.5,
+    0.3,
+    15.6
+   ],
+   "radius": 0.4,
+   "note": "Ours. They move."
+  },
+  {
+   "id": "studio",
+   "title": "The studio",
+   "basis": "reconstructed",
+   "anchor": [
+    -9.35,
+    1.0,
+    23.9
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "canvas",
+   "title": "A canvas for you",
+   "basis": "invented",
+   "anchor": [
+    -12.72,
+    1.33,
+    22.98
+   ],
+   "radius": 0.4
+  },
+  {
+   "id": "bedroom",
+   "title": "The bedroom",
+   "basis": "documented",
+   "anchor": [
+    -13.6,
+    4.7,
+    24.0
+   ],
+   "radius": 0.3
+  },
+  {
+   "id": "bed",
+   "title": "The bed",
+   "basis": "documented",
+   "anchor": [
+    -10.9,
+    3.75,
+    25.6
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "portraits",
+   "title": "The portraits",
+   "basis": "documented",
+   "anchor": [
+    -10.4,
+    4.75,
+    25.0
+   ],
+   "radius": 0.3
+  },
+  {
+   "id": "window",
+   "title": "The green window",
+   "basis": "documented",
+   "anchor": [
+    -11.4,
+    5.0,
+    22.06
+   ],
+   "radius": 0.4
+  },
+  {
+   "id": "sunflowers",
+   "title": "The sunflowers",
+   "basis": "documented",
+   "anchor": [
+    -8.3,
+    4.7,
+    24.4
+   ],
+   "radius": 0.4
+  }
+ ]
+}

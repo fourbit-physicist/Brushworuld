@@ -1,0 +1,519 @@
+{
+ "schema": "lucid.art-cards/1",
+ "scene": "cafe-terrace",
+ "cards": [
+  {
+   "id": "painting",
+   "element": "painting",
+   "title": "Café Terrace at Night",
+   "kind": "documented",
+   "body": "Oil on canvas, 80.7 by 65.3 centimeters, painted in Arles in mid-September 1888 and now in the Kröller-Müller Museum in Otterlo. He never signed it, but he speaks of it in three letters. A pen drawing of the same view is in Dallas. The ring at your feet leads back to the gallery.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-stood",
+   "element": "painting",
+   "title": "He painted it here, at night",
+   "kind": "documented",
+   "body": "His easel stood at the northeastern corner of the Place du Forum, and he looked south. Painters usually drew at night and painted the next day. He told his sister that he enjoyed painting on the spot, even if in the dark he might take a blue for a green.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Letter to Willemien van Gogh, Arles, September 1888 (old number W7, new number 678)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-made",
+   "element": "painting",
+   "title": "How this place was made",
+   "kind": "invented",
+   "body": "The terrace, the awning, the street and the stars are laid out from the canvas, in colors read off it. The street's far end, the lane, the square behind you and the rooms are ours, painted as he might have. It is his picture, and not a survey of the real square.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "lantern",
+   "element": "lantern",
+   "title": "What he wrote",
+   "kind": "documented",
+   "body": "He wrote to his sister about a huge yellow lantern that lights the terrace, the front of the café and the pavement, and even throws its light onto the stones of the street, where it turns a violet pink.",
+   "sources": [
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Letter to Willemien van Gogh, Arles, September 1888 (old number W7, new number 678)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "In September, 1888, he told his sister what he had just painted."
+     },
+     {
+      "who": "letter",
+      "text": "A huge yellow lantern lights the terrace, the front of the café, and the pavement... It even throws its light on the stones of the street, which take on a tint of violet pink."
+     }
+    ]
+   }
+  },
+  {
+   "id": "lantern-gas",
+   "element": "lantern",
+   "title": "Gas light in Arles",
+   "kind": "reconstructed",
+   "body": "Gas pipes were laid in Arles between 1849 and 1881, and the town's streets and bars were lit by gas. That this lantern burned gas is likely, but no source we read says so. It hangs where he painted it, yellow on yellow: easy to miss in the picture.",
+   "sources": [
+    {
+     "title": "The riddle of the sand at Van Gogh's Yellow House",
+     "publisher": "Van Gogh Museum",
+     "url": "https://www.vangoghmuseum.nl/en/about/knowledge-and-research/van-gogh-museum-articles/the-riddle-of-the-sand-at-van-goghs-yellow-house",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "awning",
+   "element": "awning",
+   "title": "The awning",
+   "kind": "documented",
+   "body": "On the canvas the awning is the largest yellow of all, and it is lit from below. Look up at it from a table. From the street side, where the lamp cannot reach, he let it turn dull and greenish.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "terrace",
+   "element": "terrace",
+   "title": "The terrace",
+   "kind": "documented",
+   "body": "He wrote of small figures drinking here. The nearest tables on the canvas are empty, and so they are now. In 1990 and 1991 the real café was refitted to look like the painting, so today the place copies the picture.",
+   "sources": [
+    {
+     "title": "Letter to Willemien van Gogh, Arles, September 1888 (old number W7, new number 678)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "waiter",
+   "element": "waiter",
+   "title": "The waiter",
+   "kind": "documented",
+   "body": "A figure in a long white apron stands among the tables. He is painted in a few strokes and has no face. Here he goes on with his round, and he waits if you stand in his way.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "stones",
+   "element": "stones",
+   "title": "Violet pink",
+   "kind": "documented",
+   "body": "Arles was paved with small cut stones around 1865, and sand was spread over the busy streets. Under the lantern he saw the stones turn a violet pink. Walk away from the lamp and they go back to blue.",
+   "sources": [
+    {
+     "title": "The riddle of the sand at Van Gogh's Yellow House",
+     "publisher": "Van Gogh Museum",
+     "url": "https://www.vangoghmuseum.nl/en/about/knowledge-and-research/van-gogh-museum-articles/the-riddle-of-the-sand-at-van-goghs-yellow-house",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "stars",
+   "element": "stars",
+   "title": "His first starry sky",
+   "kind": "documented",
+   "body": "In this picture he painted a sky of stars for the first time. Scholars have matched it to the real sky over this street in mid-September 1888, at ten or eleven at night. The stars over the street are his. The others are ours. From where he stood they make his picture. As you walk they part.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "The starry nights of Vincent van Gogh (1): Café Terrace at Night in Arles",
+     "publisher": "Jean-Pierre Luminet, Futura",
+     "url": "https://blogs.futura-sciences.com/e-luminet/2019/09/23/the-starry-nights-of-vincent-van-gogh-1-cafe-terrace-at-night-in-arles/",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Where is Terrace of a café at night?",
+     "publisher": "Van Gogh Museum",
+     "url": "https://www.vangoghmuseum.nl/en/art-and-stories/stories/where-is-terrace-of-a-cafe-at-night",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "street",
+   "element": "street",
+   "title": "A scene from a novel",
+   "kind": "documented",
+   "body": "In the same letter he asks his sister whether she has read Bel-Ami by Guy de Maupassant. It begins on a night in Paris, with the cafés of the boulevard all lit, and he says that this is nearly the subject he has just painted.",
+   "sources": [
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Letter to Willemien van Gogh, Arles, September 1888 (old number W7, new number 678)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "street-dark",
+   "element": "street",
+   "title": "Into the dark",
+   "kind": "documented",
+   "body": "This is the rue du Palais. On the canvas it runs into the dark with only a few lit windows. How the street goes on from there is ours. At its end a lane leads back around to the square.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "tower",
+   "element": "tower",
+   "title": "The tower",
+   "kind": "documented",
+   "body": "Down the street stood the tower of a former church, which was later a museum of carved stones. From here he saw only its top, over the roofs. Its shape here is ours.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "houses",
+   "element": "houses",
+   "title": "A night without black",
+   "kind": "documented",
+   "body": "He told his sister that this is a night picture without any black in it, made only with beautiful blue, violet and green. Look into the darkest doorway: it is blue. We kept to his rule.",
+   "sources": [
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Letter to Willemien van Gogh, Arles, September 1888 (old number W7, new number 678)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He was proud of what he had left out."
+     },
+     {
+      "who": "letter",
+      "text": "Here is a picture of the night, without black. Nothing but beautiful blue, and violet, and green. And in the middle of it all, the lit square takes on a pale sulfur color, and a lemon green."
+     }
+    ]
+   }
+  },
+  {
+   "id": "houses-left-out",
+   "element": "houses",
+   "title": "What he left out",
+   "kind": "documented",
+   "body": "Beside the lit shop stood remains of Roman monuments. The square lies over part of the Roman forum. He left the ruins out of the picture, so they are not here.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Place du Forum, Arles",
+     "publisher": "Provence-Alpes-Côte d'Azur Tourism",
+     "url": "https://provence-alpes-cotedazur.com/en/things-to-do/culture-and-heritage/places/place-du-forum-arles-en-2879035/",
+     "license": "facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "tree",
+   "element": "tree",
+   "title": "The green tree",
+   "kind": "documented",
+   "body": "He names a green tree in his letter. On the canvas only its branches come in from the right, thick with short strokes. The trunk and the other trees on the square are ours.",
+   "sources": [
+    {
+     "title": "Letter to Willemien van Gogh, Arles, September 1888 (old number W7, new number 678)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "inside",
+   "element": "inside",
+   "title": "Inside the café",
+   "kind": "invented",
+   "body": "On the canvas there is only a glow in the doorway. The counter, the bottles, the mirror, the stove and the waltz on the piano are ours. The waltz was written for this room.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "cab",
+   "element": "cab",
+   "title": "The cab",
+   "kind": "invented",
+   "body": "Far down the street he put some dark shapes, and nobody can say for certain what they are. We made one of them a cab, with a horse that waits for the last guests. It likes a hand on its nose.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "dog",
+   "element": "dog",
+   "title": "A dog",
+   "kind": "invented",
+   "body": "There is no dog on the canvas. This one belongs to nobody and sleeps by the terrace. Come close and it gets up. Then it will walk with you, and wait where you wait. Hold out an open hand, low down, and it comes to be petted.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "candle",
+   "element": "candle",
+   "title": "A single candle",
+   "kind": "documented",
+   "body": "He was tired of nights painted black, with a pale and whitish light. One plain candle, he wrote, already gives the richest yellows and oranges. The candle here is ours. Take it from the table and carry it down the dark street.",
+   "sources": [
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    },
+    {
+     "title": "Letter to Willemien van Gogh, Arles, September 1888 (old number W7, new number 678)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07.htm",
+     "license": "letter in the public domain by age; status of this English translation unconfirmed; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "Take the candle with you. This is what he wrote about it."
+     },
+     {
+      "who": "letter",
+      "text": "It's the only way to get out of the usual black night, with its poor, pale, whitish light... when even a simple candle gives us the richest yellows, and oranges."
+     }
+    ]
+   }
+  },
+  {
+   "id": "fountain",
+   "element": "fountain",
+   "title": "The fountain",
+   "kind": "invented",
+   "body": "The canvas ends in the dark long before this. We gave the street somewhere to go: a small square with a fountain, under the tower. Look back from here, and the café is a yellow light at the end of the street.",
+   "sources": [
+    {
+     "title": "Café Terrace at Night",
+     "publisher": "Wikipedia, copy of August 2026",
+     "url": "https://en.wikipedia.org/wiki/Caf%C3%A9_Terrace_at_Night",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-24",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  }
+ ]
+}

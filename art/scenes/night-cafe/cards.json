@@ -1,0 +1,532 @@
+{
+ "schema": "lucid.art-cards/1",
+ "scene": "night-cafe",
+ "cards": [
+  {
+   "id": "painting",
+   "element": "painting",
+   "title": "The Night Café",
+   "kind": "documented",
+   "body": "Oil on canvas, 72 by 92 centimeters, painted in Arles in early September 1888 and now in the Yale University Art Gallery in New Haven. He made a watercolor of it as well. The ring at your feet leads back to the gallery.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-ugly",
+   "element": "painting",
+   "title": "One of the ugliest",
+   "kind": "documented",
+   "body": "He counted this among the ugliest pictures he had made, and he meant it as praise: he set it beside his Potato Eaters. Later that same month he painted another café, a terrace under the stars.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (old number W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "painting-made",
+   "element": "painting",
+   "title": "How this place was made",
+   "kind": "invented",
+   "body": "The room is measured from the canvas: its width, its height, every table. He bent the billiard table so that the floor runs away under it, and we bent it only part of the way. The wall behind him, the door and the square are ours.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "red-room",
+   "element": "red-room",
+   "title": "The red and the green",
+   "kind": "documented",
+   "body": "Blood red against green, wherever you look. He was not after the colors of the real room. He wanted the clash itself to say something, and he told his brother what.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He wrote this to his brother on the eighth of September, 1888."
+     },
+     {
+      "who": "letter",
+      "text": "I have tried to express, with the red and the green, the terrible human passions. The room is blood red and dull yellow, with a green billiard table in the middle, and four lemon-yellow lamps that send out orange and green."
+     }
+    ]
+   }
+  },
+  {
+   "id": "red-room-ruin",
+   "element": "red-room",
+   "title": "A place to go mad",
+   "kind": "documented",
+   "body": "A day later he said it more darkly. For all its cheerful color, the picture was to show the powers of darkness in a cheap drinking place.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "A day later he wrote about it again."
+     },
+     {
+      "who": "letter",
+      "text": "In my picture of the night café I have tried to express that the café is a place where a man can ruin himself, go mad, commit crimes... All of it in the air of a furnace in hell, of pale sulfur."
+     }
+    ]
+   }
+  },
+  {
+   "id": "billiard",
+   "element": "billiard",
+   "title": "Three balls, no pockets",
+   "kind": "documented",
+   "body": "Two white balls and a red one, and no holes to sink them in: this is the game the French call carom. Play one ball so that it touches both others and you have a point. The landlord will notice.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "cue",
+   "element": "cue",
+   "title": "Your turn",
+   "kind": "invented",
+   "body": "Take the cue by its thick end. It points where your hand points, and your other hand can steady it. Push the tip through a ball. A bare hand rolls them too. On a screen, tap a ball.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "lamps",
+   "element": "lamps",
+   "title": "Four lemon-yellow lamps",
+   "kind": "documented",
+   "body": "He counted them in his letters: four lamps, the color of lemons, with a glow of orange and green. He laid that glow around each one in short strokes. Rest your eyes on a lamp and its rings open. Touch the glass and it burns low.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "landlord",
+   "element": "landlord",
+   "title": "The man in white",
+   "kind": "documented",
+   "body": "This is the landlord, said to be Joseph-Michel Ginoux, who ran the place with his wife Marie. Van Gogh lodged with them from May until the middle of September. The green in his hair and the yellow on his coat come from the lamps.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He described the landlord, too."
+     },
+     {
+      "who": "letter",
+      "text": "The white clothes of the landlord, keeping watch in a corner of this furnace, turn lemon yellow, and a pale, shining green."
+     }
+    ]
+   }
+  },
+  {
+   "id": "landlord-debt",
+   "element": "landlord",
+   "title": "A joke about money",
+   "kind": "documented",
+   "body": "He felt that he had paid this man a great deal for nothing. So he told him, as a joke, that he would take his revenge by painting the whole filthy place. Then he did it. The picture helped to settle what he owed.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "sleepers",
+   "element": "sleepers",
+   "title": "Night prowlers",
+   "kind": "documented",
+   "body": "In Arles a café like this stayed open all night. Whoever could not pay for a bed, or was too drunk to be let in elsewhere, found shelter here. Lay a hand on a shoulder, gently. Nobody is thrown out.",
+   "sources": [
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (old number W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "In August, before he began, he explained the name."
+     },
+     {
+      "who": "letter",
+      "text": "It's what people here call a night café. They are quite common here, and stay open all night. So the night prowlers can find shelter in them, when they have no money to pay for a room."
+     }
+    ]
+   }
+  },
+  {
+   "id": "couple",
+   "element": "couple",
+   "title": "Two in the corner",
+   "kind": "documented",
+   "body": "At the far left a man in a yellow hat and a woman with a shawl lean toward each other. They are the only two who are not alone. Who they are, nobody has written down.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "clock",
+   "element": "clock",
+   "title": "A quarter past twelve",
+   "kind": "documented",
+   "body": "The clock on the canvas shows about a quarter past midnight. He worked here through three nights in a row and went to bed by day. The clock goes on from the minute he painted.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "This is how he told his brother."
+     },
+     {
+      "who": "letter",
+      "text": "For three nights I stayed up to paint, and went to bed during the day."
+     }
+    ]
+   }
+  },
+  {
+   "id": "flowers",
+   "element": "flowers",
+   "title": "Something tender",
+   "kind": "documented",
+   "body": "A bunch of pale pink flowers stands on the bar, among rows of dark bottles. In his letters he set soft pink against blood red on purpose, one of six or seven reds that he counted in this room.",
+   "sources": [
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (old number W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letters to his brother Theo from Arles, 1888, in his French (old numbers 501 to 566)",
+     "publisher": "DBNL, edition of 1914",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "mirror",
+   "element": "mirror",
+   "title": "The arched mirror",
+   "kind": "documented",
+   "body": "He gave this mirror a few dark strokes and a touch of red. It shows no one. Try to find yourself in it.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "shadow",
+   "element": "shadow",
+   "title": "An immense shadow",
+   "kind": "documented",
+   "body": "Look at the floor. The shadow of the billiard table is far larger than the table, with an edge as sharp as a rug's. He mentioned it to his sister when he described the room.",
+   "sources": [
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (old number W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null,
+   "heard": {
+    "from": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+    "lines": [
+     {
+      "who": "guide",
+      "text": "He wrote to his sister that same month."
+     },
+     {
+      "who": "letter",
+      "text": "The room is painted red, and in it, under the gaslight, stands the green billiard table, which throws an immense shadow over the floor."
+     }
+    ]
+   }
+  },
+  {
+   "id": "back-room",
+   "element": "back-room",
+   "title": "Behind the curtain",
+   "kind": "reconstructed",
+   "body": "The canvas shows a bright yellow gap in the back wall, with a green door in it. Nobody can tell what is there. We made it a kitchen, with bread on the table and music from somewhere farther in.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "mouse",
+   "element": "mouse",
+   "title": "The mouse",
+   "kind": "invented",
+   "body": "The mouse is ours. It lives by the stove, runs from quick feet and comes to a hand held low and still. It is very small, so go gently.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "square",
+   "element": "square",
+   "title": "Outside, by night",
+   "kind": "reconstructed",
+   "body": "The café stood on Place Lamartine, by the station. The street, its trees and its gaslights are ours. He came to love working out here in the dark, with only lamps to see by.",
+   "sources": [
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "His letter to his sister Willemien, September 1888, in his French (old number W7)",
+     "publisher": "WebExhibits",
+     "url": "https://www.webexhibits.org/vangogh/letter/18/W07-fr.htm",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  },
+  {
+   "id": "yellow-house",
+   "element": "yellow-house",
+   "title": "A house across the way",
+   "kind": "reconstructed",
+   "body": "He had already rented the Yellow House on this square, as his studio, but it had no bed yet. So he slept at the café until the middle of September. The lit window is ours. You can go into that house from the gallery.",
+   "sources": [
+    {
+     "title": "The Yellow House",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Yellow_House",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    },
+    {
+     "title": "The Night Café",
+     "publisher": "Wikipedia",
+     "url": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "retrieved": "2026-12-25",
+     "confidence": "read"
+    }
+   ],
+   "reviewed": null
+  }
+ ]
+}

@@ -1,0 +1,441 @@
+{
+ "schema": "lucid.art-scene/1",
+ "id": "starry-night",
+ "title": "The Starry Night",
+ "artist": "Vincent van Gogh",
+ "painted": {
+  "date": "1889-06-18",
+  "certainty": "about",
+  "source": "https://en.wikipedia.org/wiki/The_Starry_Night",
+  "note": "About 18 June 1889, the date of the letter that reports it. Three astronomical readings give other nights: 25 May, 19 June and 22 July 1889."
+ },
+ "place": {
+  "name": "Saint-Paul de Mausole, Saint-Rémy-de-Provence",
+  "lat": 43.776668,
+  "lon": 4.835159,
+  "source": "https://en.wikipedia.org/wiki/Monastery_of_Saint-Paul_de_Mausole",
+  "note": "The asylum whose east window the view begins from. This place is not that valley: it is the picture, built to be walked in."
+ },
+ "moment": {
+  "date": "1889-06-18",
+  "local_time": "04:30",
+  "basis": "invented",
+  "note": "Before sunrise, as the picture shows. The sky is the painted one, not a computed one: scholars read it as a composite, and the Moon as painted is not the Moon of that date."
+ },
+ "painting": {
+  "holder": "The Museum of Modern Art, New York",
+  "catalog": [
+   "F612"
+  ],
+  "size_cm": [
+   92.1,
+   73.7
+  ],
+  "image": null
+ },
+ "frame": "x east, y up, z north, in meters. The origin is where the person first stands, on the hill, facing east as the picture does. A height is above the ground at that spot, except above 60 m, which is sky and is measured from the origin.",
+ "approach": "Not the real place behind the painting but the opposite: a world of its own in the style he imagined, felt from inside his head, open to walk, with real physics and with animals, birds and plants in his manner.",
+ "layout": [
+  {
+   "key": "view_degrees",
+   "value": 100.0,
+   "unit": "deg",
+   "basis": "estimated",
+   "note": "How wide the canvas is taken to be on the eye. Ours: wide enough to fill a headset's view."
+  },
+  {
+   "key": "eye_row",
+   "value": 900.0,
+   "unit": "px of 1267",
+   "basis": "estimated",
+   "note": "The row of the 1600 by 1267 picture taken as eye level: where the valley's far edge meets the hills."
+  },
+  {
+   "key": "eye_height",
+   "value": 1.6,
+   "unit": "m",
+   "basis": "estimated"
+  },
+  {
+   "key": "cypress_distance",
+   "value": 16.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "With its height, set so its tip stands 52 degrees up, as on the canvas."
+  },
+  {
+   "key": "cypress_bearing",
+   "value": -30.0,
+   "unit": "deg south of east",
+   "basis": "estimated",
+   "note": "Read off the canvas: the tip is 30 degrees left of the middle."
+  },
+  {
+   "key": "cypress_height",
+   "value": 22.0,
+   "unit": "m",
+   "basis": "estimated"
+  },
+  {
+   "key": "church_distance",
+   "value": 120.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "With the drop, set so the steeple's foot is 9 degrees below eye level and its tip 6 above."
+  },
+  {
+   "key": "church_bearing",
+   "value": 6.6,
+   "unit": "deg south of east",
+   "basis": "estimated"
+  },
+  {
+   "key": "village_drop",
+   "value": 18.0,
+   "unit": "m",
+   "basis": "estimated"
+  },
+  {
+   "key": "steeple_height",
+   "value": 32.0,
+   "unit": "m",
+   "basis": "estimated"
+  },
+  {
+   "key": "hills_near",
+   "value": 620.0,
+   "unit": "m",
+   "basis": "estimated"
+  },
+  {
+   "key": "hills_far",
+   "value": 1000.0,
+   "unit": "m",
+   "basis": "estimated"
+  },
+  {
+   "key": "reach",
+   "value": 1600.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "How far away a thing may be and still be pointed at."
+  }
+ ],
+ "not_yet": [
+  "Sound: wind, the bell, insects.",
+  "People in the village.",
+  "The real sky of the three proposed dates, to set beside the painted one.",
+  "His other canvases of this same view, to step between."
+ ],
+ "viewpoints": [
+  {
+   "id": "hill",
+   "title": "On the hill",
+   "basis": "invented",
+   "start": true,
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 90.0,
+   "note": "Where the picture is seen as he framed it. The canvas has no such hill: it is ours, so that the village lies below."
+  },
+  {
+   "id": "cypress",
+   "title": "Under the cypress",
+   "basis": "invented",
+   "position": [
+    9.5,
+    0.0,
+    4.2
+   ],
+   "yaw": 60.0
+  },
+  {
+   "id": "olives",
+   "title": "Among the olive trees",
+   "basis": "invented",
+   "position": [
+    12.0,
+    0.0,
+    -10.0
+   ],
+   "yaw": 135.0
+  },
+  {
+   "id": "lane",
+   "title": "The village lane",
+   "basis": "invented",
+   "position": [
+    94.5,
+    0.0,
+    -30.0
+   ],
+   "yaw": 15.0
+  },
+  {
+   "id": "church",
+   "title": "Before the church",
+   "basis": "invented",
+   "position": [
+    99.0,
+    0.0,
+    -16.0
+   ],
+   "yaw": 85.0
+  },
+  {
+   "id": "window",
+   "title": "Below his window",
+   "basis": "invented",
+   "position": [
+    -58.0,
+    0.0,
+    -4.0
+   ],
+   "yaw": 270.0
+  },
+  {
+   "id": "almond",
+   "title": "By the almond tree",
+   "basis": "invented",
+   "position": [
+    -37.6,
+    0.0,
+    2.2
+   ],
+   "yaw": 310.0,
+   "note": "Inside the wall of the field, by its gap, on the way to his window."
+  }
+ ],
+ "elements": [
+  {
+   "id": "painting",
+   "title": "The painting",
+   "basis": "documented",
+   "anchor": [
+    0.4,
+    1.35,
+    -2.1
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "morning-star",
+   "title": "The morning star",
+   "basis": "documented",
+   "anchor": [
+    374.6,
+    103.0,
+    96.9
+   ],
+   "radius": 22.0
+  },
+  {
+   "id": "moon",
+   "title": "The moon",
+   "basis": "documented",
+   "anchor": [
+    224.8,
+    273.4,
+    -188.6
+   ],
+   "radius": 26.0
+  },
+  {
+   "id": "great-swirl",
+   "title": "The great swirl",
+   "basis": "documented",
+   "anchor": [
+    350.7,
+    194.0,
+    3.8
+   ],
+   "radius": 40.0
+  },
+  {
+   "id": "stars",
+   "title": "The stars",
+   "basis": "documented",
+   "anchor": [
+    253.9,
+    306.6,
+    -49.9
+   ],
+   "radius": 22.0
+  },
+  {
+   "id": "sky",
+   "title": "The sky's paint",
+   "basis": "documented",
+   "anchor": [
+    346.0,
+    79.6,
+    -184.9
+   ],
+   "radius": 24.0
+  },
+  {
+   "id": "cypress",
+   "title": "The cypress",
+   "basis": "documented",
+   "anchor": [
+    13.86,
+    8.0,
+    8.0
+   ],
+   "radius": 2.6
+  },
+  {
+   "id": "village",
+   "title": "The village",
+   "basis": "documented",
+   "anchor": [
+    128.0,
+    9.0,
+    -50.0
+   ],
+   "radius": 9.0
+  },
+  {
+   "id": "steeple",
+   "title": "The steeple",
+   "basis": "documented",
+   "anchor": [
+    119.2,
+    21.0,
+    -13.8
+   ],
+   "radius": 3.0
+  },
+  {
+   "id": "hills",
+   "title": "The hills",
+   "basis": "documented",
+   "anchor": [
+    700.0,
+    240.0,
+    -700.0
+   ],
+   "radius": 70.0
+  },
+  {
+   "id": "wheat",
+   "title": "The wheat",
+   "basis": "documented",
+   "anchor": [
+    4.5,
+    0.9,
+    6.0
+   ],
+   "radius": 1.2
+  },
+  {
+   "id": "olive-trees",
+   "title": "The olive trees",
+   "basis": "documented",
+   "anchor": [
+    10.0,
+    2.8,
+    -14.0
+   ],
+   "radius": 2.4
+  },
+  {
+   "id": "his-window",
+   "title": "His window",
+   "basis": "reconstructed",
+   "anchor": [
+    -71.9,
+    6.6,
+    -5.6
+   ],
+   "radius": 1.2
+  },
+  {
+   "id": "irises",
+   "title": "Irises",
+   "basis": "invented",
+   "anchor": [
+    4.2,
+    0.7,
+    -3.4
+   ],
+   "radius": 0.9,
+   "note": "Not on this canvas: from Irises, May 1889. Where they stand is ours."
+  },
+  {
+   "id": "poppies",
+   "title": "Poppies",
+   "basis": "invented",
+   "anchor": [
+    7.2,
+    0.85,
+    2.4
+   ],
+   "radius": 1.2,
+   "note": "Not on this canvas: from Poppies and Butterflies, 1890. Where they stand is ours."
+  },
+  {
+   "id": "lantern",
+   "title": "A lantern to carry",
+   "basis": "invented",
+   "anchor": [
+    0.9,
+    0.2,
+    0.7
+   ],
+   "radius": 0.25,
+   "note": "Ours. It moves: the anchor is where it first stands."
+  },
+  {
+   "id": "cat",
+   "title": "The black cat",
+   "basis": "invented",
+   "anchor": [
+    2.3,
+    0.3,
+    -0.9
+   ],
+   "radius": 0.3,
+   "note": "Not on this canvas: from Daubigny's Garden, 1890. It moves: the anchor is where it first sits."
+  },
+  {
+   "id": "crows",
+   "title": "The crows",
+   "basis": "invented",
+   "anchor": [
+    9.3,
+    0.3,
+    1.5
+   ],
+   "radius": 0.5,
+   "note": "Not on this canvas: from Wheatfield with Crows, 1890. They move: the anchor is where one first hides."
+  },
+  {
+   "id": "moths",
+   "title": "The great moth",
+   "basis": "invented",
+   "anchor": [
+    0.9,
+    0.45,
+    0.7
+   ],
+   "radius": 0.3,
+   "note": "Not on this canvas: from the moth he painted in May 1889. They move: the anchor is the lantern."
+  },
+  {
+   "id": "almond-tree",
+   "title": "The almond tree",
+   "basis": "invented",
+   "anchor": [
+    -41.0,
+    3.2,
+    5.0
+   ],
+   "radius": 2.6,
+   "note": "Not on this canvas: from Almond Blossom, 1890. Where it stands is ours."
+  }
+ ]
+}

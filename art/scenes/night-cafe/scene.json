@@ -1,0 +1,309 @@
+{
+ "schema": "lucid.art-scene/1",
+ "id": "night-cafe",
+ "title": "The Night Café",
+ "artist": "Vincent van Gogh",
+ "painted": {
+  "date": "1888-09-08",
+  "certainty": "about",
+  "source": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+  "note": "He painted it over three nights in early September 1888 and slept by day."
+ },
+ "place": {
+  "name": "Café de la Gare, 30 Place Lamartine, Arles",
+  "lat": 43.6842,
+  "lon": 4.6322,
+  "source": "https://en.wikipedia.org/wiki/The_Night_Caf%C3%A9",
+  "note": "This is the picture, built to be walked in, and not a survey of the real café."
+ },
+ "moment": {
+  "date": "1888-09-08",
+  "local_time": "00:14",
+  "basis": "documented",
+  "note": "The clock on the canvas shows about a quarter past twelve."
+ },
+ "painting": {
+  "holder": "Yale University Art Gallery, New Haven",
+  "catalog": [
+   "F463",
+   "JH1575"
+  ],
+  "size_cm": [
+   92.1,
+   72.4
+  ],
+  "image": null
+ },
+ "frame": "x to the right, y up, z into the picture, in meters. The origin is where he stood. A height is above the floor or ground at that spot.",
+ "approach": "Every painting here is a world of its own to walk in. What lies behind him, the front wall and the square, is not on the canvas and is ours.",
+ "layout": [
+  {
+   "key": "eye_height",
+   "value": 1.6,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "Both side walls run toward one point, and that point lies at the height of his eyes."
+  },
+  {
+   "key": "reach",
+   "value": 400.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "How far away a thing may be and still be pointed at."
+  }
+ ],
+ "not_yet": [
+  "The watercolor he made after it."
+ ],
+ "viewpoints": [
+  {
+   "id": "easel",
+   "title": "Where he stood",
+   "basis": "invented",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 25.0,
+   "start": true,
+   "note": "Where the picture is seen as he framed it."
+  },
+  {
+   "id": "billiard",
+   "title": "At the billiard table",
+   "basis": "invented",
+   "position": [
+    2.13,
+    0.0,
+    1.55
+   ],
+   "yaw": 348.0
+  },
+  {
+   "id": "bar",
+   "title": "At the bar",
+   "basis": "invented",
+   "position": [
+    2.15,
+    0.0,
+    5.9
+   ],
+   "yaw": 25.0
+  },
+  {
+   "id": "corner",
+   "title": "By the sleeper",
+   "basis": "invented",
+   "position": [
+    0.5,
+    0.0,
+    5.15
+   ],
+   "yaw": 290.0
+  },
+  {
+   "id": "back-room",
+   "title": "In the yellow room",
+   "basis": "invented",
+   "position": [
+    1.35,
+    0.0,
+    8.6
+   ],
+   "yaw": 0.0
+  },
+  {
+   "id": "square",
+   "title": "Outside, looking in",
+   "basis": "invented",
+   "position": [
+    2.6,
+    0.0,
+    -9.5
+   ],
+   "yaw": 0.0
+  }
+ ],
+ "elements": [
+  {
+   "id": "painting",
+   "title": "The painting",
+   "basis": "documented",
+   "anchor": [
+    0.95,
+    1.3,
+    -3.3
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "red-room",
+   "title": "The red room",
+   "basis": "documented",
+   "anchor": [
+    4.6,
+    2.5,
+    2.4
+   ],
+   "radius": 0.6
+  },
+  {
+   "id": "billiard",
+   "title": "The billiard table",
+   "basis": "documented",
+   "anchor": [
+    1.7,
+    0.86,
+    3.5
+   ],
+   "radius": 0.6
+  },
+  {
+   "id": "lamps",
+   "title": "The lamps",
+   "basis": "documented",
+   "anchor": [
+    1.78,
+    2.36,
+    3.62
+   ],
+   "radius": 0.35
+  },
+  {
+   "id": "landlord",
+   "title": "The landlord",
+   "basis": "documented",
+   "anchor": [
+    3.02,
+    1.55,
+    5.05
+   ],
+   "radius": 0.35
+  },
+  {
+   "id": "sleepers",
+   "title": "The night prowlers",
+   "basis": "documented",
+   "anchor": [
+    -0.5,
+    0.95,
+    5.0
+   ],
+   "radius": 0.35
+  },
+  {
+   "id": "couple",
+   "title": "Two in the corner",
+   "basis": "documented",
+   "anchor": [
+    -0.15,
+    1.15,
+    6.45
+   ],
+   "radius": 0.35
+  },
+  {
+   "id": "clock",
+   "title": "The clock",
+   "basis": "documented",
+   "anchor": [
+    1.75,
+    2.94,
+    7.3
+   ],
+   "radius": 0.35
+  },
+  {
+   "id": "flowers",
+   "title": "The pink flowers",
+   "basis": "documented",
+   "anchor": [
+    2.48,
+    1.5,
+    6.86
+   ],
+   "radius": 0.25
+  },
+  {
+   "id": "mirror",
+   "title": "The arched mirror",
+   "basis": "documented",
+   "anchor": [
+    4.58,
+    1.95,
+    5.14
+   ],
+   "radius": 0.45
+  },
+  {
+   "id": "shadow",
+   "title": "The great shadow",
+   "basis": "documented",
+   "anchor": [
+    2.75,
+    0.02,
+    2.35
+   ],
+   "radius": 0.35
+  },
+  {
+   "id": "back-room",
+   "title": "The yellow room",
+   "basis": "reconstructed",
+   "anchor": [
+    1.42,
+    1.3,
+    10.3
+   ],
+   "radius": 0.6,
+   "note": "The canvas shows a yellow wall and a green door. The rest of the room is ours."
+  },
+  {
+   "id": "cue",
+   "title": "The cue",
+   "basis": "documented",
+   "anchor": [
+    1.955,
+    0.82,
+    3.6
+   ],
+   "radius": 0.2,
+   "note": "It moves: the anchor is where it lies on the canvas."
+  },
+  {
+   "id": "mouse",
+   "title": "The mouse",
+   "basis": "invented",
+   "anchor": [
+    -0.55,
+    0.06,
+    5.92
+   ],
+   "radius": 0.15,
+   "note": "Ours. It moves."
+  },
+  {
+   "id": "square",
+   "title": "The square at night",
+   "basis": "reconstructed",
+   "anchor": [
+    2.0,
+    2.6,
+    -20.0
+   ],
+   "radius": 2.0
+  },
+  {
+   "id": "yellow-house",
+   "title": "The house across the way",
+   "basis": "reconstructed",
+   "anchor": [
+    -9.1,
+    4.9,
+    -43.0
+   ],
+   "radius": 1.6
+  }
+ ]
+}

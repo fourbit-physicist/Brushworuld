@@ -1,0 +1,872 @@
+{
+ "schema": "lucid.art-ledger/1",
+ "note": "One row per asset that more than one scene may use. Nearly everything here is written by an editor step from numbers in the code: flat colors and one sky gradient, no third-party file. The exceptions are the paint of Van Gogh's people, whose row lists every portrait, and what was taken from Leonardo's pictures. Run the step again and these files change; the row stays.",
+ "rows": [
+  {
+   "id": "generated-awning",
+   "path": "Generated/Resources/LucidArtGen/Materials/awning.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-bark",
+   "path": "Generated/Resources/LucidArtGen/Materials/bark.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-canvas",
+   "path": "Generated/Resources/LucidArtGen/Materials/canvas.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-foliage",
+   "path": "Generated/Resources/LucidArtGen/Materials/foliage.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-gilt",
+   "path": "Generated/Resources/LucidArtGen/Materials/gilt.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-glass-lit",
+   "path": "Generated/Resources/LucidArtGen/Materials/glass-lit.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-iron",
+   "path": "Generated/Resources/LucidArtGen/Materials/iron.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-marble",
+   "path": "Generated/Resources/LucidArtGen/Materials/marble.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-marker",
+   "path": "Generated/Resources/LucidArtGen/Materials/marker.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-paving",
+   "path": "Generated/Resources/LucidArtGen/Materials/paving.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-plaster-cafe",
+   "path": "Generated/Resources/LucidArtGen/Materials/plaster-cafe.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-plaster-dark",
+   "path": "Generated/Resources/LucidArtGen/Materials/plaster-dark.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-plaster-pale",
+   "path": "Generated/Resources/LucidArtGen/Materials/plaster-pale.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-roof-tile",
+   "path": "Generated/Resources/LucidArtGen/Materials/roof-tile.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-shutter-blue",
+   "path": "Generated/Resources/LucidArtGen/Materials/shutter-blue.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-shutter-green",
+   "path": "Generated/Resources/LucidArtGen/Materials/shutter-green.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sky",
+   "path": "Generated/Resources/LucidArtGen/Materials/sky.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-stone",
+   "path": "Generated/Resources/LucidArtGen/Materials/stone.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-window-dark",
+   "path": "Generated/Resources/LucidArtGen/Materials/window-dark.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-window-dim",
+   "path": "Generated/Resources/LucidArtGen/Materials/window-dim.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-window-lit",
+   "path": "Generated/Resources/LucidArtGen/Materials/window-lit.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-wood-dark",
+   "path": "Generated/Resources/LucidArtGen/Materials/wood-dark.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-wood-floor",
+   "path": "Generated/Resources/LucidArtGen/Materials/wood-floor.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sky-night",
+   "path": "Generated/Resources/LucidArtGen/sky-night.png",
+   "type": "texture",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-24",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "picture-faces-van-gogh",
+   "path": "Pictures/faces-van-gogh.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Vincent van Gogh, 1880s; photographs of fourteen portraits, turned into the paint of eleven heads by art/likeness/faces",
+   "license": "public domain",
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Etienne-Lucien_Martin_-_s0125V1962_-_Van_Gogh_Museum.jpg",
+   "attribution": "Vincent van Gogh's portraits of Étienne-Lucien Martin, Armand, Augustine and Joseph Roulin, Tanguy, Reid, a Zouave, his mother, an old woman of Arles and two peasant women. By way of Wikimedia Commons; cut out, fitted to heads and painted on here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "replaceable": true,
+   "sources": [
+    {
+     "sitter": "Étienne-Lucien Martin, 1887",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Etienne-Lucien_Martin_-_s0125V1962_-_Van_Gogh_Museum.jpg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Armand Roulin, 1888",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_Armand_Roulin_im_Alter_von_17_Jahren.jpeg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Père Tanguy, 1887",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_P%C3%A8re_Tanguy.jpeg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Alexander Reid, 1887",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_des_Kunsth%C3%A4ndlers_Alexander_Reid.jpeg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "The Zouave, 1888",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Der_Zuave_(Halbfigur).jpeg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Augustine Roulin (La Berceuse), 1889",
+     "source_url": "https://commons.wikimedia.org/wiki/File:La_Berceuse_Augustine_Roulin_Otterlo.jpg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "his mother, 1888",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Bildnis_der_Mutter_des_K%C3%BCnstlers.jpeg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "An Old Woman of Arles, 1888",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Oude_Arl%C3%A9sienne_-_s0145V1962_-_Van_Gogh_Museum.jpg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Head of a Peasant Woman with Dark Cap, 1880s",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Kopf_einer_B%C3%A4uerin_mit_dunkler_Haube5.jpeg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Peasant Woman, Seated, 1885",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_B%C3%A4uerin,_sitzend,_mit_gefalteten_H%C3%A4nden.jpeg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Joseph Roulin, 1889",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Postman_Joseph_Roulin_(1889)_van_Gogh_Kroller.jpg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Portrait of a Prostitute (hair only)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_een_prostituee_-_s0143V1962_-_Van_Gogh_Museum.jpg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "a self-portrait (hair only)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Self-Portrait6.jpg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Agostina Segatori, 1887 (hair only)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Portret_van_Agostina_Segatori_-_s0093V1962_-_Van_Gogh_Museum.jpg",
+     "license": "Public domain"
+    }
+   ],
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "shapes-faces",
+   "path": "Resources/LucidArtShapes/faces.bytes",
+   "type": "shape",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "art/likeness/faces/pack.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-vg-face",
+   "path": "Generated/Resources/LucidArtGen/Materials/vg-face.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-sn-meadow",
+   "path": "Generated/Resources/LucidArtGen/Materials/sn-meadow.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-land-van-gogh",
+   "path": "Land/Resources/LucidArtLand/van-gogh.json",
+   "type": "data",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "art/land.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-land-map-spots",
+   "path": "Land/Resources/LucidArtLand/van-gogh-map.json",
+   "type": "data",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "art/land_map.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "land-map-van-gogh",
+   "path": "Land/Resources/LucidArtLand/van-gogh-map.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Lucid, painted in code; the small pictures on it by Vincent van Gogh",
+   "license": "public domain: faithful photographs of works in the public domain, on a map of our own",
+   "retrieved": "2026-12-25",
+   "made_by": "art/land_map.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://commons.wikimedia.org/wiki/Commons:Reuse_of_PD-Art_photographs",
+   "source_url": "https://commons.wikimedia.org/wiki/Category:Paintings_by_Vincent_van_Gogh",
+   "attribution": "Paintings by Vincent van Gogh, by way of Wikimedia Commons; made smaller here."
+  },
+  {
+   "id": "sound-hoof-0",
+   "path": "Resources/LucidArtSound/hoof-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/hooves.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/horse-walking-on-a-path-s1854.html",
+   "attribution": "Horse walking on a path (1854), cut into single beats and leveled. Joseph SARDIN, bigsoundbank.com."
+  },
+  {
+   "id": "sound-hoof-1",
+   "path": "Resources/LucidArtSound/hoof-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/hooves.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/horse-walking-on-a-path-s1854.html",
+   "attribution": "Horse walking on a path (1854), cut into single beats and leveled. Joseph SARDIN, bigsoundbank.com."
+  },
+  {
+   "id": "sound-hoof-2",
+   "path": "Resources/LucidArtSound/hoof-2.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/hooves.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/horse-walking-on-a-path-s1854.html",
+   "attribution": "Horse walking on a path (1854), cut into single beats and leveled. Joseph SARDIN, bigsoundbank.com."
+  },
+  {
+   "id": "sound-hoof-3",
+   "path": "Resources/LucidArtSound/hoof-3.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/hooves.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/horse-walking-on-a-path-s1854.html",
+   "attribution": "Horse walking on a path (1854), cut into single beats and leveled. Joseph SARDIN, bigsoundbank.com."
+  },
+  {
+   "id": "sound-hoof-4",
+   "path": "Resources/LucidArtSound/hoof-4.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/hooves.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/horse-walking-on-a-path-s1854.html",
+   "attribution": "Horse walking on a path (1854), cut into single beats and leveled. Joseph SARDIN, bigsoundbank.com."
+  },
+  {
+   "id": "sound-hoof-5",
+   "path": "Resources/LucidArtSound/hoof-5.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/hooves.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/horse-walking-on-a-path-s1854.html",
+   "attribution": "Horse walking on a path (1854), cut into single beats and leveled. Joseph SARDIN, bigsoundbank.com."
+  },
+  {
+   "id": "sound-hoof-6",
+   "path": "Resources/LucidArtSound/hoof-6.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/hooves.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/horse-walking-on-a-path-s1854.html",
+   "attribution": "Horse walking on a path (1854), cut into single beats and leveled. Joseph SARDIN, bigsoundbank.com."
+  },
+  {
+   "id": "sound-hoof-7",
+   "path": "Resources/LucidArtSound/hoof-7.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "retrieved": "2026-12-25",
+   "made_by": "art/sound/hooves.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/horse-walking-on-a-path-s1854.html",
+   "attribution": "Horse walking on a path (1854), cut into single beats and leveled. Joseph SARDIN, bigsoundbank.com."
+  },
+  {
+   "id": "sound-wheels-0",
+   "path": "Resources/LucidArtSound/wheels-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "craigsmith, freesound.org",
+   "license": "CC0 1.0",
+   "retrieved": "2026-12-28",
+   "made_by": "art/sound/wheels.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://freesound.org/people/craigsmith/sounds/437077/",
+   "attribution": "G52-06-Buckboard Wagon (437077), one round of its loop, filtered and leveled. craigsmith, freesound.org."
+  },
+  {
+   "id": "picture-lisa-paint",
+   "path": "Pictures/lisa-paint.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Leonardo da Vinci, about 1503 to 1519; photograph by the C2RMF, its cracks closed and carried on past her outline",
+   "license": "public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+   "attribution": "Leonardo da Vinci, Mona Lisa. By way of Wikimedia Commons; changed here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "replaceable": true,
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "picture-lisa-land",
+   "path": "Pictures/lisa-land.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Leonardo da Vinci, about 1503 to 1519; photograph by the C2RMF, its land carried on all around by art/likeness/land.py",
+   "license": "public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg",
+   "attribution": "Leonardo da Vinci, Mona Lisa. By way of Wikimedia Commons; changed here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "replaceable": true,
+   "retrieved": "2026-12-24"
+  },
+  {
+   "id": "shapes-lisa",
+   "path": "Resources/LucidArtShapes/lisa.bytes",
+   "type": "shape",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "worked out from the panel, by hand and in code",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-ml-lisa",
+   "path": "Generated/Resources/LucidArtGen/Materials/ml-lisa.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-ml-lisa-edge",
+   "path": "Generated/Resources/LucidArtGen/Materials/ml-lisa-edge.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-ml-distance",
+   "path": "Generated/Resources/LucidArtGen/Materials/ml-distance.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "picture-faces-leonardo",
+   "path": "Pictures/faces-leonardo.jpg",
+   "type": "image",
+   "origin": "third-party",
+   "author": "Leonardo da Vinci (the Musician and Saint John) and an unknown painter (the portrait of Leonardo long taken for his own); turned into the paint of three heads by art/likeness/faces/leonardo.py",
+   "license": "public domain",
+   "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Portrait_of_a_Musician_-_Pinacoteca_Ambrosiana.jpg",
+   "attribution": "Leonardo da Vinci, Portrait of a Musician and Saint John the Baptist; and an old portrait of Leonardo by an unknown painter. By way of Wikimedia Commons; cut out, fitted to heads and painted on here.",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "replaceable": true,
+   "sources": [
+    {
+     "sitter": "A musician, about 1485, by Leonardo",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Portrait_of_a_Musician_-_Pinacoteca_Ambrosiana.jpg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Leonardo, by an unknown painter",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%E9%81%94%E6%96%87%E8%A5%BF%E8%87%AA%E7%95%AB%E5%83%8F.jpg",
+     "license": "Public domain"
+    },
+    {
+     "sitter": "Saint John the Baptist, by Leonardo",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Saint_John_the_Baptist_C2RMF_retouched.jpg",
+     "license": "Public domain"
+    }
+   ],
+   "retrieved": "2026-12-25"
+  },
+  {
+   "id": "shapes-faces-leonardo",
+   "path": "Resources/LucidArtShapes/faces-leonardo.bytes",
+   "type": "shape",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "art/likeness/faces/pack_leonardo.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "generated-leo-face",
+   "path": "Generated/Resources/LucidArtGen/Materials/leo-face.mat",
+   "type": "material",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "retrieved": "2026-12-25",
+   "made_by": "LucidArtEditor.ArtSetup.Run",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  }
+ ]
+}

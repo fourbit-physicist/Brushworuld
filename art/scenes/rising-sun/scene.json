@@ -1,0 +1,278 @@
+{
+  "schema": "lucid.art-scene/1",
+  "id": "rising-sun",
+  "title": "Enclosed Wheat Field with Rising Sun",
+  "artist": "Vincent van Gogh",
+  "painted": {
+    "date": "1889-05-25",
+    "certainty": "about",
+    "source": "https://en.wikipedia.org/wiki/Wheat_Fields",
+    "note": "May 1889, in his first weeks at the asylum. The day is not known."
+  },
+  "place": {
+    "name": "The walled field behind the asylum, Saint-Rémy-de-Provence",
+    "lat": 43.7766,
+    "lon": 4.8345,
+    "source": "https://en.wikipedia.org/wiki/Saint-Paul_Asylum,_Saint-R%C3%A9my_(Van_Gogh_series)",
+    "note": "The field he saw from the barred window of his room. This is the picture, built to be walked in."
+  },
+  "moment": {
+    "date": "1889-05-25",
+    "local_time": "05:00",
+    "basis": "reconstructed",
+    "note": "A little after sunrise. The hour is ours."
+  },
+  "painting": {
+    "holder": "Kröller-Müller Museum, Otterlo",
+    "catalog": [
+      "F720",
+      "JH1728"
+    ],
+    "size_cm": [
+      91.5,
+      73.5
+    ],
+    "image": null
+  },
+  "frame": "x to the right, y up, z into the picture, in meters. A height is above the ground at that spot. The origin is under his window, on a terrace one floor above the field.",
+  "approach": "Every painting here is a world of its own to walk in. The camera is solved from the canvas, with a wall of ordinary height. The terrace, the asylum's wall and what lies outside the frame are ours.",
+  "layout": [
+    {
+      "key": "eye_height",
+      "value": 1.62,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "Added to the terrace, it gives the height the canvas was seen from."
+    },
+    {
+      "key": "reach",
+      "value": 900.0,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "How far away a thing may be and still be pointed at."
+    }
+  ],
+  "not_yet": [
+    "The same field in its other pictures: under rain, with the reaper, and plowed."
+  ],
+  "viewpoints": [
+    {
+      "id": "easel",
+      "title": "At his window",
+      "basis": "invented",
+      "position": [
+        0,
+        0.0,
+        -0.1
+      ],
+      "yaw": 0.0,
+      "start": true,
+      "note": "Where the picture is seen as he framed it."
+    },
+    {
+      "id": "wheat",
+      "title": "In the wheat",
+      "basis": "invented",
+      "position": [
+        9.6,
+        0.0,
+        6.0
+      ],
+      "yaw": 335.0
+    },
+    {
+      "id": "corner",
+      "title": "The far corner",
+      "basis": "invented",
+      "position": [
+        -6.4,
+        0.0,
+        40.0
+      ],
+      "yaw": 150.0
+    },
+    {
+      "id": "gate",
+      "title": "At the gate",
+      "basis": "invented",
+      "position": [
+        11.5,
+        0.0,
+        43.6
+      ],
+      "yaw": 10.0
+    },
+    {
+      "id": "olives",
+      "title": "Among the olives",
+      "basis": "invented",
+      "position": [
+        11.5,
+        0.0,
+        57.0
+      ],
+      "yaw": 250.0
+    },
+    {
+      "id": "high",
+      "title": "The high side",
+      "basis": "invented",
+      "position": [
+        30.0,
+        0.0,
+        24.0
+      ],
+      "yaw": 285.0
+    }
+  ],
+  "elements": [
+    {
+      "id": "painting",
+      "title": "The painting",
+      "basis": "documented",
+      "anchor": [
+        1.9,
+        1.3,
+        -1.0
+      ],
+      "radius": 0.5
+    },
+    {
+      "id": "sun",
+      "title": "The rising sun",
+      "basis": "documented",
+      "anchor": [
+        -240.0,
+        40.0,
+        700.0
+      ],
+      "radius": 30.0,
+      "note": "It hangs with the sky: the place says where."
+    },
+    {
+      "id": "wheat",
+      "title": "The green wheat",
+      "basis": "documented",
+      "anchor": [
+        4.0,
+        0.5,
+        9.0
+      ],
+      "radius": 0.8
+    },
+    {
+      "id": "poppies",
+      "title": "The poppies",
+      "basis": "documented",
+      "anchor": [
+        -1.6,
+        0.7,
+        5.6
+      ],
+      "radius": 0.4
+    },
+    {
+      "id": "wall",
+      "title": "The wall",
+      "basis": "documented",
+      "anchor": [
+        -9.0,
+        1.2,
+        34.0
+      ],
+      "radius": 0.8
+    },
+    {
+      "id": "olives",
+      "title": "The olive trees",
+      "basis": "documented",
+      "anchor": [
+        5.0,
+        2.4,
+        51.5
+      ],
+      "radius": 1.4
+    },
+    {
+      "id": "hills",
+      "title": "The blue hills",
+      "basis": "documented",
+      "anchor": [
+        60.0,
+        30.0,
+        420.0
+      ],
+      "radius": 20.0
+    },
+    {
+      "id": "farm",
+      "title": "The white farmhouse",
+      "basis": "documented",
+      "anchor": [
+        17.6,
+        2.0,
+        77.0
+      ],
+      "radius": 1.8
+    },
+    {
+      "id": "window",
+      "title": "His window",
+      "basis": "reconstructed",
+      "anchor": [
+        0.0,
+        1.9,
+        -3.3
+      ],
+      "radius": 0.6
+    },
+    {
+      "id": "hare",
+      "title": "The hare",
+      "basis": "invented",
+      "anchor": [
+        9.8,
+        0.2,
+        9.0
+      ],
+      "radius": 0.35,
+      "note": "Ours. It moves."
+    },
+    {
+      "id": "snails",
+      "title": "The snails",
+      "basis": "invented",
+      "anchor": [
+        10.0,
+        1.2,
+        45.6
+      ],
+      "radius": 0.2,
+      "note": "Ours. They move."
+    },
+    {
+      "id": "bees",
+      "title": "The bees",
+      "basis": "invented",
+      "anchor": [
+        -1.0,
+        0.9,
+        5.0
+      ],
+      "radius": 0.3,
+      "note": "Ours. They move."
+    },
+    {
+      "id": "swifts",
+      "title": "The swifts",
+      "basis": "invented",
+      "anchor": [
+        4.0,
+        16.0,
+        20.0
+      ],
+      "radius": 0.6,
+      "note": "Ours. They move."
+    }
+  ]
+}

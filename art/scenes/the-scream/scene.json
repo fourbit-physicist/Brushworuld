@@ -1,0 +1,359 @@
+{
+ "schema": "lucid.art-scene/1",
+ "id": "the-scream",
+ "title": "The Scream",
+ "artist": "Edvard Munch",
+ "painted": {
+  "date": "1893-07-01",
+  "certainty": "about",
+  "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939",
+  "note": "Signed and dated 1893 on the picture, with no month or day. This is the first of two painted versions; there are two pastels and a print as well."
+ },
+ "place": {
+  "name": "Ekeberg, above the Kristiania fjord, Oslo",
+  "lat": 59.899,
+  "lon": 10.767,
+  "source": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939",
+  "note": "The museum names the hill and the fjord. The spot on the hill is an estimate. This place is not that hill: it is the picture, built to be walked in."
+ },
+ "moment": {
+  "date": "1892-01-22",
+  "local_time": "16:00",
+  "basis": "invented",
+  "note": "The date is that of the diary entry he headed Nice, not of the walk, which he does not date. The hour is ours: sunset."
+ },
+ "painting": {
+  "holder": "The National Museum, Oslo",
+  "catalog": [
+   "NG.M.00939"
+  ],
+  "size_cm": [
+   73.5,
+   91.0
+  ],
+  "image": null
+ },
+ "frame": "x east, y up, z north, in meters. The origin is where the person first stands, on the road, facing west as the picture is taken to. A height is above the ground at that spot, except above 60 m, which is sky and is measured from the origin.",
+ "approach": "It tells the story behind the picture, and it is a world of its own to walk in.",
+ "layout": [
+  {
+   "key": "eye_height",
+   "value": 1.6,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "Ours: a person's eyes above the road."
+  },
+  {
+   "key": "water_drop",
+   "value": 34.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "How far the fjord lies below the road, set with the shore so that the water takes the place it has on the canvas."
+  },
+  {
+   "key": "figure_along",
+   "value": 1.55,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "Along the road from where the person first stands. With the next, set so the figure is just right of the picture's middle."
+  },
+  {
+   "key": "figure_out",
+   "value": 2.05,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "From the middle of the road toward the rail."
+  },
+  {
+   "key": "friends_along",
+   "value": 8.7,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "Where the two friends are first seen."
+  },
+  {
+   "key": "boats_far",
+   "value": 305.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "From how far below eye level the two boats sit on the canvas."
+  },
+  {
+   "key": "jetty_at",
+   "value": -45.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "Ours: along the road, below it on the shore."
+  },
+  {
+   "key": "jetty_length",
+   "value": 24.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "Ours."
+  },
+  {
+   "key": "light_height",
+   "value": 24.0,
+   "unit": "deg",
+   "basis": "estimated",
+   "note": "The canvas shows no sun. The light comes low from over the fjord."
+  },
+  {
+   "key": "reach",
+   "value": 1500.0,
+   "unit": "m",
+   "basis": "estimated",
+   "note": "How far away a thing may be and still be pointed at."
+  }
+ ],
+ "not_yet": [
+  "Gulls that call, water that laps and boards underfoot: these want recordings.",
+  "His own words, read aloud from his Norwegian."
+ ],
+ "viewpoints": [
+  {
+   "id": "road",
+   "title": "On the road",
+   "basis": "invented",
+   "position": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 270.0,
+   "start": true,
+   "note": "Where the picture is seen as he framed it."
+  },
+  {
+   "id": "his-place",
+   "title": "Where he stood",
+   "basis": "invented",
+   "position": [
+    -2.49,
+    0.0,
+    0.15
+   ],
+   "yaw": 285.0,
+   "note": "The figure's own place at the rail. It goes when someone stands here."
+  },
+  {
+   "id": "wood",
+   "title": "Under the pines",
+   "basis": "invented",
+   "position": [
+    11.14,
+    0.0,
+    -23.49
+   ],
+   "yaw": 300.0
+  },
+  {
+   "id": "slope",
+   "title": "On the hillside",
+   "basis": "invented",
+   "position": [
+    -8.63,
+    0.0,
+    41.14
+   ],
+   "yaw": 280.0
+  },
+  {
+   "id": "shore",
+   "title": "By the water",
+   "basis": "invented",
+   "position": [
+    -124.52,
+    0.0,
+    87.9
+   ],
+   "yaw": 250.0
+  },
+  {
+   "id": "pier",
+   "title": "On the pier",
+   "basis": "invented",
+   "position": [
+    -105.71,
+    0.0,
+    198.06
+   ],
+   "yaw": 150.0
+  }
+ ],
+ "elements": [
+  {
+   "id": "painting",
+   "title": "The painting",
+   "basis": "documented",
+   "anchor": [
+    3.54,
+    1.35,
+    1.39
+   ],
+   "radius": 0.5
+  },
+  {
+   "id": "figure",
+   "title": "The figure",
+   "basis": "documented",
+   "anchor": [
+    -2.56,
+    1.45,
+    0.22
+   ],
+   "radius": 0.32,
+   "note": "It goes as someone comes to stand in its place."
+  },
+  {
+   "id": "friends",
+   "title": "The two friends",
+   "basis": "documented",
+   "anchor": [
+    -7.23,
+    1.3,
+    -5.19
+   ],
+   "radius": 0.6,
+   "note": "They move: the anchor is where he painted them."
+  },
+  {
+   "id": "sky",
+   "title": "The red sky",
+   "basis": "documented",
+   "anchor": [
+    -599.6,
+    200.0,
+    20.9
+   ],
+   "radius": 60.0
+  },
+  {
+   "id": "scream",
+   "title": "The scream",
+   "basis": "documented",
+   "anchor": [
+    -580.3,
+    150.0,
+    -391.4
+   ],
+   "radius": 50.0,
+   "note": "It has no shape on the canvas but the lines everything bends in."
+  },
+  {
+   "id": "inscription",
+   "title": "A line in pencil",
+   "basis": "documented",
+   "anchor": [
+    -508.8,
+    330.0,
+    -318.0
+   ],
+   "radius": 34.0,
+   "note": "On the canvas it is in the upper left corner, too small to see. Here it is only a place in the sky."
+  },
+  {
+   "id": "fjord",
+   "title": "The fjord",
+   "basis": "documented",
+   "anchor": [
+    -301.5,
+    1.0,
+    -134.2
+   ],
+   "radius": 14.0
+  },
+  {
+   "id": "boats",
+   "title": "The two boats",
+   "basis": "documented",
+   "anchor": [
+    -293.9,
+    3.0,
+    -81.5
+   ],
+   "radius": 6.0
+  },
+  {
+   "id": "town",
+   "title": "The town",
+   "basis": "documented",
+   "anchor": [
+    -617.6,
+    46.0,
+    416.6
+   ],
+   "radius": 24.0
+  },
+  {
+   "id": "hills",
+   "title": "The hills",
+   "basis": "documented",
+   "anchor": [
+    -1033.7,
+    58.0,
+    376.2
+   ],
+   "radius": 40.0
+  },
+  {
+   "id": "rail",
+   "title": "The rail",
+   "basis": "documented",
+   "anchor": [
+    -0.3,
+    1.1,
+    3.77
+   ],
+   "radius": 0.3
+  },
+  {
+   "id": "road",
+   "title": "The road",
+   "basis": "documented",
+   "anchor": [
+    -1.9,
+    0.05,
+    -4.21
+   ],
+   "radius": 0.6
+  },
+  {
+   "id": "pines",
+   "title": "The pines",
+   "basis": "invented",
+   "anchor": [
+    4.16,
+    5.0,
+    -11.82
+   ],
+   "radius": 2.0,
+   "note": "Not on this canvas: from the shore he painted at Åsgårdstrand. Where they stand is ours."
+  },
+  {
+   "id": "gulls",
+   "title": "The gulls",
+   "basis": "invented",
+   "anchor": [
+    0.9,
+    1.4,
+    5.11
+   ],
+   "radius": 0.35,
+   "note": "Ours. They move: the anchor is where one first sits."
+  },
+  {
+   "id": "pier",
+   "title": "The pier and the white house",
+   "basis": "invented",
+   "anchor": [
+    -101.89,
+    1.2,
+    193.43
+   ],
+   "radius": 2.4,
+   "note": "Not on this canvas: from the pier he painted again and again from 1901. Where it stands is ours."
+  }
+ ]
+}

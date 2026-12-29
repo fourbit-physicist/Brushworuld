@@ -1,0 +1,802 @@
+{
+ "artist": "Edvard Munch",
+ "canvas_h": 0.91,
+ "canvas_w": 0.735,
+ "cards": [
+  {
+   "body": "He signed and dated it 1893. It is not on canvas: it is tempera and grease crayon on a sheet of cardboard, 91 by 73.5 centimeters. A rough first try is on the back. It has been in the National Museum in Oslo since 1910. The ring at your feet leads back to the gallery.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "The National Museum, Oslo",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream (NG.M.00939)",
+     "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+    },
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "The Scream"
+  },
+  {
+   "body": "He made this picture more than once: a painting and a pastel in 1893, another pastel and a print in 1895, and a second painting no earlier than 1910. This place is built from the painting of 1893.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting-versions",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "The National Museum, Oslo",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream (NG.M.00939)",
+     "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+    }
+   ],
+   "title": "There are several"
+  },
+  {
+   "body": "This painting was taken from the museum in February 1994 by two men who left a note making fun of the guards. It was found unharmed that May. In 2004 armed men took the later painting from the Munch Museum. It came back two years afterward, damaged by damp.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting-stolen",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream",
+     "url": "https://en.wikipedia.org/wiki/The_Scream"
+    }
+   ],
+   "title": "Stolen twice"
+  },
+  {
+   "body": "The road, the rail, the fjord, the hills, the boats and the bands of the sky are laid out from the picture, in its own pigments, with the bare board showing between the strokes. Past its edges, everything is ours: the wood, the way down, the pier, and the sky behind you.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting-made",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "How this place was made"
+  },
+  {
+   "body": "The Munch Museum leaves it open. It may be someone screaming, or someone covering both ears against a scream. By his own account he was the one who stood here and sensed it. So come and stand in this place: the figure makes room for you.",
+   "element": "figure",
+   "heard": "",
+   "id": "figure",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "Munch Museum",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "5 things you should know about The Scream",
+     "url": "https://munch.no/en/our-collection/5-things-you-should-know-about-the-scream/"
+    },
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1944; our own translation",
+     "publisher": "eMunch, Munch Museum",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "His own note, 1892, in his Norwegian (MM T 2367)",
+     "url": "https://emunch.no/HYBRIDNo-MM_T2367.xhtml"
+    }
+   ],
+   "title": "Who is it?"
+  },
+  {
+   "body": "Hold both hands beside your head, as the figure does. The scream comes, and your hands shut out most of it, though not all. That it answers you is ours. That it came from outside him, through nature, is his.",
+   "element": "figure",
+   "heard": "",
+   "id": "figure-ears",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1944; our own translation",
+     "publisher": "eMunch, Munch Museum",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "His own note, 1892, in his Norwegian (MM T 2367)",
+     "url": "https://emunch.no/HYBRIDNo-MM_T2367.xhtml"
+    },
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "Munch Museum",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "5 things you should know about The Scream",
+     "url": "https://munch.no/en/our-collection/5-things-you-should-know-about-the-scream/"
+    }
+   ],
+   "title": "Cover your ears"
+  },
+  {
+   "body": "He wrote that he was out with two friends when it happened. He stopped, tired to death, and they went on along the road without him. The museum takes these two to be those friends. Follow them, and they keep walking.",
+   "element": "friends",
+   "heard": "",
+   "id": "friends",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "The National Museum, Oslo",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream (NG.M.00939)",
+     "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+    },
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1944; our own translation",
+     "publisher": "eMunch, Munch Museum",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "His own note, 1892, in his Norwegian (MM T 2367)",
+     "url": "https://emunch.no/HYBRIDNo-MM_T2367.xhtml"
+    }
+   ],
+   "title": "They walked on"
+  },
+  {
+   "body": "He wrote that the sky turned to blood as the sun went down. Some look for a cause: the dust of the Krakatoa eruption of 1883, or the rare bright clouds of northern winters. Others answer that he painted what he felt and was not keeping a record of the weather.",
+   "element": "sky",
+   "heard": "",
+   "id": "sky",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1944; our own translation",
+     "publisher": "eMunch, Munch Museum",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "His own note, 1892, in his Norwegian (MM T 2367)",
+     "url": "https://emunch.no/HYBRIDNo-MM_T2367.xhtml"
+    },
+    {
+     "confidence": "read",
+     "license": "CC BY-SA 4.0; facts only, reworded",
+     "publisher": "Wikipedia",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream",
+     "url": "https://en.wikipedia.org/wiki/The_Scream"
+    }
+   ],
+   "title": "Why is it so red?"
+  },
+  {
+   "body": "In a note of 1892, a year before the painting, he tells of a walk at sunset. The sky went red. He leaned on the rail, worn out, while his friends walked on. He stood there shaking, and felt a great, unending scream pass through nature.",
+   "element": "scream",
+   "heard": "LucidArtLetters/the-scream-scream",
+   "id": "scream",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1944; our own translation",
+     "publisher": "eMunch, Munch Museum",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "His own note, 1892, in his Norwegian (MM T 2367)",
+     "url": "https://emunch.no/HYBRIDNo-MM_T2367.xhtml"
+    },
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "The National Museum, Oslo",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream (NG.M.00939)",
+     "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+    }
+   ],
+   "title": "A scream through nature"
+  },
+  {
+   "body": "Nobody knows what he heard. Here it is not a voice. It is a wide, slow cry with no one in it, and the hills, the water and the sky bend as it passes. The ground under your feet never moves.",
+   "element": "scream",
+   "heard": "",
+   "id": "scream-here",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1944; our own translation",
+     "publisher": "eMunch, Munch Museum",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "His own note, 1892, in his Norwegian (MM T 2367)",
+     "url": "https://emunch.no/HYBRIDNo-MM_T2367.xhtml"
+    }
+   ],
+   "title": "How it sounds here"
+  },
+  {
+   "body": "In the upper left corner of the painting someone wrote in tiny pencil that only a madman could have painted this. For years it was thought to be a visitor's insult. The museums studied the handwriting under infrared light in 2020 and say that he wrote it himself.",
+   "element": "inscription",
+   "heard": "",
+   "id": "inscription",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "The National Museum, Oslo",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream (NG.M.00939)",
+     "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+    }
+   ],
+   "title": "The madman's line"
+  },
+  {
+   "body": "This is the Kristiania fjord, seen from the hill of Ekeberg. Kristiania was the name of Oslo then. In his note the fjord is blue-black, with blood and tongues of fire above it. On the picture he gave the water yellow, from the sky.",
+   "element": "fjord",
+   "heard": "",
+   "id": "fjord",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "The National Museum, Oslo",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream (NG.M.00939)",
+     "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+    },
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "The fjord"
+  },
+  {
+   "body": "On the picture each boat is a few strokes: a hull, a mast and a line across. They lie quite still on the yellow water. Nothing about them says that anyone else has noticed anything.",
+   "element": "boats",
+   "heard": "",
+   "id": "boats",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "Two small boats"
+  },
+  {
+   "body": "His note speaks of the town as well as the fjord. On the picture it is only a few pale touches at the far right, under the hill, and one of them stands up like a church. We have given it roofs.",
+   "element": "town",
+   "heard": "",
+   "id": "town",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "The National Museum, Oslo",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream (NG.M.00939)",
+     "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+    },
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "The town"
+  },
+  {
+   "body": "Only the road and the rail are straight, because people made them. The hills, the shore and the sky all swing in the same long curves, and the figure bends with them.",
+   "element": "hills",
+   "heard": "",
+   "id": "hills",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "Everything bends"
+  },
+  {
+   "body": "In his note he leans here because he is too tired to go on. The rail cuts straight across the picture, with the fjord on one side and the people on the other. Its top edge catches the yellow of the sky.",
+   "element": "rail",
+   "heard": "",
+   "id": "rail",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1944; our own translation",
+     "publisher": "eMunch, Munch Museum",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "His own note, 1892, in his Norwegian (MM T 2367)",
+     "url": "https://emunch.no/HYBRIDNo-MM_T2367.xhtml"
+    },
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "The rail"
+  },
+  {
+   "body": "Look closely at the picture and much of this road is not paint at all. It is the brown cardboard, left bare between long quick strokes and lines of colored crayon. The museum says it looks as if it was painted fast.",
+   "element": "road",
+   "heard": "",
+   "id": "road",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "The National Museum, Oslo",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Scream (NG.M.00939)",
+     "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00939"
+    },
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "Bare board"
+  },
+  {
+   "body": "There is no wood in this picture. We grew one behind the road, in the same long strokes, because every road like this one has something behind it, and he turned his back to it.",
+   "element": "pines",
+   "heard": "",
+   "id": "pines",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "The pines"
+  },
+  {
+   "body": "There are no birds in this picture. We gave the fjord its gulls. They leave the rail when you come near, and when the scream comes they are the first to know.",
+   "element": "gulls",
+   "heard": "",
+   "id": "gulls",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: a faithful photograph of a work in the public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "File: Edvard Munch, 1893, The Scream",
+     "url": "https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg"
+    }
+   ],
+   "title": "The gulls"
+  },
+  {
+   "body": "Years later, in the seaside town of Åsgårdstrand, he painted girls leaning on the rail of a pier, with a white manor house and a great round linden tree behind them. He came back to that view many times. We have put it at the foot of this hill.",
+   "element": "pier",
+   "heard": "",
+   "id": "pier",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "The National Museum, Oslo",
+     "quote": "",
+     "retrieved": "2026-12-24",
+     "title": "The Girls on the Bridge (NG.M.00844)",
+     "url": "https://www.nasjonalmuseet.no/en/collection/object/NG.M.00844"
+    }
+   ],
+   "title": "The girls' pier"
+  }
+ ],
+ "elements": [
+  {
+   "anchor": [
+    3.54,
+    1.35,
+    1.39
+   ],
+   "basis": "documented",
+   "id": "painting",
+   "radius": 0.5,
+   "title": "The painting"
+  },
+  {
+   "anchor": [
+    -2.56,
+    1.45,
+    0.22
+   ],
+   "basis": "documented",
+   "id": "figure",
+   "radius": 0.32,
+   "title": "The figure"
+  },
+  {
+   "anchor": [
+    -7.23,
+    1.3,
+    -5.19
+   ],
+   "basis": "documented",
+   "id": "friends",
+   "radius": 0.6,
+   "title": "The two friends"
+  },
+  {
+   "anchor": [
+    -599.6,
+    200.0,
+    20.9
+   ],
+   "basis": "documented",
+   "id": "sky",
+   "radius": 60.0,
+   "title": "The red sky"
+  },
+  {
+   "anchor": [
+    -580.3,
+    150.0,
+    -391.4
+   ],
+   "basis": "documented",
+   "id": "scream",
+   "radius": 50.0,
+   "title": "The scream"
+  },
+  {
+   "anchor": [
+    -508.8,
+    330.0,
+    -318.0
+   ],
+   "basis": "documented",
+   "id": "inscription",
+   "radius": 34.0,
+   "title": "A line in pencil"
+  },
+  {
+   "anchor": [
+    -301.5,
+    1.0,
+    -134.2
+   ],
+   "basis": "documented",
+   "id": "fjord",
+   "radius": 14.0,
+   "title": "The fjord"
+  },
+  {
+   "anchor": [
+    -293.9,
+    3.0,
+    -81.5
+   ],
+   "basis": "documented",
+   "id": "boats",
+   "radius": 6.0,
+   "title": "The two boats"
+  },
+  {
+   "anchor": [
+    -617.6,
+    46.0,
+    416.6
+   ],
+   "basis": "documented",
+   "id": "town",
+   "radius": 24.0,
+   "title": "The town"
+  },
+  {
+   "anchor": [
+    -1033.7,
+    58.0,
+    376.2
+   ],
+   "basis": "documented",
+   "id": "hills",
+   "radius": 40.0,
+   "title": "The hills"
+  },
+  {
+   "anchor": [
+    -0.3,
+    1.1,
+    3.77
+   ],
+   "basis": "documented",
+   "id": "rail",
+   "radius": 0.3,
+   "title": "The rail"
+  },
+  {
+   "anchor": [
+    -1.9,
+    0.05,
+    -4.21
+   ],
+   "basis": "documented",
+   "id": "road",
+   "radius": 0.6,
+   "title": "The road"
+  },
+  {
+   "anchor": [
+    4.16,
+    5.0,
+    -11.82
+   ],
+   "basis": "invented",
+   "id": "pines",
+   "radius": 2.0,
+   "title": "The pines"
+  },
+  {
+   "anchor": [
+    0.9,
+    1.4,
+    5.11
+   ],
+   "basis": "invented",
+   "id": "gulls",
+   "radius": 0.35,
+   "title": "The gulls"
+  },
+  {
+   "anchor": [
+    -101.89,
+    1.2,
+    193.43
+   ],
+   "basis": "invented",
+   "id": "pier",
+   "radius": 2.4,
+   "title": "The pier and the white house"
+  }
+ ],
+ "holder": "The National Museum, Oslo",
+ "id": "the-scream",
+ "lat": 59.899,
+ "layout": [
+  {
+   "basis": "estimated",
+   "key": "eye_height",
+   "value": 1.6
+  },
+  {
+   "basis": "estimated",
+   "key": "water_drop",
+   "value": 34.0
+  },
+  {
+   "basis": "estimated",
+   "key": "figure_along",
+   "value": 1.55
+  },
+  {
+   "basis": "estimated",
+   "key": "figure_out",
+   "value": 2.05
+  },
+  {
+   "basis": "estimated",
+   "key": "friends_along",
+   "value": 8.7
+  },
+  {
+   "basis": "estimated",
+   "key": "boats_far",
+   "value": 305.0
+  },
+  {
+   "basis": "estimated",
+   "key": "jetty_at",
+   "value": -45.0
+  },
+  {
+   "basis": "estimated",
+   "key": "jetty_length",
+   "value": 24.0
+  },
+  {
+   "basis": "estimated",
+   "key": "light_height",
+   "value": 24.0
+  },
+  {
+   "basis": "estimated",
+   "key": "reach",
+   "value": 1500.0
+  }
+ ],
+ "lon": 10.767,
+ "moment_basis": "invented",
+ "moment_date": "1892-01-22",
+ "moment_time": "16:00",
+ "painted": "1893-07-01",
+ "painted_certainty": "about",
+ "place": "Ekeberg, above the Kristiania fjord, Oslo",
+ "schema": "lucid.art-compiled/1",
+ "title": "The Scream",
+ "viewpoints": [
+  {
+   "basis": "invented",
+   "id": "road",
+   "position": [
+    -0.0,
+    0.0,
+    0.0
+   ],
+   "start": true,
+   "title": "On the road",
+   "yaw": 270.0
+  },
+  {
+   "basis": "invented",
+   "id": "his-place",
+   "position": [
+    -2.49,
+    0.0,
+    0.15
+   ],
+   "start": false,
+   "title": "Where he stood",
+   "yaw": 285.0
+  },
+  {
+   "basis": "invented",
+   "id": "wood",
+   "position": [
+    11.14,
+    0.0,
+    -23.49
+   ],
+   "start": false,
+   "title": "Under the pines",
+   "yaw": 300.0
+  },
+  {
+   "basis": "invented",
+   "id": "slope",
+   "position": [
+    -8.63,
+    0.0,
+    41.14
+   ],
+   "start": false,
+   "title": "On the hillside",
+   "yaw": 280.0
+  },
+  {
+   "basis": "invented",
+   "id": "shore",
+   "position": [
+    -124.52,
+    0.0,
+    87.9
+   ],
+   "start": false,
+   "title": "By the water",
+   "yaw": 250.0
+  },
+  {
+   "basis": "invented",
+   "id": "pier",
+   "position": [
+    -105.71,
+    0.0,
+    198.06
+   ],
+   "start": false,
+   "title": "On the pier",
+   "yaw": 150.0
+  }
+ ]
+}

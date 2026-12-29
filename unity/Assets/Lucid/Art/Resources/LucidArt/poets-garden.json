@@ -1,0 +1,555 @@
+{
+ "artist": "Vincent van Gogh",
+ "canvas_h": 0.73,
+ "canvas_w": 0.9209999999999999,
+ "cards": [
+  {
+   "body": "Oil on canvas, 73 by 92.1 centimeters, painted in the middle of September 1888. He made it to hang in the bedroom he was getting ready for Paul Gauguin, in the Yellow House. It is now in the Art Institute of Chicago. The ring at your feet leads back to the gallery.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "facts only, reworded",
+     "publisher": "Art Institute of Chicago",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "Van Gogh and Gauguin: The Studio of the South, list of works",
+     "url": "https://archive.artic.edu/vangogh/vg_list.html"
+    },
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Arles, 1888, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php"
+    }
+   ],
+   "title": "For a friend's room"
+  },
+  {
+   "body": "He painted this garden again and again that autumn, and called four of the canvases The Poet's Garden. All four were for Gauguin's room.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting-many",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Arles, 1888, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php"
+    }
+   ],
+   "title": "Four pictures of one garden"
+  },
+  {
+   "body": "He painted one view, from one spot. The path behind you, the bench, the trees that close the garden and the animals are not on his canvas. How far off things stand is worked out from it, by giving him eyes at an ordinary height.",
+   "element": "painting",
+   "heard": "",
+   "id": "painting-made",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The Poet's Garden, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg"
+    }
+   ],
+   "title": "What is ours here"
+  },
+  {
+   "body": "A small tree with a red brown trunk hangs its leaves almost to the grass. You can walk in under it. He had already painted it that July, and drew it again the next spring.",
+   "element": "weeping-tree",
+   "heard": "LucidArtLetters/poets-garden-tree",
+   "id": "tree",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Arles, 1888, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php"
+    },
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The Poet's Garden, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg"
+    }
+   ],
+   "title": "The weeping tree"
+  },
+  {
+   "body": "He wrote that the bushes in this garden were clipped round. This one is a ball of short strokes, green over nearly black, with a little rust in it.",
+   "element": "bush",
+   "heard": "",
+   "id": "bush",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Arles, 1888, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php"
+    },
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The Poet's Garden, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg"
+    }
+   ],
+   "title": "Cut into a ball"
+  },
+  {
+   "body": "Oleanders stand in flower at the back of the lawn. They made him think of Petrarch, who had lived in nearby Avignon, and who would have seen the same cypresses and the same oleanders.",
+   "element": "oleander",
+   "heard": "",
+   "id": "oleander",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Arles, 1888, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php"
+    }
+   ],
+   "title": "Oleanders"
+  },
+  {
+   "body": "He told his brother that he had taken some trees out, and that everything he kept was really there, just as he painted it.",
+   "element": "trees",
+   "heard": "",
+   "id": "trees",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Arles, 1888, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php"
+    }
+   ],
+   "title": "Trees he left out"
+  },
+  {
+   "body": "The sky is not blue at all. It is thick yellow and green, laid on in short blocks. He called it a lemon sky, and set all the greens of the garden against it.",
+   "element": "sky",
+   "heard": "",
+   "id": "sky",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Arles, 1888, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php"
+    },
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The Poet's Garden, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg"
+    }
+   ],
+   "title": "Lemon yellow"
+  },
+  {
+   "body": "The garden had an odd style, he wrote. It was easy to picture the poets of the Renaissance, Dante, Petrarch and Boccaccio, strolling among these bushes over the flowering grass. That is where the name comes from.",
+   "element": "grass",
+   "heard": "",
+   "id": "grass",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+     "publisher": "DBNL, edition of 1914",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "His letters to his brother Theo from Arles, 1888, in his French",
+     "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0002.php"
+    }
+   ],
+   "title": "The poets' lawn"
+  },
+  {
+   "body": "One small blue point shows over the trees on the left. The canvas does not say what it is, and neither do we.",
+   "element": "tower",
+   "heard": "",
+   "id": "tower",
+   "kind": "documented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The Poet's Garden, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg"
+    }
+   ],
+   "title": "A blue roof"
+  },
+  {
+   "body": "It faces the lawn from the path. He did not paint it: it is ours.",
+   "element": "bench",
+   "heard": "",
+   "id": "bench",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The Poet's Garden, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg"
+    }
+   ],
+   "title": "A bench"
+  },
+  {
+   "body": "They feed on the lawn. Stand still and they come closer, and one lets you stroke its back. Hurry at them and they fly. They are ours.",
+   "element": "doves",
+   "heard": "",
+   "id": "doves",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The Poet's Garden, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg"
+    }
+   ],
+   "title": "Turtledoves"
+  },
+  {
+   "body": "It hunts around the round bush as the light goes. A touch makes it roll up. Wait, and its nose comes out again. It is ours.",
+   "element": "hedgehog",
+   "heard": "",
+   "id": "hedgehog",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The Poet's Garden, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg"
+    }
+   ],
+   "title": "A hedgehog"
+  },
+  {
+   "body": "Hold out an open hand and keep it still, and one may land. He did not paint them: they are ours.",
+   "element": "butterflies",
+   "heard": "",
+   "id": "butterflies",
+   "kind": "invented",
+   "reviewed": false,
+   "sources": [
+    {
+     "confidence": "read",
+     "license": "public domain",
+     "publisher": "Wikimedia Commons",
+     "quote": "",
+     "retrieved": "2026-12-25",
+     "title": "The Poet's Garden, photograph of the canvas",
+     "url": "https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_The_Poet%27s_Garden_-_1933.433_-_Art_Institute_of_Chicago.jpg"
+    }
+   ],
+   "title": "Butterflies"
+  }
+ ],
+ "elements": [
+  {
+   "anchor": [
+    1.9,
+    1.3,
+    -1.0
+   ],
+   "basis": "documented",
+   "id": "painting",
+   "radius": 0.5,
+   "title": "The painting"
+  },
+  {
+   "anchor": [
+    2.56,
+    1.9,
+    9.1
+   ],
+   "basis": "documented",
+   "id": "weeping-tree",
+   "radius": 0.7,
+   "title": "The weeping tree"
+  },
+  {
+   "anchor": [
+    -3.2,
+    1.0,
+    8.9
+   ],
+   "basis": "documented",
+   "id": "bush",
+   "radius": 0.7,
+   "title": "The round bush"
+  },
+  {
+   "anchor": [
+    1.4,
+    2.2,
+    23.4
+   ],
+   "basis": "documented",
+   "id": "oleander",
+   "radius": 1.3,
+   "title": "The oleanders"
+  },
+  {
+   "anchor": [
+    -3.7,
+    3.0,
+    15.2
+   ],
+   "basis": "documented",
+   "id": "trees",
+   "radius": 1.4,
+   "title": "The trees"
+  },
+  {
+   "anchor": [
+    -30.0,
+    48.0,
+    110.0
+   ],
+   "basis": "documented",
+   "id": "sky",
+   "radius": 14.0,
+   "title": "The lemon sky"
+  },
+  {
+   "anchor": [
+    0.9,
+    0.2,
+    5.6
+   ],
+   "basis": "documented",
+   "id": "grass",
+   "radius": 0.4,
+   "title": "The lawn"
+  },
+  {
+   "anchor": [
+    -33.0,
+    11.0,
+    90.0
+   ],
+   "basis": "documented",
+   "id": "tower",
+   "radius": 2.5,
+   "title": "The blue roof"
+  },
+  {
+   "anchor": [
+    3.3,
+    0.6,
+    -4.9
+   ],
+   "basis": "invented",
+   "id": "bench",
+   "radius": 0.5,
+   "title": "The bench"
+  },
+  {
+   "anchor": [
+    0.0,
+    0.1,
+    4.6
+   ],
+   "basis": "invented",
+   "id": "doves",
+   "radius": 0.25,
+   "title": "The doves"
+  },
+  {
+   "anchor": [
+    -1.75,
+    0.1,
+    8.4
+   ],
+   "basis": "invented",
+   "id": "hedgehog",
+   "radius": 0.2,
+   "title": "The hedgehog"
+  },
+  {
+   "anchor": [
+    1.0,
+    0.5,
+    6.5
+   ],
+   "basis": "invented",
+   "id": "butterflies",
+   "radius": 0.25,
+   "title": "The butterflies"
+  }
+ ],
+ "holder": "Art Institute of Chicago",
+ "id": "poets-garden",
+ "lat": 43.6838,
+ "layout": [
+  {
+   "basis": "estimated",
+   "key": "eye_height",
+   "value": 1.62
+  },
+  {
+   "basis": "estimated",
+   "key": "reach",
+   "value": 900.0
+  }
+ ],
+ "lon": 4.6317,
+ "moment_basis": "reconstructed",
+ "moment_date": "1888-09-16",
+ "moment_time": "17:30",
+ "painted": "1888-09-16",
+ "painted_certainty": "about",
+ "place": "The public garden on Place Lamartine, Arles",
+ "schema": "lucid.art-compiled/1",
+ "title": "The Poet's Garden",
+ "viewpoints": [
+  {
+   "basis": "invented",
+   "id": "easel",
+   "position": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "start": true,
+   "title": "Where he saw it from",
+   "yaw": 0.0
+  },
+  {
+   "basis": "invented",
+   "id": "weeping",
+   "position": [
+    3.05,
+    0.0,
+    8.65
+   ],
+   "start": false,
+   "title": "Under the weeping tree",
+   "yaw": 200.0
+  },
+  {
+   "basis": "invented",
+   "id": "lawn",
+   "position": [
+    0.2,
+    0.0,
+    7.4
+   ],
+   "start": false,
+   "title": "In the flowers",
+   "yaw": 20.0
+  },
+  {
+   "basis": "invented",
+   "id": "bush",
+   "position": [
+    -1.7,
+    0.0,
+    8.0
+   ],
+   "start": false,
+   "title": "By the round bush",
+   "yaw": 300.0
+  },
+  {
+   "basis": "invented",
+   "id": "oleanders",
+   "position": [
+    1.0,
+    0.0,
+    19.0
+   ],
+   "start": false,
+   "title": "Toward the oleanders",
+   "yaw": 0.0
+  },
+  {
+   "basis": "invented",
+   "id": "bench",
+   "position": [
+    3.3,
+    0.0,
+    -3.6
+   ],
+   "start": false,
+   "title": "By the bench",
+   "yaw": 350.0
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "scenes": [
+  {
+   "artist": "Vincent van Gogh",
+   "canvas_h": 0.807,
+   "canvas_w": 0.653,
+   "id": "cafe-terrace",
+   "place": "Place du Forum, Arles",
+   "title": "Café Terrace at Night",
+   "when": "1888-09-16"
+  },
+  {
+   "artist": "Leonardo da Vinci",
+   "canvas_h": 0.19,
+   "canvas_w": 0.285,
+   "id": "first-landscape",
+   "place": "The hills of Montalbano near Vinci, perhaps",
+   "title": "Leonardo's first landscape",
+   "when": "1473-08-05"
+  },
+  {
+   "artist": "Leonardo da Vinci",
+   "canvas_h": 0.77,
+   "canvas_w": 0.53,
+   "id": "mona-lisa",
+   "place": "A loggia over a valley",
+   "title": "Mona Lisa",
+   "when": "1503-10-01"
+  },
+  {
+   "artist": "Vincent van Gogh",
+   "canvas_h": 0.7240000000000001,
+   "canvas_w": 0.9209999999999999,
+   "id": "night-cafe",
+   "place": "Café de la Gare, 30 Place Lamartine, Arles",
+   "title": "The Night Café",
+   "when": "1888-09-08"
+  },
+  {
+   "artist": "Vincent van Gogh",
+   "canvas_h": 0.92,
+   "canvas_w": 0.73,
+   "id": "night-road",
+   "place": "A road near Saint-Rémy-de-Provence",
+   "title": "Road with Cypress and Star",
+   "when": "1890-05-15"
+  },
+  {
+   "artist": "Vincent van Gogh",
+   "canvas_h": 0.512,
+   "canvas_w": 0.654,
+   "id": "olive-trees",
+   "place": "An olive grove near the asylum, Saint-Rémy-de-Provence",
+   "title": "Olive Trees",
+   "when": "1889-06-20"
+  },
+  {
+   "artist": "Vincent van Gogh",
+   "canvas_h": 0.73,
+   "canvas_w": 0.9209999999999999,
+   "id": "poets-garden",
+   "place": "The public garden on Place Lamartine, Arles",
+   "title": "The Poet's Garden",
+   "when": "1888-09-16"
+  },
+  {
+   "artist": "Vincent van Gogh",
+   "canvas_h": 0.725,
+   "canvas_w": 0.92,
+   "id": "rhone",
+   "place": "The bank of the Rhône by Place Lamartine, Arles",
+   "title": "Starry Night Over the Rhône",
+   "when": "1888-09-28"
+  },
+  {
+   "artist": "Vincent van Gogh",
+   "canvas_h": 0.735,
+   "canvas_w": 0.915,
+   "id": "rising-sun",
+   "place": "The walled field behind the asylum, Saint-Rémy-de-Provence",
+   "title": "Enclosed Wheat Field with Rising Sun",
+   "when": "1889-05-25"
+  },
+  {
+   "artist": "Vincent van Gogh",
+   "canvas_h": 0.737,
+   "canvas_w": 0.9209999999999999,
+   "id": "starry-night",
+   "place": "Saint-Paul de Mausole, Saint-Rémy-de-Provence",
+   "title": "The Starry Night",
+   "when": "1889-06-18"
+  },
+  {
+   "artist": "Edvard Munch",
+   "canvas_h": 0.91,
+   "canvas_w": 0.735,
+   "id": "the-scream",
+   "place": "Ekeberg, above the Kristiania fjord, Oslo",
+   "title": "The Scream",
+   "when": "1892-01-22"
+  },
+  {
+   "artist": "Vincent van Gogh",
+   "canvas_h": 0.76,
+   "canvas_w": 0.94,
+   "id": "yellow-house",
+   "place": "2 Place Lamartine, Arles",
+   "title": "The Yellow House",
+   "when": "1888-09-28"
+  }
+ ],
+ "schema": "lucid.art-compiled/1"
+}

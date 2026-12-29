@@ -1,0 +1,287 @@
+{
+  "schema": "lucid.art-cards/1",
+  "scene": "olive-trees",
+  "cards": [
+    {
+      "id": "painting",
+      "element": "painting",
+      "title": "A small canvas",
+      "kind": "documented",
+      "body": "Oil on canvas, 51.2 by 65.4 centimeters, painted in the summer of 1889. It is now in the National Galleries of Scotland in Edinburgh. The ring at your feet leads back to the gallery.",
+      "sources": [
+        {
+          "title": "Olive Trees (Van Gogh series)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Olive_Trees_(Van_Gogh_series)",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "painting-many",
+      "element": "painting",
+      "title": "At least fifteen",
+      "kind": "documented",
+      "body": "He painted at least fifteen pictures of olive trees in the second half of 1889, most of them outdoors, among the trees themselves.",
+      "sources": [
+        {
+          "title": "Olive Trees (Van Gogh series)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Olive_Trees_(Van_Gogh_series)",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "painting-made",
+      "element": "painting",
+      "title": "What is ours here",
+      "kind": "invented",
+      "body": "He painted one view, from one spot. The rows of trees beyond the frame, the wall, the hills and the goat are not on his canvas. How far off things stand is worked out from it, by giving him eyes at an ordinary height.",
+      "sources": [
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "trunks",
+      "element": "trunks",
+      "title": "They twist as they rise",
+      "kind": "documented",
+      "body": "Each trunk turns one way and then the other, ochre in the light and edged in black. You can walk around them.",
+      "sources": [
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "dark-trees",
+      "element": "dark-trees",
+      "title": "Almost black",
+      "kind": "documented",
+      "body": "The two trees in the middle are the darkest thing in the picture: deep blue, green and black, laid around and around.",
+      "sources": [
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "ground",
+      "element": "ground",
+      "title": "No one color",
+      "kind": "documented",
+      "body": "The ground is made of short dabs, side by side: rust, mint, lemon, blue and white. Up close they are only paint. From where he stood, they are earth in strong sun.",
+      "sources": [
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "poppies",
+      "element": "poppies",
+      "title": "Red dabs",
+      "kind": "documented",
+      "body": "A few strokes of red over two green leaves, scattered down the slope. The canvas does not name them. We made them poppies.",
+      "sources": [
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "meadow",
+      "element": "meadow",
+      "title": "A wedge of green",
+      "kind": "documented",
+      "body": "Behind the trunks on the left lies a strip of bright green, with a row of small white shapes along its edge. We took them for stones.",
+      "sources": [
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "sky",
+      "element": "sky",
+      "title": "White and blue",
+      "kind": "documented",
+      "body": "There is not much sky, and most of it is thick white. Blue strokes run through it and into the leaves, so it is hard to say where one ends and the other begins.",
+      "sources": [
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "leaves",
+      "element": "leaves",
+      "title": "Silver",
+      "kind": "documented",
+      "body": "The leaves of an olive tree are never quite one color, and he said so himself.",
+      "sources": [
+        {
+          "title": "His letters to his brother Theo from Saint-Rémy, 1889 and 1890, in his French",
+          "publisher": "DBNL, edition of 1914",
+          "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+          "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        },
+        {
+          "title": "Olive Trees (Van Gogh series)",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Olive_Trees_(Van_Gogh_series)",
+          "license": "CC BY-SA 4.0; facts only, reworded",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null,
+      "heard": {
+        "from": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+        "lines": [
+          {
+            "who": "guide",
+            "text": "He wrote this to his brother, in the autumn of 1889."
+          },
+          {
+            "who": "letter",
+            "text": "The olive trees have so much character, and I struggle to catch it. It is silver, now more blue, now greenish, bronzed, whitening over a ground that is yellow, pink, violet or orange... But very hard, very hard."
+          }
+        ]
+      }
+    },
+    {
+      "id": "cicadas",
+      "element": "cicadas",
+      "title": "Cicadas",
+      "kind": "reconstructed",
+      "body": "He wrote that in his olive trees he tried to give the hour when cicadas and green beetles fly in the heat. Come close and the nearest one stops. Touch it and it goes to another tree. Their song was made for this place.",
+      "sources": [
+        {
+          "title": "His letters to his brother Theo from Saint-Rémy, 1889 and 1890, in his French",
+          "publisher": "DBNL, edition of 1914",
+          "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+          "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "beetles",
+      "element": "beetles",
+      "title": "Green beetles",
+      "kind": "reconstructed",
+      "body": "These are rose chafers, the green beetles he named in a letter. Hold out an open hand and keep it still, and one may land.",
+      "sources": [
+        {
+          "title": "His letters to his brother Theo from Saint-Rémy, 1889 and 1890, in his French",
+          "publisher": "DBNL, edition of 1914",
+          "url": "https://www.dbnl.org/tekst/gogh006brie03_01/gogh006brie03_01_0003.php",
+          "license": "public-domain: he died in 1890; our own translation, read by a made voice",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "goat",
+      "element": "goat",
+      "title": "A young goat",
+      "kind": "invented",
+      "body": "It is tied in the shade and likes to be scratched. He did not paint it: it is ours.",
+      "sources": [
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    },
+    {
+      "id": "wall",
+      "element": "wall",
+      "title": "A wall of loose stones",
+      "kind": "invented",
+      "body": "It closes the grove behind him. He did not paint it: it is ours.",
+      "sources": [
+        {
+          "title": "Olive Trees, photograph of the canvas",
+          "publisher": "Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:Olive_Trees_(Van_Gogh).jpg",
+          "license": "public domain",
+          "retrieved": "2026-12-25",
+          "confidence": "read"
+        }
+      ],
+      "reviewed": null
+    }
+  ]
+}

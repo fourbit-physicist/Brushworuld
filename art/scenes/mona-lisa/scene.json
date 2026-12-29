@@ -1,0 +1,290 @@
+{
+  "schema": "lucid.art-scene/1",
+  "id": "mona-lisa",
+  "title": "Mona Lisa",
+  "artist": "Leonardo da Vinci",
+  "painted": {
+    "date": "1503-10-01",
+    "certainty": "about",
+    "source": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "note": "Begun about 1503: a note of October 1503 says that he was at work on her head. He went on for years; the Louvre gives 1503 to 1519."
+  },
+  "place": {
+    "name": "A loggia over a valley",
+    "lat": 43.77,
+    "lon": 11.26,
+    "source": "https://en.wikipedia.org/wiki/Mona_Lisa",
+    "note": "Florence, where he worked on it. The view is not a known place."
+  },
+  "moment": {
+    "date": "1503-10-01",
+    "local_time": "16:00",
+    "basis": "invented",
+    "note": "The panel gives no hour. The light falls from the upper left and is soft."
+  },
+  "painting": {
+    "holder": "Musée du Louvre, Paris",
+    "catalog": [
+      "INV 779"
+    ],
+    "size_cm": [
+      53.0,
+      77.0
+    ],
+    "image": "Pictures/mona-lisa.jpg"
+  },
+  "frame": "x right, y up, z into the picture, in meters. The origin is where he stood, and the horizon is at the eye. A height is above the ground at that spot, except above 60 m, which is measured from the origin.",
+  "approach": "A world to walk in, as he painted it, continued past the edges of the panel.",
+  "layout": [
+    {
+      "key": "eye_height",
+      "value": 1.62,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "Standing. The panel's horizon is level with her eyes, and with his."
+    },
+    {
+      "key": "reach",
+      "value": 3600.0,
+      "unit": "m",
+      "basis": "estimated",
+      "note": "How far off a thing can still be pointed at: past the farthest peaks."
+    }
+  ],
+  "viewpoints": [
+    {
+      "id": "easel",
+      "title": "Where he stood",
+      "basis": "invented",
+      "position": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "yaw": 0.0,
+      "start": true
+    },
+    {
+      "id": "loggia",
+      "title": "By the player",
+      "basis": "invented",
+      "position": [
+        1.75,
+        0.0,
+        -0.75
+      ],
+      "yaw": 20.0
+    },
+    {
+      "id": "workroom",
+      "title": "The room behind",
+      "basis": "invented",
+      "position": [
+        0.2,
+        0.0,
+        -4.6
+      ],
+      "yaw": 165.0
+    },
+    {
+      "id": "road",
+      "title": "On the winding road",
+      "basis": "invented",
+      "position": [
+        -13.6,
+        0.0,
+        32.0
+      ],
+      "yaw": 10.0
+    },
+    {
+      "id": "shore",
+      "title": "By the lake",
+      "basis": "invented",
+      "position": [
+        -17.6,
+        0.0,
+        208.0
+      ],
+      "yaw": 20.0
+    },
+    {
+      "id": "bridge",
+      "title": "On the bridge",
+      "basis": "invented",
+      "position": [
+        28.0,
+        0.0,
+        262.0
+      ],
+      "yaw": 185.0
+    },
+    {
+      "id": "bank",
+      "title": "Below the bridge",
+      "basis": "invented",
+      "position": [
+        19.4,
+        0.0,
+        241.0
+      ],
+      "yaw": 85.0
+    }
+  ],
+  "elements": [
+    {
+      "id": "painting",
+      "title": "The panel",
+      "basis": "documented",
+      "anchor": [
+        1.35,
+        1.25,
+        0.75
+      ],
+      "radius": 0.45
+    },
+    {
+      "id": "lisa",
+      "title": "Lisa",
+      "basis": "documented",
+      "anchor": [
+        0.015,
+        1.05,
+        1.62
+      ],
+      "radius": 0.12
+    },
+    {
+      "id": "leonardo",
+      "title": "Leonardo",
+      "basis": "reconstructed",
+      "anchor": [
+        1.04,
+        1.7,
+        -0.02
+      ],
+      "radius": 0.24
+    },
+    {
+      "id": "music",
+      "title": "The lute",
+      "basis": "documented",
+      "anchor": [
+        2.75,
+        0.85,
+        1.25
+      ],
+      "radius": 0.32
+    },
+    {
+      "id": "dog",
+      "title": "The dog",
+      "basis": "invented",
+      "anchor": [
+        -1.45,
+        0.25,
+        1.72
+      ],
+      "radius": 0.24
+    },
+    {
+      "id": "columns",
+      "title": "A column",
+      "basis": "documented",
+      "anchor": [
+        -1.0,
+        1.9,
+        3.25
+      ],
+      "radius": 0.3
+    },
+    {
+      "id": "twin",
+      "title": "The pupil's panel",
+      "basis": "documented",
+      "anchor": [
+        1.55,
+        1.25,
+        -6.55
+      ],
+      "radius": 0.42
+    },
+    {
+      "id": "table",
+      "title": "The colors",
+      "basis": "invented",
+      "anchor": [
+        -2.2,
+        0.95,
+        -7.7
+      ],
+      "radius": 0.5
+    },
+    {
+      "id": "road",
+      "title": "The road",
+      "basis": "documented",
+      "anchor": [
+        -8.2,
+        1.0,
+        62.0
+      ],
+      "radius": 2.2
+    },
+    {
+      "id": "bridge",
+      "title": "The bridge",
+      "basis": "documented",
+      "anchor": [
+        28.0,
+        1.0,
+        262.0
+      ],
+      "radius": 7.0
+    },
+    {
+      "id": "mountains",
+      "title": "The peaks",
+      "basis": "documented",
+      "anchor": [
+        236.0,
+        90.0,
+        2900.0
+      ],
+      "radius": 90.0
+    },
+    {
+      "id": "river",
+      "title": "The river",
+      "basis": "documented",
+      "anchor": [
+        28.0,
+        2.2,
+        285.0
+      ],
+      "radius": 5.0
+    },
+    {
+      "id": "lake",
+      "title": "The lake",
+      "basis": "documented",
+      "anchor": [
+        -47.0,
+        7.0,
+        496.0
+      ],
+      "radius": 9.0
+    },
+    {
+      "id": "ducks",
+      "title": "The ducks",
+      "basis": "invented",
+      "anchor": [
+        28.0,
+        2.0,
+        240.0
+      ],
+      "radius": 0.5
+    }
+  ]
+}
