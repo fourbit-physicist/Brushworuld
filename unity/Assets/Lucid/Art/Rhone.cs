@@ -215,6 +215,7 @@ namespace Lucid.Art
         public override float Ground(float x, float z)
         {
             if (OnBoards(x, z)) return Water + Deck;
+            if (hasBoat && OnPlank(W(x, z), 0.32f, out var along, out _) && (along < PlankLong || !boatOut)) return PlankHigh(along);
             if (In(x, z, StairFoot, Landing, Edge, StairOut)) return x > StairTop ? 0f : Stair(x);
             return Inland(x, z, out _) >= 0f ? 0f : Beach(x, z);
         }

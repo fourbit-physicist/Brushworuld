@@ -1,7 +1,6 @@
 """The art mode's code, held by what it must never do: reach off the box, keep anything, or be loaded by a
 session that is not about a painting. And by what keeps the scene file and the builder in step."""
 
-import math
 import json
 import math
 import re
@@ -36,48 +35,48 @@ class Wall(unittest.TestCase):
 
     def test_nothing_in_the_art_mode_reaches_outward(self):
         for path in sorted(ART.rglob("*.cs")):
-            hit = OUTWARD.search(strip_comments(path.read_text()))
+            hit = OUTWARD.search(strip_comments(path.read_text(encoding="utf-8")))
             self.assertIsNone(hit, f"{path.name}: {hit and hit.group(0)}")
 
     def test_no_address_is_written_into_the_code(self):
         """A source's link is data a person reads on a card. Code that holds one is code that could open it."""
         for path in sorted(ART.rglob("*.cs")):
-            self.assertNotRegex(path.read_text(), r"https?:|www\.", path.name)
+            self.assertNotRegex(path.read_text(encoding="utf-8"), r"https?:|www\.", path.name)
 
     def test_a_visit_leaves_no_trace(self):
         for path in player_code():
-            hit = KEEPS.search(strip_comments(path.read_text()))
+            hit = KEEPS.search(strip_comments(path.read_text(encoding="utf-8")))
             self.assertIsNone(hit, f"{path.name}: {hit and hit.group(0)}")
 
     def test_the_editor_steps_write_only_where_they_say(self):
         """Setup writes inside the art folder. Stills go to the folder the caller names, outside the project by default."""
-        setup = (ART / "Editor" / "ArtSetup.cs").read_text()
+        setup = (ART / "Editor" / "ArtSetup.cs").read_text(encoding="utf-8")
         self.assertEqual(set(re.findall(r'"(Assets/[^"]*)"', setup)), {"Assets/Lucid/Art/Generated/Resources/LucidArtGen", "Assets/Lucid/Art/Pictures"})
         self.assertNotRegex(setup, r"(Write|Create|Delete|Copy)\w*\([^;]*Pictures")
-        stills = (ART / "Editor" / "ArtPreview.cs").read_text()
+        stills = (ART / "Editor" / "ArtPreview.cs").read_text(encoding="utf-8")
         self.assertIn('"../../shots"', stills)
         self.assertNotRegex(stills, r'"Assets/')
 
     def test_the_worlds_stand_alone(self):
         """They know nothing of the gallery, so any other project can take them. Only the joined land asks for a host, by the
         small contract in `Assets/Lucid/Wonder`."""
-        asmdef = json.loads((ART / "Lucid.Art.asmdef").read_text())
+        asmdef = json.loads((ART / "Lucid.Art.asmdef").read_text(encoding="utf-8"))
         self.assertEqual(asmdef["name"], "Lucid.Art")
         self.assertIs(asmdef["autoReferenced"], False)
         self.assertEqual(set(asmdef["references"]), {"UnityEngine.UI", "Lucid.Wonder",
                                                      "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime"})
         for path in player_code():
             if path.relative_to(ART).as_posix() not in ("Land/LandWorld.cs",):
-                self.assertNotRegex(strip_comments(path.read_text()), r"Lucid\.Wonder|Rendering\.Universal", path.name)
-        editor = json.loads((ART / "Editor" / "Lucid.Art.Editor.asmdef").read_text())
+                self.assertNotRegex(strip_comments(path.read_text(encoding="utf-8")), r"Lucid\.Wonder|Rendering\.Universal", path.name)
+        editor = json.loads((ART / "Editor" / "Lucid.Art.Editor.asmdef").read_text(encoding="utf-8"))
         self.assertEqual(editor["includePlatforms"], ["Editor"])
         self.assertIs(editor["autoReferenced"], False)
 
     def test_the_land_leaves_someone_in_a_boat_alone(self):
         """The stick rows there: it must not walk them out of the painting, and no press may put them on the wagon."""
-        stage = strip_comments((ART / "Land" / "LandStage.cs").read_text())
+        stage = strip_comments((ART / "Land" / "LandStage.cs").read_text(encoding="utf-8"))
         self.assertIn("bool Afloat => Shown && place.World is IArtCarries one && one.Afloat;", stage)
-        world = strip_comments((ART / "Land" / "LandWorld.cs").read_text())
+        world = strip_comments((ART / "Land" / "LandWorld.cs").read_text(encoding="utf-8"))
         self.assertRegex(world, r"pushed = !aboard && !Afloat && [^;]*Leaving\(")
         self.assertIn("if (!aboard && !Afloat && OnWagon(", world)
 
@@ -86,10 +85,10 @@ class InStep(unittest.TestCase):
     """The scene file says where things are; the builder draws them there."""
 
     def setUp(self):
-        self.code = "\n".join(p.read_text() for p in player_code())
+        self.code = "\n".join(p.read_text(encoding="utf-8") for p in player_code())
 
     def scenes(self):
-        return [json.loads((p / "scene.json").read_text()) for p in sorted(SCENES.iterdir()) if (p / "scene.json").is_file()]
+        return [json.loads((p / "scene.json").read_text(encoding="utf-8")) for p in sorted(SCENES.iterdir()) if (p / "scene.json").is_file()]
 
     def test_every_scene_has_a_builder_and_every_builder_a_scene(self):
         built = set(re.findall(r'const string SceneId = "([a-z0-9-]+)";', self.code))
@@ -156,7 +155,7 @@ class Metas(unittest.TestCase):
     def test_no_two_art_files_share_an_id(self):
         ids = {}
         for path in sorted(APP.rglob("*.meta")):
-            found = re.search(r"^guid: ([0-9a-f]{32})$", path.read_text(), re.M)
+            found = re.search(r"^guid: ([0-9a-f]{32})$", path.read_text(encoding="utf-8"), re.M)
             self.assertIsNotNone(found, path.name)
             self.assertNotIn(found.group(1), ids, f"{path.name} shares an id with {ids.get(found.group(1))}")
             ids[found.group(1)] = path.name
@@ -202,7 +201,7 @@ class Quiet(unittest.TestCase):
 
 class Sounds(unittest.TestCase):
     """What the painted places ask to be heard is there, and nothing is packed that is never asked for."""
-    CODE = "\n".join((ART / name).read_text(encoding="utf-8") for name in ("StarrySound.cs", "PaintedPlace.cs", "ScreamLife.cs", "ArlesPlace.cs", "CafeLife.cs", "YellowLife.cs", "NightCafeLife.cs", "RhoneLife.cs", "RhoneBoat.cs", "NightRoadLife.cs", "RisingSunLife.cs", "RisingSunCompany.cs", "PoetsGardenLife.cs", "OliveTreesLife.cs", "FirstLandscapeLife.cs", "MonaLisaLife.cs", "MonaLisaCompany.cs", "Land/LandSound.cs"))
+    CODE = "\n".join((ART / name).read_text(encoding="utf-8") for name in ("StarrySound.cs", "PaintedPlace.cs", "ScreamLife.cs", "ArlesPlace.cs", "CafeLife.cs", "YellowLife.cs", "NightCafeLife.cs", "RhoneLife.cs", "RhoneOars.cs", "RhoneBoat.cs", "NightRoadLife.cs", "RisingSunLife.cs", "RisingSunCompany.cs", "PoetsGardenLife.cs", "OliveTreesLife.cs", "FirstLandscapeLife.cs", "MonaLisaLife.cs", "MonaLisaCompany.cs", "Land/LandSound.cs"))
     FILES = {p.stem for p in (ART / "Resources" / "LucidArtSound").glob("*.ogg")}
 
     def test_every_sound_asked_for_is_a_file_and_every_file_is_asked_for(self):
@@ -242,24 +241,24 @@ class Sounds(unittest.TestCase):
         """Paints and the picture on the easel come from disk on another thread before a shape asks for them, and the
         first shadow is drawn before anyone sees the sky."""
         for name in ("PaintedPlace.cs", "StarryNight.cs"):
-            code = strip_comments((ART / name).read_text())
+            code = strip_comments((ART / name).read_text(encoding="utf-8"))
             rise = code[code.index("IEnumerator<string> Raise("):]
             for first, then in (("ArtMaterials.Come(", ".Raise(land)"), ("ArtShade.Meet(", 'yield return "sky"')):
                 self.assertIn(first, rise, name)
                 self.assertLess(rise.index(first), rise.index(then), f"{name}: {first} comes too late")
-        self.assertIn("LoadAsync<Material>", (ART / "ArtMaterials.cs").read_text())
+        self.assertIn("LoadAsync<Material>", (ART / "ArtMaterials.cs").read_text(encoding="utf-8"))
 
     def test_the_shade_waits_a_frame_after_each_part_it_asks_the_graphics_card_for(self):
         """What the card is asked for costs the loader nothing until it draws, so a named step, which may share its frame with
         the next one, would pile several parts into one long frame. Only a step without a name ends the frame."""
         for name in ("PaintedPlace.cs", "StarryNight.cs"):
-            code = strip_comments((ART / name).read_text())
+            code = strip_comments((ART / name).read_text(encoding="utf-8"))
             loop = code[code.index("shade.Bake("):]
             self.assertEqual(re.search(r'yield return ("[^"]*")', loop).group(1), '""', name)
 
     def test_memory_is_always_swept_again_after_a_place_has_come(self):
         """Held back while a place is built, and let go when it is whole, when it is left early, and when too much piles up."""
-        place = strip_comments((ART / "ArtPlace.cs").read_text())
+        place = strip_comments((ART / "ArtPlace.cs").read_text(encoding="utf-8"))
         self.assertEqual(place.count("ArtReady.Hold()"), 1)
         self.assertIn("ArtReady.Free(true)", place[place.index("Wake(feet)"):][:200])
         self.assertIn("ArtReady.Free(false)", place[place.index("public void Leave()"):][:120])
@@ -301,22 +300,22 @@ class Sounds(unittest.TestCase):
 
     def test_the_first_moment_is_lived_in_parts_before_all_of_it_runs_at_once(self):
         for name in ("PaintedPlace.cs", "StarryNight.cs"):
-            code = strip_comments((ART / name).read_text())
+            code = strip_comments((ART / name).read_text(encoding="utf-8"))
             rise = code[code.index("IEnumerator<string> Raise("):]
             before = rise[:rise.index("here = true;")]
             self.assertGreaterEqual(before.count('yield return "first moment"'), 4, name)
         for name in ("Yellow", "NightCafe", "Rhone", "NightRoad", "Cafe", "Scream"):
-            self.assertIn("IEnumerable<System.Action> First(ArtContext none", (ART / f"{name}Life.cs").read_text(), name)
+            self.assertIn("IEnumerable<System.Action> First(ArtContext none", (ART / f"{name}Life.cs").read_text(encoding="utf-8"), name)
 
     def test_the_lands_first_grass_is_drawn_while_the_eyes_are_closed(self):
         """The graphics card stops for a third of a second at the first grass, so one blade is drawn as the land is entered, with
         the same kinds of numbers for each point as real grass, and is gone at the next frame."""
-        land = strip_comments((ART / "Land" / "LandWorld.cs").read_text())
+        land = strip_comments((ART / "Land" / "LandWorld.cs").read_text(encoding="utf-8"))
         enter = land[land.index("public void Enter("):land.index("void Arrive(")]
         self.assertIn("ArtGrass.Meet(root, LandGrass.Look)", enter)
         for part in ("public void Tick(", "public void Leave("):
             self.assertIn("ArtGrass.Met(blade)", land[land.index(part):][:900], part)
-        grass = strip_comments((ART / "ArtGrass.cs").read_text())
+        grass = strip_comments((ART / "ArtGrass.cs").read_text(encoding="utf-8"))
         kinds = lambda name: set(re.findall(r"mesh\.(SetVertices|SetNormals|SetTangents|SetColors|SetUVs\(\d)", grass[grass.index(name):][:900]))
         self.assertEqual(kinds("GameObject Meet("), kinds("static Mesh Patch("))
         self.assertEqual(len(kinds("static Mesh Patch(")), 3)
@@ -335,7 +334,7 @@ class Sounds(unittest.TestCase):
     def test_grass_is_drawn_with_as_few_blades_as_will_be_seen_and_never_fewer(self):
         """The Starry Night came at 20 pictures a second: the card worked on every blade of every patch, and then left most of them out.
         Now the patch with the fewest blades that has all the shader keeps is drawn. If the two disagree, blades go missing."""
-        grass, shader = strip_comments((ART / "ArtGrass.cs").read_text()), (ART / "Shaders" / "Grass.shader").read_text()
+        grass, shader = strip_comments((ART / "ArtGrass.cs").read_text(encoding="utf-8")), (ART / "Shaders" / "Grass.shader").read_text(encoding="utf-8")
         near, power = re.search(r"pow\(([\d.]+) / max\(far, \1\), ([\d.]+)\)\) \* _GrassTune\.w", shader).groups()
         self.assertIn(f"Mathf.Pow({near}f / Mathf.Max(off - Slack, {near}f), {power}f)) * much, tall.z) * Blades", grass)
         self.assertIn("saturate((keep - v.own.x) /", shader)
@@ -354,7 +353,7 @@ class Sounds(unittest.TestCase):
     def test_grass_at_the_edge_of_its_map_does_not_go_away_as_one_comes_near(self):
         """The last spots of the map go on to the end of the largest patch. The small patches must reach as far, or the strip
         out there shows from afar and is gone up close. This does what `Map` does, on fields that end anywhere."""
-        grass = strip_comments((ART / "ArtGrass.cs").read_text())
+        grass = strip_comments((ART / "ArtGrass.cs").read_text(encoding="utf-8"))
         self.assertIn("int a0 = c == 0 ? 0 : Mathf.Max(0, ", grass)
         self.assertIn("a1 = c == wide - 1 ? across - 1 : Mathf.Min(across - 1, ", grass)
         self.assertIn("int b0 = r == 0 ? 0 : Mathf.Max(0, ", grass)
@@ -375,14 +374,14 @@ class Sounds(unittest.TestCase):
             self.assertEqual({(a + left) // large for a in there}, {begin(start + c * step) // large for c in range(many)})
 
     def test_the_starry_sky_is_painted_only_where_it_is_seen(self):
-        sky = (ART / "Shaders" / "PaintSky.shader").read_text()
+        sky = (ART / "Shaders" / "PaintSky.shader").read_text(encoding="utf-8")
         self.assertIn('"Queue"="AlphaTest+10"', sky)
         self.assertIn("ZTest LEqual", sky)
         self.assertIn("o.pos.z = 1e-7 * o.pos.w;", sky)
 
     def test_the_first_painted_face_is_drawn_behind_the_blink(self):
         """The Mona Lisa stood still for 0.29 seconds as one first turned toward the lute player, since the graphics card made the faces' program then. Now a triangle with the same kinds of numbers meets it in the dark."""
-        faces, leonardo, place = (strip_comments((ART / f"{n}.cs").read_text()) for n in ("ArtFaces", "LeonardoFaces", "PaintedPlace"))
+        faces, leonardo, place = (strip_comments((ART / f"{n}.cs").read_text(encoding="utf-8")) for n in ("ArtFaces", "LeonardoFaces", "PaintedPlace"))
         rise = place[place.index("IEnumerator<string> Raise("):]
         meet = rise.index("if (behind) ArtFaces.Meet(living);")
         self.assertLess(rise.index("in Live(s)"), meet)
@@ -408,11 +407,15 @@ class Sounds(unittest.TestCase):
 
 
 class RhoneBoat(unittest.TestCase):
-    """The ride on the river: slow, level, and clear of the banks and of the other boat, all the way around."""
+    """The ride on the river: slow, level, and clear of the banks, of the plank and of the other boat, all the way out and home."""
 
     BOAT = (ART / "RhoneBoat.cs").read_text(encoding="utf-8")
     RIVER = (ART / "Rhone.cs").read_text(encoding="utf-8")
     LIFE = (ART / "RhoneLife.cs").read_text(encoding="utf-8")
+    OARS = (ART / "RhoneOars.cs").read_text(encoding="utf-8")
+
+    def place(self, name, code=None):
+        return tuple(map(float, re.search(r"\b" + name + r" = new Vector2\((-?[\d.]+)f, (-?[\d.]+)f\)", code or self.BOAT).groups()))
 
     @classmethod
     def number(cls, name):
@@ -424,16 +427,18 @@ class RhoneBoat(unittest.TestCase):
         return [(float(a), 1.6 if b == "Edge" else float(b)) for a, b in re.findall(r"W\((-?[\d.]+)f, (Edge|-?[\d.]+)f?\)", body)]
 
     def spots(self):
-        """The hull at every tenth of a second or so along the way around: the course sailed as `Sail` sails it."""
+        """The hull at every tenth of a second or so to the middle and home: the course sailed as `Sail` sails it."""
         n = self.number
         drifts, docks_at, gather, turns, home_yaw, along = (n(k) for k in ("Drifts", "Docks", "Gather", "Turns", "HomeYaw", "SpotAlong"))
-        mouth = tuple(map(float, re.search(r"Mouth = new Vector2\((-?[\d.]+)f, (-?[\d.]+)f\)", self.BOAT).groups()))
+        mouth, past, middle = self.place("Mouth"), self.place("Past"), self.place("Middle_")
+        out = self.BOAT[self.BOAT.index("void Out_()"):self.BOAT.index("bool Carries(")]
+        self.assertEqual(re.findall(r"course\.Add\((\w+)\)", out), ["Past", "Middle_"])
 
         def onto(yaw):
             return along * math.cos(math.radians(yaw)), -along * math.sin(math.radians(yaw))
 
         home = (-0.75 + onto(home_yaw)[0], 21.3 + onto(home_yaw)[1])
-        course = [mouth, *self.points(self.BOAT, "Round_"), mouth, home]
+        course, back = [mouth, past, middle], [past, mouth, home]
         spot, flow, yaw, docks, dt = home, (0.0, 0.0), home_yaw, False, 1 / 30
         for frame in range(30 * 400):
             to = (course[0][0] - spot[0], course[0][1] - spot[1])
@@ -447,6 +452,10 @@ class RhoneBoat(unittest.TestCase):
             want = (to[0] / max(left, 1e-9) * may, to[1] / max(left, 1e-9) * may)
             if left < (0.06 if stops else 4):
                 course.pop(0)
+                if not course and back:
+                    self.assertLess(math.dist(spot, middle), 0.1)
+                    course, back = back, []
+                    continue
                 if not course:
                     yield spot, onto(yaw), yaw, True
                     return
@@ -462,11 +471,12 @@ class RhoneBoat(unittest.TestCase):
                 yield spot, onto(yaw), yaw, False
         self.fail("she never comes home")
 
-    def test_she_touches_nothing_on_the_way_around(self):
+    def test_she_touches_nothing_on_the_way_out_and_home(self):
         shore, bank = self.points(self.RIVER, "Shoreline"), self.points(self.RIVER, "Bank")
         self.assertGreater(len(shore), 10)
         self.assertGreater(len(bank), 15)
         home = False
+        rest, foot = self.place("Rest", self.OARS), self.place("Foot", self.OARS)
         for spot, on, yaw, home in self.spots():
             c, s = math.cos(math.radians(yaw)), math.sin(math.radians(yaw))
             for k in range(-7, 8):
@@ -481,6 +491,11 @@ class RhoneBoat(unittest.TestCase):
                         d = (bx - ax, bz - az)
                         t = min(max(((x - ax) * d[0] + (z - az) * d[1]) / (d[0] ** 2 + d[1] ** 2), 0), 1)
                         self.assertGreater(math.hypot(x - ax - t * d[0], z - az - t * d[1]), 1.0, (spot, yaw))
+                    # The rail the plank ends on stands 12 cm short of its end, and is 72 cm wide.
+                    dx, dz = rest[0] - foot[0], rest[1] - foot[1]
+                    ux, uz = dx / math.hypot(dx, dz), dz / math.hypot(dx, dz)
+                    ahead, aside = (x - rest[0]) * ux + (z - rest[1]) * uz, abs((x - rest[0]) * uz - (z - rest[1]) * ux)
+                    self.assertFalse(ahead < 0.05 and aside < 0.42, (spot, yaw, "over the plank's rail"))
                     # The other boat: 8.8 by 2.1 meters.
                     dx, dz, r = x - 3.0, z - 23.7, math.radians(-3)
                     away = math.hypot(max(abs(dx * math.cos(r) - dz * math.sin(r)) - 4.4, 0), max(abs(dx * math.sin(r) + dz * math.cos(r)) - 1.05, 0))
@@ -503,6 +518,53 @@ class RhoneBoat(unittest.TestCase):
         rides = carries[carries.index("stoodAt = beside;"):]
         self.assertNotIn("ctx.move", rides, "the ride itself never blinks")
 
+    def test_one_can_walk_aboard(self):
+        """Past the couple, into the boat, and out to the middle to look around and up."""
+        foot, rest = self.place("Foot", self.OARS), self.place("Rest", self.OARS)
+        shore = self.points(self.RIVER, "Shoreline")
+        edge = next(a[1] + (b[1] - a[1]) * (foot[0] - a[0]) / (b[0] - a[0]) for a, b in zip(shore, shore[1:]) if a[0] <= foot[0] <= b[0])
+        self.assertLess(foot[1], edge + 0.1, "it begins on dry land")
+        yaw, along = math.radians(self.number("HomeYaw")), self.number("SpotAlong")
+        spot = (-0.75 + along * math.cos(yaw), 21.3 - along * math.sin(yaw))
+        self.assertLess(math.dist(rest, spot), 1.4, "a step from its end to the boat")
+        down = [(float(a), b) for a, b in re.findall(r"W\(([\d.]+)f, (RailHigh|Deck|[\d.]+)f?\)", re.search(r"Down = \{(.*?)\};", self.OARS).group(1))]
+        self.assertEqual((down[0][1], down[-1][1]), ("RailHigh", "Deck"))
+        self.assertGreater(math.dist(rest, spot) - down[-1][0], 0.1, "one is down on the boards before one stands at the spot")
+        crosses = self.OARS[self.OARS.index("bool Crosses("):self.OARS.index("void MakePlank(")]
+        self.assertNotIn("ctx.move", crosses, "nobody is blinked over it")
+        self.assertIn("(ashore || OnTheWay) && !Open(here_.x, here_.z) ? 6f", crosses, "nor left in the river by a step in their own room")
+        self.assertIn("Vector2.ClampMagnitude(at - W(here_.x, here_.z), 1.6f * dt)", crosses, "the app refuses a longer step")
+        self.assertNotRegex(crosses, r"rig\.rotation|RotateAround", "nor turned")
+        self.assertIn("|| !boatOut", self.RIVER, "with the boat gone, there is nothing past the plank's end to stand on")
+
+    def test_out_in_the_middle_she_waits_for_as_long_as_one_likes(self):
+        steer = self.BOAT[self.BOAT.index("void Steer("):self.BOAT.index("void Sail(")]
+        self.assertEqual(re.findall(r"if \((.*)\) Out_\(\);", steer), ["!boatOut && idles > Waits"])
+        middle = self.place("Middle_")
+        self.assertLess(math.dist(middle, self.place("Open_")), 1)
+        self.assertGreater(self.number("Waits"), 1 + float(re.search(r"dt / ([\d.]+)f\);", self.OARS).group(1)), "the oars are out by then")
+
+    def test_on_the_river_one_hears_water_and_no_knocks(self):
+        """The river once sounded like someone walking: wood slapped in the river's recording, and dull taps came with the oars."""
+        ship = (SCENES.parent / "sound" / "ship.py").read_text(encoding="utf-8")
+        self.assertIn('Begin(ctx, "lake"', self.LIFE, "still water with small waves, not a river that runs")
+        self.assertIn("return calm(calm(lapping(water()), 1.3), 1.3)", ship)
+        self.assertIn("(Afloat && boatOut ? 0.8f : 0.16f)", self.LIFE, "nothing of the boat is heard by someone who walks on the bank")
+        self.assertIn("[int(.1 * SR):int(8.8 * SR)]", ship, "only the seconds of the recording before the wood is slapped")
+        self.assertNotIn('"tap-', self.BOAT, "nothing knocks while she is out")
+        row = self.OARS[self.OARS.index("void Row("):]
+        self.assertIn('Clip("oar-"', row)
+        for knock in ('"tap-', '"dip-', '"stone-', '"path-'):
+            self.assertNotIn(knock, row, "a stroke sounds of water only")
+
+    def test_the_blades_reach_the_water_and_clear_it(self):
+        n = lambda name: float(re.search(r"\b" + name + r" = ([\d.]+)f", self.OARS).group(1))
+        water = -0.04
+        blade = lambda deep: n("PostHigh") - n("BladeAt") * math.sin(math.radians(deep))
+        self.assertLess(blade(n("Lies_") + n("Dips")), water - 0.1)
+        self.assertGreater(blade(n("Lies_") - n("Dips")), water + 0.1)
+        self.assertGreater(blade(15), water + 0.1, "at rest they hang clear")
+
     def test_a_ride_ends_by_a_jump_and_by_nothing_smaller(self):
         self.assertIn("var jump = beside - stoodAt;", self.BOAT)
         gone = float(re.search(r"if \(Afloat && jump\.magnitude > ([\d.]+)f\)", self.BOAT).group(1))
@@ -523,9 +585,10 @@ class RhoneBoat(unittest.TestCase):
         within = float(re.search(r"course\.Add\(Kept\(spot \+ .*, ([\d.]+)f\)\);", steer).group(1))
         coast = max(self.number("Drifts"), self.number("Rows")) ** 2 / (2 * self.number("Gather"))
         spare = float(re.search(r"\(OpenWide \+ ([\d.]+)f\) \* \(OpenWide", self.BOAT).group(1))
-        self.assertIn("ctx.walk.y > 0.15f && Rowable(spot)", steer)
+        self.assertIn("var pulls = Mathf.Max(ctx.walk.y > 0.15f && !held ?", steer)
+        self.assertIn("if (pulls > 0f && Rowable(spot))", steer)
         self.assertLess(coast, within + spare)
-        self.assertLess(self.number("Drifts") ** 2 / (2 * self.number("Gather")), spare, "from the way around, which runs closer to the edge")
+        self.assertLess(self.number("Drifts") ** 2 / (2 * self.number("Gather")), spare, "from the way out")
 
     def test_one_press_does_one_thing(self):
         place = (ART / "ArtPlace.cs").read_text(encoding="utf-8")
@@ -553,7 +616,7 @@ class Animals(unittest.TestCase):
     ART = Path(__file__).resolve().parents[1] / "unity/Assets/Lucid/Art"
 
     def test_the_mouse_never_reaches_a_wall_with_its_nose(self):
-        life, room = (self.ART / "NightCafeLife.cs").read_text(), (self.ART / "NightCafe.cs").read_text()
+        life, room = (self.ART / "NightCafeLife.cs").read_text(encoding="utf-8"), (self.ART / "NightCafe.cs").read_text(encoding="utf-8")
         num = r"(-?[0-9.]+)f"
         left, right, front = map(float, re.search(rf"Left = {num}, Right = {num}, Front = {num}", room).groups())
         nose = float(re.search(rf"const float Nose = {num}", life).group(1))
@@ -594,7 +657,7 @@ class Animals(unittest.TestCase):
 
     def test_a_patch_is_joined_by_its_own_corners(self):
         # Joined by the number within the patch, every patch after the first was drawn on top of it: the hare had one eye.
-        shell = re.search(r"void Shell\(.*?\n        \}\n", (self.ART / "ArtMesh.cs").read_text(), re.S).group(0)
+        shell = re.search(r"void Shell\(.*?\n        \}\n", (self.ART / "ArtMesh.cs").read_text(encoding="utf-8"), re.S).group(0)
         joined = re.findall(r"Tri\(p, (.*)\);", shell)
         self.assertEqual(len(joined), 2)
         for corners in joined:
@@ -604,13 +667,13 @@ class Animals(unittest.TestCase):
         """The goat's, dog's, owl's and cat's eyes once stood out like buttons, with no lid to be seen."""
         import math
 
-        art = "".join(p.read_text() for p in sorted(self.ART.glob("*.cs")))
+        art = "".join(p.read_text(encoding="utf-8") for p in sorted(self.ART.glob("*.cs")))
         opens = [tuple(map(float, m)) for m in re.findall(r"open = new Vector2\(([0-9.]+)f, ([0-9.]+)f\)", art)]
         self.assertGreaterEqual(len(opens), 7)
         for wide, high in opens:
             self.assertTrue(high <= wide <= 0.93, (wide, high))
         self.assertIn("on.open *= edge;", art)
-        hide = (self.ART / "ArtHide.cs").read_text()
+        hide = (self.ART / "ArtHide.cs").read_text(encoding="utf-8")
         outs = [float(re.search(r"float out_ = ([0-9.]+)f\)", hide).group(1))]
         outs += [float(v) for v in re.findall(r"\.Eyes\(V\([^)]*\), V\([^)]*\), [0-9.]+f, ([0-9.]+)f\)", art)]
         self.assertGreaterEqual(len(outs), 4)
@@ -620,16 +683,131 @@ class Animals(unittest.TestCase):
             self.assertLess(out, 0.45)
             self.assertGreater(1.1 * math.cos(0.93 * edge), 1 - out)
 
+    def test_no_iris_shows_through_a_pupil(self):
+        # The pupil is a shell of flat faces over the iris. A face lies lower than its corners, and one too fine is not drawn at
+        # all: either way the color of the iris would come through as specks. So every pupil is rebuilt here from its own numbers.
+        mesh = (self.ART / "ArtMesh.cs").read_text(encoding="utf-8")
+        iris = float(re.search(r"Shell\(color, at\.center, at\.look, _ => r \* ([\d.]+)f", mesh).group(1))
+        shell = re.search(r"Shell\(dark, at\.center, at\.look, _ => r \* ([\d.]+)f, _ => 0f, a => Oval\(a, pupil, on\.square\), (\d+), r < ([\d.]+)f \? (\d+) : (\d+)\)", mesh)
+        self.assertIsNotNone(shell, "the pupil's shell is written another way: read its numbers anew")
+        high, rings, small, few, many = float(shell[1]), int(shell[2]), float(shell[3]), int(shell[4]), int(shell[5])
+        finest = math.sqrt(float(re.search(r"face\.sqrMagnitude < ([\de.-]+)f\) return", mesh).group(1)))
+        light = float(re.search(r"Shell\(light, .*?_ => r \* ([\d.]+)f", mesh).group(1))
+        self.assertGreater(light - 0.006, high, "the light in the eye lies under the pupil")
+
+        def faces(pupil, square, sides, skin):
+            edge = math.acos(skin)
+            wide, tall = pupil[0] * edge, pupil[1] * edge
+            oval = lambda a: ((abs(math.cos(a)) / wide) ** square + (abs(math.sin(a)) / tall) ** square) ** (-1 / square)
+
+            def corner(ring, side):
+                a = 2 * math.pi * (side % sides) / sides
+                off = oval(a) * ring / rings
+                return (high * math.cos(a) * math.sin(off), high * math.sin(a) * math.sin(off), high * math.cos(off))
+            for ring in range(rings):
+                for side in range(sides):
+                    one, two, three, four = corner(ring, side), corner(ring + 1, side), corner(ring + 1, side + 1), corner(ring, side + 1)
+                    yield one, two, three
+                    if ring:
+                        yield one, three, four
+
+        eyes = 0
+        for path in sorted(self.ART.glob("*.cs")):
+            text = path.read_text(encoding="utf-8")
+            for found in re.finditer(r"m\.Eye\(.*", text):
+                call = found.group(0)
+                even = re.search(r"Vector2\.one \* ([\d.]+)f", call)
+                pupil = (float(even[1]),) * 2 if even else tuple(float(n) for n in re.search(r'"?, new Vector2\(([\d.]+)f, ([\d.]+)f\)', call).groups())
+                square = float((re.search(r"square = ([\d.]+)f", call) or [0, 2])[1])
+                # Its size stands in the call, or where the head was asked for its eyes, just before: `Eyes` makes the ball larger.
+                size = re.search(r"size = ([\d.]+)f", call)
+                if size:
+                    size, skins = float(size[1]), (0.55,)
+                else:
+                    # How much of the ball stands out says how wide the eye is open. Judged at the widest there is as well.
+                    asked, out = re.findall(r"\.Eyes\(V\(.*?\), V\(.*?\), ([\d.]+)f(?:, ([\d.]+)f)?\)", text[:found.start()])[-1]
+                    size, skins = 1.25 * float(asked), (0.55, 1 - float(out or 0.30))
+                eyes += 1
+                for skin in skins:
+                    for face in faces(pupil, square, few if size < small else many, skin):
+                        # The lowest point of a flat face, near enough: the middles of its sides and its own.
+                        for w in ((0.5, 0.5, 0), (0, 0.5, 0.5), (0.5, 0, 0.5), (1 / 3, 1 / 3, 1 / 3)):
+                            low = math.sqrt(sum(sum(w[c] * face[c][k] for c in range(3)) ** 2 for k in range(3)))
+                            self.assertGreater(low, iris, f"{path.name}: the iris stands through the pupil {pupil}")
+                        u, v = ([face[c][k] - face[0][k] for k in range(3)] for c in (1, 2))
+                        cross = (u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0])
+                        self.assertGreater(math.hypot(*cross) * size ** 2, finest, f"{path.name}: a face of the pupil {pupil} is too fine to be drawn")
+        self.assertGreaterEqual(eyes, 13)
+
+    def test_lids_lie_on_the_eye_shut_and_inside_the_head_open(self):
+        """A shut lid let the pupil through, and a half shut one, squashed flat, stood out over the eye like a visor."""
+        mesh = (self.ART / "ArtMesh.cs").read_text(encoding="utf-8")
+        lid = mesh[mesh.index("public void Lid("):mesh.index("/// A round limb from one point")]
+        over = [float(n) for n in re.search(r"at\.size \* \(upper \? ([\d.]+)f : ([\d.]+)f\)", lid).groups()]
+        rim = float(re.search(r"wide = edge \+ ([\d.]+)f", lid)[1])
+        lap = float(re.search(r"Seam\(edge\) \+ ([\d.]+)f, v\)", lid)[1])
+        across, up = map(int, re.search(r"Grid\(lid, (\d+), (\d+),", lid).groups())
+        line = float(re.search(r"Limb\(dark, .*?at\.size \* ([\d.]+)f", lid)[1])
+        low = float(re.search(r"float Seam\(float edge\) => -([\d.]+)f \* edge;", mesh)[1])
+        seen, broad = map(float, re.search(r"Along\(int k\) => OnEye\(at, at\.size \* ([\d.]+)f, ([\d.]+)f \* edge", lid).groups())
+        lids = (self.ART / "ArtLids.cs").read_text(encoding="utf-8")
+        drawn = float(re.search(r"lines\) line\.SetActive\(shut > ([\d.]+)f\)", lids)[1])
+        # Turned by the rest of the way, about the line from corner to corner as this eye looks, so that right and left both close.
+        self.assertIn("Quaternion.AngleAxis(open * (1f - shut) * Mathf.Rad2Deg, across)", lids)
+        self.assertIn("Vector3.Cross(Vector3.up, at.look).normalized, ArtMesh.LidOpen(at, upper)", lids)
+        # How high the upper lids of the three that blink are open, against the edge of the eye: the upper one hangs a little.
+        hangs = float(re.search(r"Mathf\.Sin\(a\) < 0f \? ([\d.]+)f - on\.calm", mesh)[1])
+        opens = []
+        for name in ("OliveTreesLife", "NightRoadLife", "RisingSunCompany"):
+            text = (self.ART / f"{name}.cs").read_text(encoding="utf-8")
+            high, calm = re.search(r"new ArtMesh\.Lids \{ open = new Vector2\([\d.]+f, ([\d.]+)f\), square = \d+f, hair = [\d.]+f(?:, calm = ([\d.]+)f)? \}", text).groups()
+            opens.append(float(high) * (hangs - float(calm or 0)))
+        opened = re.search(r"upper \? -\(edge \+ ([\d.]+)f \+ ([\d.]+)f \* edge\) : edge \+ ([\d.]+)f - ([\d.]+)f \* edge \+ ([\d.]+)f;", mesh)
+        a, b, c, d, e = map(float, opened.groups())
+        light = max(float(n) for n in re.findall(r"Shell\((?:dark|color|light), [^\n]*?r \* (1\.0[\d]+)f", mesh))
+        self.assertGreater(light, 1.03)
+        for skin in (0.68, 0.70):
+            edge = math.acos(skin)
+            seam = -low * edge
+            wide = edge + rim
+            for upper in (True, False):
+                r, turn = over[0 if upper else 1], (edge + a + b * edge) if upper else -(edge + c - d * edge + e)
+                def at(u, v, turned=0.0):
+                    x = -wide + 2 * wide * u / across
+                    y = (seam + (wide - seam) * v / up) if upper else (-wide + (seam + lap + wide) * v / up)
+                    return x, y, (r * math.sin(x), r * math.cos(x) * math.sin(y + turned), r * math.cos(x) * math.cos(y + turned))
+                for u in range(across):
+                    for v in range(up):
+                        four = [at(u + i, v + j)[2] for i, j in ((0, 0), (1, 0), (0, 1), (1, 1))]
+                        for one, two in ((0, 3), (1, 2)):
+                            middle = [(four[one][k] + four[two][k]) / 2 for k in range(3)]
+                            self.assertGreater(math.hypot(*middle), light + 0.01, f"the eye shows through a shut lid, skin {skin}, upper {upper}")
+                # Open, no part of it is out of the head, the line it carries neither.
+                for u in range(across + 1):
+                    for v in range(up + 1):
+                        self.assertLess(at(u, v, turn)[2][2] + (line if upper and v == 0 else 0), skin, f"an open lid is out of the head, upper {upper}")
+            # Together they cover the whole opening, and at its corners they go in under the skin.
+            self.assertGreater(lap, 0)
+            # Its line is drawn only when it is out on the eye: the open lid's brim is thin, and the line would come through it.
+            middle = -low * edge + (edge + a + b * edge) * (1 - drawn)
+            self.assertLess(middle + line / seen, min(opens) * edge, f"the lid's line comes through the open lid, skin {skin}")
+            self.assertGreater(seen + line, over[0])
+            self.assertLess(broad, 1)
+            self.assertLess(max(over) * math.cos(wide), skin)
+        for name, lids in {"OliveTreesLife": "kidLids.Set(", "NightRoadLife": "owlLids.Follow(", "RisingSunCompany": "hareLids.Follow("}.items():
+            text = (self.ART / f"{name}.cs").read_text(encoding="utf-8")
+            self.assertIn("new ArtLids(", text, name)
+            self.assertIn(lids, text, name)
+
     def test_lids_that_are_open_are_not_seen(self):
         """Squashed flat, the lids they blink with were a thin dark line over the eye, like a cross brow."""
-        goat, owl = (self.ART / "OliveTreesLife.cs").read_text(), (self.ART / "NightRoadLife.cs").read_text()
-        self.assertRegex(goat, r"SetActive\(blink > 0\.04f\)")
-        self.assertRegex((self.ART / "RisingSunCompany.cs").read_text(), r"hareLids\.GetChild\(0\)\.gameObject\.SetActive\(")
-        self.assertRegex(owl, r"owlLids\.GetChild\(0\)\.gameObject\.SetActive\(")
+        lids = (self.ART / "ArtLids.cs").read_text(encoding="utf-8")
+        self.assertRegex(lids, r"SetActive\(shut > 0\.04f\)")
+        self.assertNotIn("localScale", lids)
 
     def test_eyes_are_set_into_the_head_and_not_stuck_on(self):
         for name, look in {"RisingSunCompany.cs": "rs-hareeye", "OliveTreesLife.cs": "ot-goateye", "NightRoadLife.cs": "nr-owleye"}.items():
-            text = (self.ART / name).read_text()
+            text = (self.ART / name).read_text(encoding="utf-8")
             self.assertIn("skull.Eyes(", text, name)
             self.assertNotIn(f'm.Ball("{look}"', text, name)
             self.assertRegex(text, rf'm\.Eye\([^;]*"{look}"', name)

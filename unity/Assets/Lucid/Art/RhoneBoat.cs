@@ -3,9 +3,11 @@ using UnityEngine;
 
 namespace Lucid.Art
 {
-    /// Out on the river at night, in the smaller of his two boats. One stands at its open end with the mast behind, and the
-    /// river takes it slowly around and home again; a stick, or a press on the water, takes it somewhere else. Once it has
-    /// left the bank the water shows every large star that hangs over it, in strokes.
+    /// Out on the river at night, in the smaller of his two boats. One walks aboard over a plank from the bank, past the two
+    /// who are out walking, and stands at its open end with the mast behind. It is rowed out to the middle of the river and lies
+    /// still there, for as long as one likes to look around; a stick, or a press on the water, takes it somewhere else, and a
+    /// press on the bank takes it home. Once it has left the bank the water shows every large star that hangs over it, in strokes.
+    /// The plank and the oars are in RhoneOars.cs.
     ///
     /// It has to be easy on whoever wears it. The person is moved and never turned, always at one height, and slower than a
     /// walk. The boat swings around the spot they stand on, so a turn does not carry them sideways, and it goes only as far as
@@ -21,9 +23,10 @@ namespace Lucid.Art
         /// The open river she may be taken over: clear of both banks, of the sand and of the other boat.
         static readonly Vector2 Open_ = new Vector2(2f, 51f);
         const float OpenWide = 21f;
-        /// Out past the end of the other boat, and the way around: the gold to the left, the Bear ahead, the dark to the right.
-        static readonly Vector2 Mouth = new Vector2(-9f, 21.7f);
-        static readonly Vector2[] Round_ = { W(-9f, 34f), W(-12f, 46f), W(-6f, 60f), W(6f, 66f), W(17f, 58f), W(18f, 46f), W(8f, 36f), W(-5f, 34f) };
+        /// Out past the end of the other boat, then clear of it, and to the middle: the gold to the left, the Bear ahead, the dark to the right.
+        static readonly Vector2 Mouth = new Vector2(-9f, 21.7f), Past = new Vector2(-9f, 34f), Middle_ = new Vector2(2f, 51f);
+        /// How long she waits at the bank with someone aboard, in seconds: the time it takes to find one's feet and put the oars out.
+        const float Waits = 4f;
 
         /// Someone is in the boat. While this is so the place carries them, and nobody else should move them or let the place go.
         public bool Afloat { get; private set; }
@@ -34,9 +37,9 @@ namespace Lucid.Art
 
         readonly List<Vector2> course = new List<Vector2>();
         Vector2 spot, flow, stoodAt;
-        float boatYaw = HomeYaw, reflects, idles, dips, knocks;
+        float boatYaw = HomeYaw, reflects, idles;
         /// `docks`: past the mouth on the way home, where she keeps her heading and backs in.
-        bool boatOut, docks, hasBoat;
+        bool boatOut, docks, hasBoat, held;
 
         /// From the way she goes to how she is turned: the end one stands at goes first.
         static float Heading(Vector2 way) => Mathf.Atan2(way.y, -way.x) * Mathf.Rad2Deg;
@@ -46,13 +49,16 @@ namespace Lucid.Art
         void ReadyBoat()
         {
             hasBoat = true;
+            MakeOars();
+            MakePlank();
             Berth();
         }
 
         /// Back at her post, tied up.
         void Berth()
         {
-            Afloat = boatOut = docks = false;
+            Afloat = boatOut = docks = ashore = false;
+            rowed = 0f;
             course.Clear();
             spot = HomeSpot;
             flow = Vector2.zero;
@@ -87,7 +93,7 @@ namespace Lucid.Art
             if ((to - HomeSpot).magnitude < 9f) { Homeward(); return; }
             Leaves();
             // The way out leads around the end of the other boat, whatever was asked for.
-            if (!Clear_(spot)) course.Add(Round_[0]);
+            if (!Clear_(spot)) course.Add(Past);
             course.Add(Kept(to, 1f));
         }
 
@@ -96,7 +102,7 @@ namespace Lucid.Art
             if (!boatOut) return;
             course.Clear();
             if (docks) { course.Add(HomeSpot); return; }
-            if (Clear_(spot)) course.Add(Round_[0]);
+            if (Clear_(spot)) course.Add(Past);
             course.Add(Mouth);
             course.Add(HomeSpot);
         }
@@ -106,17 +112,16 @@ namespace Lucid.Art
         {
             course.Clear();
             docks = false;
-            if (!boatOut || !Clear_(spot) && spot.y < Round_[0].y - 4f && (spot - Mouth).magnitude > 1.5f) course.Add(Mouth);
+            if (!boatOut || !Clear_(spot) && spot.y < Past.y - 4f && (spot - Mouth).magnitude > 1.5f) course.Add(Mouth);
             boatOut = true;
         }
 
-        /// The whole way around and home.
-        void Around_()
+        /// To the middle of the river.
+        void Out_()
         {
             Leaves();
-            course.AddRange(Round_);
-            course.Add(Mouth);
-            course.Add(HomeSpot);
+            course.Add(Past);
+            course.Add(Middle_);
         }
 
         protected override bool Carries(ArtContext ctx)
@@ -144,9 +149,12 @@ namespace Lucid.Art
             }
             if (!Afloat)
             {
+                // Whoever comes over the plank is seen all the way to the spot; whoever comes by its marker is there at once.
+                if ((ashore || beside.magnitude > 0.1f) && Crosses(ctx, stood, here_)) return true;
+                ashore = OnTheWay = false;
                 if (beside.magnitude > 0.6f || Mathf.Abs(here_.y - Spot.y) > 0.3f) return false;
-                Afloat = true;
-                idles = 0f;
+                Afloat = held = true;
+                idles = crosses = 0f;
             }
             stoodAt = beside;
             var dt = Mathf.Min(ctx.deltaTime, 0.05f);
@@ -169,6 +177,7 @@ namespace Lucid.Art
         void Steer(ArtContext ctx, float dt)
         {
             idles += dt;
+            rowed -= dt;
             // A press on the river: there, please.
             if (ctx.pointing && ctx.select && !ctx.taken && !touch.Busy)
             {
@@ -181,23 +190,35 @@ namespace Lucid.Art
                 }
             }
             // The stick rows her to where they look, as it walks them on land. In the narrows by the bank she finds her own way.
-            if (ctx.walk.y > 0.15f && !boatOut) { idles = 0f; Around_(); return; }
-            if (ctx.walk.y > 0.15f && Rowable(spot))
+            // Pulling at the oars does the same, but while she has somewhere to go she goes on there, only faster.
+            // The push that brought one aboard is not yet one to leave: the stick has to have been let go.
+            held &= ctx.walk.magnitude > 0.15f;
+            var pulls = Mathf.Max(ctx.walk.y > 0.15f && !held ? Mathf.Min(1f, ctx.walk.y) : 0f, rowed > 0f ? 1f : 0f);
+            var look = root.InverseTransformDirection(ctx.head.forward);
+            var flat = W(look.x, look.z);
+            if (pulls > 0f && !boatOut)
             {
-                var look = root.InverseTransformDirection(ctx.head.forward);
-                var flat = W(look.x, look.z);
+                idles = 0f;
+                // Tied up, a step toward the plank is a step ashore.
+                if (rowed <= 0f && Vector2.Dot(flat.normalized, (Rest - HomeSpot).normalized) > 0.64f) { Berth(); ashore = true; return; }
+                Out_();
+                return;
+            }
+            if (rowed > 0f && ctx.walk.y <= 0.15f && course.Count > 0) { idles = 0f; return; }
+            if (pulls > 0f && Rowable(spot))
+            {
                 if (flat.sqrMagnitude > 0.01f)
                 {
                     idles = 0f;
                     docks = false;
                     course.Clear();
-                    course.Add(Kept(spot + flat.normalized * (6f * Mathf.Min(1f, ctx.walk.y)), 2f));
+                    course.Add(Kept(spot + flat.normalized * (6f * pulls), 2f));
                 }
                 return;
             }
             // A moment to find one's feet, and then she goes by herself. Home again, she waits to be asked; and out on the river
             // she lies still for as long as they like.
-            if (!boatOut && idles > 2.5f) Around_();
+            if (!boatOut && idles > Waits) Out_();
         }
 
         void Sail(float dt)
@@ -208,7 +229,7 @@ namespace Lucid.Art
             {
                 var to = course[0] - spot;
                 var last = course.Count == 1;
-                // The stick asks for more; along the way around she goes with the river.
+                // The stick and a hand on an oar ask for more.
                 var may = docks ? Docks : idles < 0.2f ? Rows : Drifts;
                 if (docks) turnTo = HomeYaw;
                 else if (to.sqrMagnitude > 0.04f) turnTo = Heading(to);
@@ -233,28 +254,12 @@ namespace Lucid.Art
             boatYaw = Mathf.MoveTowardsAngle(boatYaw, turnTo, Turns * dt * (docks ? 1f : Mathf.Clamp01(0.25f + flow.magnitude / Drifts)));
         }
 
-        /// What one hears and sees of it: rings where she parts the water, a dip now and then, a knock of old wood.
+        /// The stars come onto the water. What the oars do, and how it sounds, is in `Row`.
         void Lap(float dt)
         {
             // The stars come onto the water as she leaves the bank. Seen from the quay it stays the river he painted.
             var out_ = Afloat ? Smooth(3f, 16f, (spot - HomeSpot).magnitude) : 0f;
             reflects = Afloat ? Mathf.MoveTowards(reflects, out_, dt * 0.25f) : 0f;
-            if (!Afloat) return;
-            var ahead = flow.sqrMagnitude > 0.0025f ? flow.normalized : Vector2.zero;
-            dips -= dt * flow.magnitude;
-            if (dips < 0f && ahead != Vector2.zero)
-            {
-                dips = Chance(1.5f, 2.4f);
-                var side = W(-ahead.y, ahead.x) * (chance.Next(2) * 2 - 1);
-                Vector2 at = spot + ahead * 0.9f + side * 0.9f;
-                Ring(V(at.x, Water, at.y), 0.35f);
-                Splash(V(at.x, Water, at.y), 0.16f, 0.72f);
-            }
-            knocks -= dt;
-            if (knocks > 0f) return;
-            knocks = Chance(7f, 15f);
-            var c = Clip("tap-" + chance.Next(2));
-            if (c != null) say?.Invoke(c, boats[0].at.position, 0.12f, Chance(0.42f, 0.55f), 1.4f);
         }
 
         // ---- the stars on the water ----
@@ -295,7 +300,9 @@ namespace Lucid.Art
 
         void LeaveBoat()
         {
-            hasBoat = Afloat = boatOut = docks = false;
+            hasBoat = Afloat = boatOut = docks = ashore = false;
+            rowed = 0f;
+            oars.Clear();
             course.Clear();
             bright.Clear();
             spot = HomeSpot;

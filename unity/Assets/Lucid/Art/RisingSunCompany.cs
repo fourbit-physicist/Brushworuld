@@ -61,7 +61,8 @@ namespace Lucid.Art
 
         // ---- the hare ----
 
-        Transform hare, hareHead, hareLids;
+        Transform hare, hareHead;
+        ArtLids hareLids;
         readonly Transform[] hareEars = new Transform[2], hareHind = new Transform[2];
         ArtTouch.Soft hareSoft;
         float hareCalm, hareYaw = 200f, hareRest, hareWash = 7f, hareFold;
@@ -124,8 +125,7 @@ namespace Lucid.Art
                 }
                 m.Ball("rs-harenose", V(0f, 0.002f, 0.1005f), V(0.0065f, 0.0045f, 0.004f), 0, 0f, false, 4, 7);
             }, hareHead);
-            hareLids = Pivot(hareHead, "Lids", V(0f, eye.center.y + eye.size * 0.95f, eye.center.z));
-            Later("Lids", Vector3.zero, m => { foreach (var side in new[] { -1f, 1f }) m.Ball("rs-hare", V(side * eye.center.x, -eye.size * 0.95f, 0f), Vector3.one * (eye.size * 1.09f), 0, 0f, false, 6, 10); }, hareLids);
+            hareLids = new ArtLids(hareHead, eye, "rs-harepale", "rs-pupil", Later);
             for (var i = 0; i < 2; i++)
             {
                 var side = i == 0 ? -1f : 1f;
@@ -193,9 +193,7 @@ namespace Lucid.Art
                 hareEars[i].localRotation = Quaternion.Euler(Mathf.Lerp(-12f, -82f, hareFold), side * turns * (1f - hareFold), -side * Mathf.Lerp(10f, 3f, hareFold));
             }
             var shut = Mathf.Max(hareCalm * 1.1f, Mathf.Repeat(clock, 6.1f) < 0.14f ? 1f : 0f);
-            hareLids.localScale = V(1f, Mathf.Max(0.02f, Mathf.Lerp(hareLids.localScale.y, Mathf.Clamp01(shut), dt > 0f ? 1f - Mathf.Exp(-dt * 14f) : 1f)), 1f);
-            // Open, they are not there at all: squashed flat they would be a thin line over each eye.
-            if (hareLids.childCount > 0) hareLids.GetChild(0).gameObject.SetActive(hareLids.localScale.y > 0.06f);
+            hareLids.Follow(shut, dt);
         }
 
         // ---- the snails ----
@@ -217,18 +215,26 @@ namespace Lucid.Art
                     for (var k = 0; k < 34; k++)
                     {
                         Vector3 At(int n) { float a = n * 0.40f, r = 0.0150f * (1f - n / 36f), q = r / 0.0168f; return V(side * 0.0107f * Mathf.Sqrt(Mathf.Max(0f, 1f - q * q)), 0.0185f + Mathf.Sin(a) * r, -0.003f + Mathf.Cos(a) * r); }
-                        m.Limb("rs-hare", At(k), At(k + 1), 0.0010f, 0.0010f, Vector3.zero, 5);
+                        // Each piece goes a little way into the next, for their ends are open.
+                        Vector3 a = At(k), b = At(k + 1), more = (b - a).normalized * 0.0004f;
+                        m.Limb("rs-hare", a - more, b + more, 0.0010f, 0.0010f, Vector3.zero, 5);
                     }
             }, s.at);
             s.soft = Pivot(s.at, "Body", Vector3.zero);
             Later("Body", Vector3.zero, m =>
             {
-                m.Limb("rs-snailsoft", V(0f, 0.003f, -0.030f), V(0f, 0.005f, 0.026f), 0.0025f, 0.0068f, V(0f, 0.001f, 0f), 8);
-                m.Limb("rs-snailsoft", V(0f, 0.005f, 0.024f), V(0f, 0.011f, 0.037f), 0.0066f, 0.0050f, Vector3.zero, 8);
+                // One soft body, closed all around: a pointed tail, the foot, the neck and a blunt head.
+                new ArtHide()
+                    .Limb(V(0f, 0.0018f, -0.034f), V(0f, 0.0045f, 0.020f), 0.0014f, 0.0064f, 0.006f)
+                    .Limb(V(0f, 0.0045f, 0.018f), V(0f, 0.0092f, 0.035f), 0.0062f, 0.0046f, 0.006f)
+                    .Ball(V(0f, 0.0098f, 0.0375f), V(0.0052f, 0.0046f, 0.0056f), 0.005f)
+                    .Skin(m, 0.0020f, _ => "rs-snailsoft");
                 foreach (var side in new[] { -1f, 1f })
                 {
-                    m.Limb("rs-snailsoft", V(side * 0.002f, 0.013f, 0.037f), V(side * 0.007f, 0.026f, 0.043f), 0.0010f, 0.0008f, Vector3.zero, 5);
-                    m.Ball("rs-iron", V(side * 0.007f, 0.0265f, 0.043f), Vector3.one * 0.0015f, 0, 0f, false, 4, 6);
+                    // The long feelers grow out of the head and carry the eyes; the short ones feel the way.
+                    m.Limb("rs-snailsoft", V(side * 0.0022f, 0.0110f, 0.0375f), V(side * 0.0070f, 0.0262f, 0.0430f), 0.0014f, 0.0009f, Vector3.zero, 7);
+                    m.Ball("rs-iron", V(side * 0.0070f, 0.0265f, 0.0431f), Vector3.one * 0.0014f, 0, 0f, false, 7, 10);
+                    m.Limb("rs-snailsoft", V(side * 0.0020f, 0.0085f, 0.0410f), V(side * 0.0036f, 0.0072f, 0.0475f), 0.0010f, 0.0006f, Vector3.zero, 6);
                 }
             }, s.soft);
             s.shell = touch.Add("snail", s.at, V(0f, 0.016f, -0.008f), V(0f, 0.016f, 0.008f), 0.012f);

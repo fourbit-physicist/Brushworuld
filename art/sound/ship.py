@@ -15,7 +15,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, os.environ.get("LUCID_BAND", str(HERE.parents[1] / "music")))
 import numpy as np
 import soundfile as sf
-from scipy.signal import butter, fftconvolve, resample_poly, sosfilt
+from scipy.signal import butter, fftconvolve, resample_poly, sosfilt, sosfiltfilt
 from band import REC, SR, Player, Tape, midi as M
 
 OUT = Path(os.environ.get("LUCID_OUT") or HERE.parents[1] / "unity" / "Assets" / "Lucid" / "Art" / "Resources" / "LucidArtSound")
@@ -46,6 +46,49 @@ def two_ears(x, seconds):
     """One microphone at two different moments, so the two ears never hear the same gust."""
     m = int(seconds * SR)
     return np.stack([x[:len(x) - m], x[m:]], 1)
+
+
+def calm(x, over=1.6):
+    """Holds down whatever is suddenly louder than what goes on around it, such as a slap against wood."""
+    def level(hz):
+        return np.sqrt(np.maximum(sosfiltfilt(butter(1, hz, "low", fs=SR, output="sos"), (x ** 2).mean(1)), 1e-12))
+    return x * np.minimum(1, over * level(.25) / level(12))[:, None]
+
+
+def lapping(x, seconds=41, join=1.0):
+    """Goes on from a few seconds of it: pieces laid over one another in no order, two at a time, each a little turned to the other ear."""
+    r = np.random.default_rng(1)
+    out = np.zeros((int((seconds + 6) * SR), 2))
+    for layer in range(2):
+        t, last = -r.uniform(0, 2), None
+        while t < seconds + 5:
+            long_ = r.uniform(2.4, 3.6)
+            start = r.uniform(0, len(x) / SR - long_)
+            if last is not None and abs(start - last) < .8:
+                continue
+            last = start
+            n, j = int(long_ * SR), int(join * SR)
+            w = np.ones(n)
+            w[:j] = np.sin(np.linspace(0, np.pi / 2, j))
+            w[-j:] = np.cos(np.linspace(0, np.pi / 2, j))
+            piece = x[int(start * SR):int(start * SR) + n] * w[:, None]
+            if layer:
+                piece = piece[:, ::-1] * .7
+            i = int(t * SR)
+            a, b = max(0, -i), min(n, len(out) - i)
+            if b > a:
+                out[i + a:i + b] += piece[a:b]
+            t += long_ - join
+    return round_again(out, 5)
+
+
+def oar(x, start, long_=1.5):
+    """A blade drawn through still water: it comes, and it goes, with no knock at either end."""
+    n = int(long_ * SR)
+    t = np.linspace(0, 1, n)
+    y = calm(x, 1.1)[int(start * SR):int(start * SR) + n]
+    y = low(np.tanh(y / (2.2 * np.sqrt((y ** 2).mean()))), 2600)
+    return y * (np.sin(np.pi * t ** .62) ** 1.6)[:, None]
 
 
 def round_again(x, lap):
@@ -297,6 +340,55 @@ def coat(seed):
     return low(high(x, 700), 4200, 2) * np.sin(np.pi * np.linspace(0, 1, n)) ** 1.4
 
 
+def water():
+    return calm(high(load(FOUND / "1444/1444.ogg", False)[int(.1 * SR):int(8.8 * SR)], 400), 1.3)
+
+
+def quiet_river():
+    return calm(calm(lapping(water()), 1.3), 1.3)
+
+
+#: Where in `quiet_river` a small wave can be cut, and how long: of 76 tried, those that hear.swift takes for water and never for steps.
+WAVES = ((32, 1.7), (24, 2.6), (9, 2.6), (25, 1.7), (27, 2.6), (20, 1.7), (31, 2.6), (18, 1.7), (2, 2.6))
+
+
+def lake(seconds=83):
+    """A still lake at night: long quiet, and now and then a small wave that comes up against the bank and runs back. No two come evenly,
+    since anything even is heard as steps."""
+    r = np.random.default_rng(7)
+    x = low(quiet_river(), 2600)
+    out = np.zeros((int(seconds * SR), 2))
+    t, turn = 1.0, []
+    while t < seconds - 6:
+        turn = turn or list(r.permutation(len(WAVES)))
+        start, long_ = WAVES[turn.pop()]
+        n = int(long_ * SR)
+        wave = x[int(start * SR):int(start * SR) + n] * (np.sin(np.pi * np.linspace(0, 1, n) ** .7) ** 2)[:, None]
+        i = int(t * SR)
+        out[i:i + n] += wave / np.sqrt((wave ** 2).mean()) * r.uniform(.4, 1) * r.uniform(.7, 1, 2)
+        t += long_ + r.uniform(.4, 5.5)
+    # Between them hardly anything.
+    still = np.tile(low(x, 1200), (3, 1))[:len(out)]
+    return round_again(out + .04 * still / np.sqrt((still ** 2).mean()), 3)
+
+
+def flop(seed, many=650, mid=2200):
+    """A fish that jumps and falls back: the water it opens, then a cloud of small bubbles. Bursts of noise were heard as shots."""
+    r = np.random.default_rng(seed)
+    n = int(1.5 * SR)
+    out = np.zeros(n)
+    for _ in range(many):
+        at = min(1.2, .012 + r.exponential(.11)) if r.random() > .08 else r.uniform(.25, 1)
+        hz = np.exp(r.normal(np.log(mid), .6))
+        i = int(at * SR)
+        t = np.arange(min(int(min(.12, 14 / hz) * SR), n - i)) / SR
+        out[i:i + len(t)] += (600 / hz) ** .7 * r.uniform(.2, 1) * np.exp(-at / .35) * np.sin(2 * np.pi * hz * (t + r.uniform(0, 3) * t * t) + r.uniform(0, 6)) * np.exp(-t * hz * .30) * np.minimum(1, t * hz * 1.5)
+    t = np.arange(int(.16 * SR)) / SR
+    i = int(.05 * SR)
+    out[i:i + len(t)] += .7 * np.abs(out).max() * np.sin(2 * np.pi * (230 * t + 900 * t * t)) * np.exp(-t / .045) * np.minimum(1, t / .008)
+    return out
+
+
 def dip(seed):
     """Fingers going into still water: a small push and a few bubbles."""
     r = np.random.default_rng(seed)
@@ -493,8 +585,18 @@ def main():
         for i, (a, b) in enumerate(((.10, 1.60), (1.70, 2.90))):
             write(f"hinge-{i}", eased(high(found("3205", a, b), 90), off=.15), peak=.5)
     if wanted("river"):
-        # Water under a pontoon, where it is liveliest, without the rumble below it.
-        write("river", round_again(high(load(FOUND / "1444/1444.ogg", False)[26 * SR:72 * SR], 110), 5), .10)
+        # Water under a pontoon, from its first seconds only. After those it slaps the wood, and that is heard as somebody
+        # walking (hear.swift says so too).
+        write("river", quiet_river(), .10)
+    if wanted("lake"):
+        # The Rhone at night is as still as a lake here: lapping, and quiet between.
+        write("lake", lake(), peak=.42)
+    if wanted("flop"):
+        for i in range(3):
+            write(f"flop-{i}", eased(flop(171 + i), off=.2), peak=.5)
+    if wanted("oar"):
+        for i, start in enumerate((1.3, 5.5, 7.0)):
+            write(f"oar-{i}", oar(high(water(), 500), start), peak=.5)
     if wanted("waterfall"):
         write("waterfall", waterfall(), .11)
     if wanted("lute"):

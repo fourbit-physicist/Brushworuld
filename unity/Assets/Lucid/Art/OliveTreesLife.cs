@@ -94,12 +94,15 @@ namespace Lucid.Art
             {
                 // As long as a thumb joint: a blunt head, a gray body, and clear wings folded like a roof.
                 m.Ball("ot-cicada", V(0f, 0.004f, 0.002f), V(0.0068f, 0.0060f, 0.0150f), i, 0.12f, false, 8, 12);
-                m.Ball("ot-cicadapale", V(0f, 0.005f, 0.015f), V(0.0082f, 0.0054f, 0.0048f), i, 0.1f, false, 7, 10);
+                // The head is joined to the wings by broad shoulders, and has a ridged brow: alone it would look like a bowl.
+                m.Ball("ot-cicada", V(0f, 0.0066f, 0.0095f), V(0.0090f, 0.0074f, 0.0062f), i, 0.04f, false, 9, 14);
+                m.Ball("ot-cicadapale", V(0f, 0.0060f, 0.0160f), V(0.0080f, 0.0050f, 0.0044f), i, 0.04f, false, 9, 14);
+                m.Ball("ot-cicada", V(0f, 0.0062f, 0.0196f), V(0.0030f, 0.0032f, 0.0022f), 0, 0f, false, 7, 10);
                 foreach (var side in new[] { -1f, 1f })
                 {
                     m.Ball("ot-rust", V(side * 0.0082f, 0.0060f, 0.0165f), V(0.0022f, 0.0022f, 0.0022f), 0, 0f, false, 5, 8);
                     m.Grid("ot-wing", 8, 3, (u, v) => V(side * (0.0004f + (0.0075f + 0.0040f * Mathf.Sin(u * 2.6f)) * v), 0.0125f - 0.0100f * v * v - 0.002f * u, 0.011f - 0.043f * u), (u, v) => new Vector2(u * 0.2f, v * 0.06f), p => V(side, 1f, 0f));
-                    for (var k = 0; k < 4; k++) m.Limb("ot-ink", V(side * (0.0012f + 0.0018f * k), 0.0128f - 0.0010f * k, 0.010f), V(side * (0.0010f + 0.0026f * k), 0.0110f - 0.0018f * k, -0.028f + 0.003f * k), 0.0004f, 0.0003f, Vector3.zero, 4);
+                    for (var k = 0; k < 4; k++) m.Limb("ot-ink", V(side * (0.0012f + 0.0018f * k), 0.0128f - 0.0010f * k, k == 0 ? 0.0085f : 0.010f), V(side * (0.0010f + 0.0026f * k), 0.0110f - 0.0018f * k, -0.028f + 0.003f * k), 0.0004f, 0.0003f, Vector3.zero, 4);
                     for (var k = 0; k < 3; k++) m.Limb("ot-ink", V(side * 0.004f, 0.002f, 0.010f - k * 0.006f), V(side * 0.013f, -0.004f, 0.013f - k * 0.009f), 0.0007f, 0.0005f, V(0f, 0.003f, 0f), 4);
                 }
             }, s.at);
@@ -206,7 +209,8 @@ namespace Lucid.Art
         // ---- the young goat ----
 
         Transform kid, kidNeck, kidJaw, kidTail;
-        readonly Transform[] kidEars = new Transform[2], kidLids = new Transform[1];
+        readonly Transform[] kidEars = new Transform[2];
+        ArtLids kidLids;
         ArtTouch.Soft kidBack, kidHead;
         float kidCalm, kidYaw = 330f, kidLean, kidHop, kidHopWait = 11f;
         public float KidCalm => kidCalm;
@@ -259,8 +263,7 @@ namespace Lucid.Art
                     new ArtHide().Limb(V(side * 0.0125f, -0.0125f, 0.1300f), V(side * 0.0065f, -0.0195f, 0.1330f), 0.0026f, 0.0013f, 0.001f).Skin(m, 0.0011f, _ => "ot-pupil");
                 }
             }, kidNeck);
-            kidLids[0] = Pivot(kidNeck, "Lids", V(0f, eye.center.y + eye.size * 0.95f, eye.center.z));
-            Later("Lids", Vector3.zero, m => { foreach (var side in new[] { -1f, 1f }) m.Ball("ot-goatrust", V(side * eye.center.x, -eye.size * 0.95f, 0f), Vector3.one * (eye.size * 1.09f), 0, 0f, false, 6, 10); }, kidLids[0]);
+            kidLids = new ArtLids(kidNeck, eye, "ot-goatrust", "ot-pupil", Later);
             kidJaw = Pivot(kidNeck, "Jaw", V(0f, -0.030f, 0.030f));
             Later("Jaw", Vector3.zero, m => new ArtHide().Limb(V(0f, -0.004f, 0f), V(0f, -0.016f, 0.074f), 0.024f, 0.017f, 0.02f).Skin(m, 0.0070f, p => "ot-goat").Fur(m, 220, 0.020f, 0.0045f, 115, p => "ot-goat", p => V(0f, -0.6f, -1f), null, 0.10f), kidJaw);
             for (var i = 0; i < 2; i++)
@@ -297,8 +300,7 @@ namespace Lucid.Art
             kidJaw.localRotation = Quaternion.Euler(5f * Mathf.Abs(Mathf.Sin(clock * 5.2f)) * (1f - kidLean), 4f * Mathf.Sin(clock * 5.2f), 0f);
             var blink = Mathf.Max(kidLean, Smooth(0.985f, 0.998f, Mathf.Sin(clock * 0.9f)));
             // Open, they are gone: pressed flat they lay over each eye like a frown.
-            kidLids[0].gameObject.SetActive(blink > 0.04f);
-            kidLids[0].localScale = V(1f, Mathf.Max(0.04f, blink), 1f);
+            kidLids.Set(blink);
             for (var i = 0; i < 2; i++) kidEars[i].localRotation = Quaternion.Euler(0f, 0f, (i == 0 ? -1f : 1f) * (-22f * kidLean + 10f * heeds + 14f * Smooth(0.93f, 1f, Mathf.Sin(clock * 1.7f + i * 2f))));
             kidTail.localRotation = Quaternion.Euler(0f, 26f * Mathf.Sin(clock * 15f) * Mathf.Max(kidCalm, 0.6f * Smooth(0.7f, 0.9f, Mathf.Sin(clock * 0.6f))), 0f);
         }

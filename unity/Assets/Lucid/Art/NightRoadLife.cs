@@ -386,7 +386,8 @@ namespace Lucid.Art
 
         // ---- the little owl ----
 
-        Transform owl, owlHead, owlLids;
+        Transform owl, owlHead;
+        ArtLids owlLids;
         ArtTouch.Soft owlSoft;
         float owlTurn, owlCalm, owlBob, owlCall = 9f;
         public Vector3 OwlAt => owl.position;
@@ -434,8 +435,7 @@ namespace Lucid.Art
                 // The beak: out of the feathers between the eyes, over, and down to a hooked tip.
                 m.Loft("nr-owlbeak", new[] { V(0f, 0.0215f, 0.0440f), V(0f, 0.0180f, 0.0545f), V(0f, 0.0110f, 0.0605f), V(0f, 0.0035f, 0.0610f), V(0f, -0.0025f, 0.0575f) }, new[] { W(0.0058f, 0.0050f), W(0.0056f, 0.0052f), W(0.0045f, 0.0045f), W(0.0027f, 0.0029f), W(0.0004f, 0.0005f) }, V(0f, -1f, 0.35f), 12, 4);
             }, owlHead);
-            owlLids = Pivot(owlHead, "Lids", V(0f, eye.center.y + eye.size * 0.95f, eye.center.z));
-            Made("Lids", Vector3.zero, m => { foreach (var side in new[] { -1f, 1f }) m.Ball("nr-owl", V(side * eye.center.x, -eye.size * 0.95f, 0f), Vector3.one * (eye.size * 1.09f), 0, 0f, false, 6, 10); }, owlLids);
+            owlLids = new ArtLids(owlHead, eye, "nr-owlpale", "nr-pupil", (name, at, shape, under) => Made(name, at, shape, under));
             owlSoft = touch.Add("owl", owl, V(0f, 0.06f, 0f), V(0f, 0.20f, 0f), 0.068f);
         }
 
@@ -453,9 +453,7 @@ namespace Lucid.Art
             owlHead.localPosition = V(0f, 0.180f + 0.018f * bob, 0.004f);
             owlHead.localRotation = Quaternion.Euler(there && far < 3f ? -14f : 0f, owlTurn, 12f * bob + 9f * owlCalm * Mathf.Sin(clock * 0.8f));
             var shut = Mathf.Max(owlCalm * 1.1f, Mathf.Repeat(clock, 4.3f) < 0.16f ? 1f : 0f);
-            owlLids.localScale = V(1f, Mathf.Max(0.02f, Mathf.Lerp(owlLids.localScale.y, Mathf.Clamp01(shut), dt > 0f ? 1f - Mathf.Exp(-dt * 14f) : 1f)), 1f);
-            // Open, they are gone: pressed flat they were a line over each eye, like a drawn brow.
-            if (owlLids.childCount > 0) owlLids.GetChild(0).gameObject.SetActive(owlLids.localScale.y > 0.06f);
+            owlLids.Follow(shut, dt);
             owlCall -= dt;
             if (owlCall > 0f || ctx.play == null) return;
             owlCall = Chance(16f, 38f);
@@ -633,7 +631,7 @@ namespace Lucid.Art
             sparks.Clear();
             inWay.Clear();
             horse = null;
-            cart = owl = owlHead = owlLids = hung_ = earthlight = heart = little = wheelLeft = wheelRight = null;
+            cart = owl = owlHead = hung_ = earthlight = heart = little = wheelLeft = wheelRight = null;
             moonSeen = starSeen = pace = rolled = gait = owlCalm = owlBob = owlTurn = 0f;
         }
 

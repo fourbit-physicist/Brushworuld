@@ -124,12 +124,15 @@ namespace LucidArtEditor
             Debug.Log("LUCID land: long steps: " + string.Join("; ", world.Long));
             Debug.Log("LUCID land: memory was swept " + (GC.CollectionCount(0) - swept) + " times while it grew");
 
+            // Where the left hand is, when it is not simply held in front.
+            Func<Vector3> holds = null;
             void Hands()
             {
                 var h = host.Head;
                 at.Left.Tracked = at.Right.Tracked = true;
                 at.Left.Origin = h.position + h.right * -0.24f - Vector3.up * 0.42f + h.forward * 0.42f;
                 at.Left.Direction = h.forward;
+                if (holds != null) at.Left.Origin = holds();
             }
             void Point(Vector3 to)
             {
@@ -331,6 +334,20 @@ namespace LucidArtEditor
                         Is("one gets into the boat " + how + ", " + Astray().ToString("0.00") + " m from its spot", world.Stage.Afloat && Astray() < 0.3f);
                         Point(host.Head.position + host.Head.up * 9f);
                     }
+                    // On foot: from the bank over the plank to the boat's spot, and back ashore, all by the stick.
+                    var painted = world.Stage.Place.Root;
+                    var no = host.Refused;
+                    Put(painted.TransformPoint(new Vector3(-1.35f, river.Ground(-1.35f, 15.2f), 15.2f)), painted.TransformPoint(river.PlankFoot));
+                    Walk(() => Vector2.Distance(Here(), new Vector2(painted.TransformPoint(river.PlankFoot).x, painted.TransformPoint(river.PlankFoot).z)) < 0.15f, 20f);
+                    var crossed = false;
+                    Turn(Boards());
+                    Walk(() => { crossed |= river.OnTheWay; return world.Stage.Afloat; }, 20f);
+                    Is("one walks over the plank into the boat, " + Astray().ToString("0.00") + " m from its spot; " + (host.Refused - no) + " steps refused", In() && crossed && world.Stage.Afloat && river.Moored && Astray() < 0.3f && host.Refused == no);
+                    Turn(painted.TransformPoint(river.PlankFoot));
+                    Walk(() => !world.Stage.Afloat && !river.OnTheWay && painted.InverseTransformPoint(host.Head.position).z < 18.2f, 20f);
+                    var ashore = painted.InverseTransformPoint(host.Head.position);
+                    Is("and back over it onto the bank, not out of the painting; " + (host.Refused - no) + " steps refused", In() && !world.Stage.Afloat && river.Open(ashore.x, ashore.z) && host.Refused == no);
+                    Put(quay, Boards());
                     Aboard("by its ring, seen from the quay");
                     var from = Here();
                     var refused = host.Refused;
@@ -347,6 +364,19 @@ namespace LucidArtEditor
                     host.Put(new Vector3(Here().x + 3f, host.Rig.position.y, Here().y), host.Head.eulerAngles.y);
                     Rest(72);
                     Is("a headset that jumps three meters on the river is set back in the boat, " + Astray().ToString("0.00") + " m from its spot", In() && world.Stage.Afloat && Astray() < 0.3f);
+                    // The left hand has the map everywhere else.
+                    holds = () => river.Grip(0);
+                    Rest(3);
+                    at.Left.Grip = 1f;
+                    Rest(6);
+                    Is("a hand that closes on the left oar does not take the map out", river.OarsOut >= 1f && !world.Map.Open);
+                    at.Left.Grip = 0f;
+                    holds = null;
+                    Rest(6);
+                    at.Left.Grip = 1f; Tick(); at.Left.Grip = 0f; Tick();
+                    var out_ = world.Map.Open;
+                    at.Left.Grip = 1f; Tick(); at.Left.Grip = 0f; Tick();
+                    Is("and closed on nothing it does, and puts it away", out_ && !world.Map.Open);
                     Turn(world.Stage.Place.Root.TransformPoint(new Vector3(0f, 0f, 90f)));
                     See("90-rhone-afloat");
                     Turn(quay);

@@ -431,9 +431,9 @@ namespace Lucid.Art
             now.gazing = at.EyesSeen;
             now.gazeOrigin = at.LookFrom;
             now.gazeDirection = at.LookWay;
-            // A squeeze of the left hand takes the map out and puts it away.
+            // A squeeze of the left hand takes the map out and puts it away, unless it closes on an oar.
             var grips = at.Left.Tracked && at.Left.Grip > 0.6f;
-            if (grips && !gripped) { map.Open = !map.Open; told = true; }
+            if (grips && !gripped && !(stage != null && stage.AtOar(at.Left.Origin))) { map.Open = !map.Open; told = true; }
             gripped = at.Left.Tracked && at.Left.Grip > (gripped ? 0.35f : 0.6f);
         }
 

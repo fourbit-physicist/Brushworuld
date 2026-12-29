@@ -115,7 +115,8 @@ namespace Lucid.Art
             var goal = Stroll[p.next];
             var to = goal - p.where;
             var me = W(feet.x, feet.z) - p.where;
-            var met = me.magnitude < 2.6f || p.his.heed > 0f || p.hers.heed > 0f;
+            // And they stand and watch a boat go out.
+            var met = me.magnitude < 2.6f || p.his.heed > 0f || p.hers.heed > 0f || Afloat && me.magnitude < 24f;
             p.wait -= met ? 0f : dt;
             if (to.magnitude < 0.12f)
             {
@@ -570,10 +571,10 @@ namespace Lucid.Art
             f.puff = Mathf.MoveTowards(f.puff, 0f, dt * 1.6f);
             if (f.call < 0f && ext == 0f)
             {
-                f.call = Chance(5f, 12f);
+                f.call = Chance(12f, 32f);
                 f.puff = 1f;
                 var c = Clip("frog-" + chance.Next(3));
-                if (c != null && there) ctx.play?.Invoke(c, f.at.position, 0.5f, 1.12f - 0.16f * Hash((int)(f.seed * 10f), 1, 75), 1.4f);
+                if (c != null && there) ctx.play?.Invoke(c, f.at.position, 0.35f, 1.12f - 0.16f * Hash((int)(f.seed * 10f), 1, 75), 1.4f);
             }
             f.throat.localScale = Vector3.one * (1f + 0.08f * Mathf.Sin(clock * 9f + f.seed) + 0.9f * Smooth(0f, 0.6f, f.puff) * (0.7f + 0.3f * Mathf.Sin(clock * 24f)));
         }
@@ -734,7 +735,7 @@ namespace Lucid.Art
                 {
                     var tip = V(heronAt.x, Water, heronAt.z) + Quaternion.Euler(0f, heronYaw, 0f) * V(0f, 0f, 0.55f);
                     Ring(tip, 0.8f);
-                    Splash(tip, 0.45f, 1.3f);
+                    Splash(tip, 0.25f, 1.3f);
                 }
                 if (heronStrike <= 0f) heronStrike = Chance(9f, 18f);
                 var step = Mathf.PerlinNoise(clock * 0.11f, 8f) > 0.56f && heronWary < 0.2f ? 1f : 0f;
@@ -773,7 +774,7 @@ namespace Lucid.Art
 
         void MakeFish(int i)
         {
-            var f = new Fish { seed = i * 2.09f, wait = 5f + 6f * i, at = Pivot(living, "Fish", V(0f, Water - 1f, 30f)) };
+            var f = new Fish { seed = i * 2.09f, wait = 9f + 37f * i, at = Pivot(living, "Fish", V(0f, Water - 1f, 30f)) };
             Made("Fish", Vector3.zero, m =>
             {
                 Vector3[] line = { V(0f, 0f, -0.10f), V(0f, 0f, -0.06f), V(0f, 0.004f, 0.01f), V(0f, 0.002f, 0.07f), V(0f, 0f, 0.105f) };
@@ -842,9 +843,11 @@ namespace Lucid.Art
                     f.at.localRotation = Quaternion.LookRotation(f.to - f.from + Vector3.up * (2.2f * (1f - 2f * k)));
                     if (k < 1f) continue;
                     Ring(f.to, 1f);
-                    Splash(f.to, 0.75f, 1f);
+                    var c = Clip("flop-" + chance.Next(3));
+                    if (c != null) say?.Invoke(c, root.TransformPoint(f.to), 0.8f, Chance(0.88f, 1.08f), 3f);
                     f.jump = -1f;
-                    f.wait = Chance(11f, 26f);
+                    // Now and then, and never evenly: it is a quiet night.
+                    f.wait = Chance(60f, 150f);
                 }
                 if (f.at.gameObject.activeSelf) f.at.gameObject.SetActive(false);
                 f.wait -= dt;
@@ -1020,12 +1023,13 @@ namespace Lucid.Art
             Amble(dt);
             Rock(ctx, there);
             Lap(dt);
+            Row(ctx, there, dt);
             Fling(ctx, there);
             foreach (var f in frogs) Hop(f, ctx, there);
             Wade(ctx, there);
             Swim(ctx, there);
             Shine(dt);
-            touch.Taken = stones.Exists(o => o.thing.Held) || frogs.Exists(o => o.hand >= 0);
+            touch.Taken = stones.Exists(o => o.thing.Held) || frogs.Exists(o => o.hand >= 0) || oars.Exists(o => o.hand >= 0);
             Blob(0, Couple + Vector3.up * 0.2f, 0.42f);
             Blob(1, heronAt, heronFly >= 0f ? 0f : 0.10f);
             if (there) Hear(ctx);
@@ -1055,7 +1059,7 @@ namespace Lucid.Art
 
         protected override IEnumerable<string> Voices()
         {
-            foreach (var one in new[] { "air", "crickets", "river", "frogs", "cafe-music", "tap-0", "tap-1", "frog-0", "frog-1", "frog-2", "dip-0", "dip-1", "dip-2" }) yield return one;
+            foreach (var one in new[] { "air", "crickets", "lake", "frogs", "cafe-music", "tap-0", "tap-1", "frog-0", "frog-1", "frog-2", "dip-0", "dip-1", "dip-2", "oar-0", "oar-1", "oar-2", "flop-0", "flop-1", "flop-2" }) yield return one;
             foreach (var one in new[] { "coat-0", "coat-1", "coat-2", "coat-3" }) yield return one;
             for (var i = 0; i < 8; i++) foreach (var one in new[] { "path-", "stone-" }) yield return one + i;
         }
@@ -1099,7 +1103,7 @@ namespace Lucid.Art
                 listening = true;
                 wind = Begin(ctx, "air", null, 0f);
                 night = Begin(ctx, "crickets", V(6f, 0.4f, -16f), 6f);
-                lap = Begin(ctx, "river", Brink(), 2.4f);
+                lap = Begin(ctx, "lake", Brink(), 2.4f);
                 chorus = Begin(ctx, "frogs", V(17f, Water + 0.1f, 8f), 5f);
                 town = Begin(ctx, "cafe-music", V(-36f, 2f, 44f), 6f);
                 Shod(Clips("stone", 8), Clips("path", 8));
@@ -1109,9 +1113,11 @@ namespace Lucid.Art
             // Down on the bank the grass is all around; up on the quay it lies below. The crickets fall quiet while it blows.
             var blows = Blowing(ctx, under * (feet.y < -1.5f ? 1f : 0.45f));
             Lean(wind, (0.15f * ArtBreeze.Calm + 0.08f * blows) * under, 2f, dt);
-            Lean(night, 0.38f * (1f - 0.7f * blows) * under, 2f, dt);
-            Lean(lap, 0.75f * under, 2f, dt);
-            Lean(chorus, 0.42f * under, 2.5f, dt);
+            // The river lies as still as a lake: small waves against the bank, and quiet between them.
+            Lean(night, 0.24f * (1f - 0.7f * blows) * under, 2f, dt);
+            // Water against a hull belongs to the boat once she is out: on the bank there is only a breath of it, near the edge.
+            Lean(lap, (Afloat && boatOut ? 0.8f : 0.16f) * under, 2f, dt);
+            Lean(chorus, 0.22f * under, 2.5f, dt);
             Lean(town, 0.30f * under, 3f, dt);
             Step(ctx);
         }

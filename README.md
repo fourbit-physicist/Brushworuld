@@ -10,8 +10,9 @@ On the wall: Van Gogh's *The Starry Night*, *Café Terrace at Night*, *The Yello
 
 Two things to try first:
 
-- **The boat on the Rhône.** Step into the smaller boat by the bank. The river takes you out slowly and home again, and the
-  stars come onto the water around you.
+- **The boat on the Rhône.** Walk along the bank, past the couple, and over the plank into the boat. She rows you out to the
+  middle of the river and stays there as long as you like, with the stars above you and on the water around you. Take an oar to
+  row yourself, or point at the bank and click to go home.
 - **The land between Van Gogh's paintings.** Click the ring on the gallery's floor. His nine places stand on one land, and
   you can walk, ride a wagon, or point at the map to go from one to the next.
 

@@ -60,6 +60,7 @@ All CC0: free for any use. The names are here because the people who recorded th
 - `bell-0.ogg`: Church bell at one o'clock (3446), cut and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s3446.html>
 - `hinge-0.ogg`, `hinge-1.ogg`: Creaking door #2 (3205), cut and leveled. Joseph SARDIN & Axeline T., bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s3205.html>
 - `frog-0.ogg`, `frog-1.ogg`, `frog-2.ogg`, `frogs.ogg`: Frogs at night (0997), cut and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s0997.html>
+- `oar-0.ogg`, `oar-1.ogg`, `oar-2.ogg`: From water under a pontoon (1444), cut, calmed and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s1444.html>
 - `wheels-0.ogg`: G52-06-Buckboard Wagon (437077), one round of its loop, filtered and leveled. craigsmith, freesound.org. CC0 1.0. <https://freesound.org/people/craigsmith/sounds/437077/>
 - `hen-0.ogg`, `hen-1.ogg`, `hen-2.ogg`, `hen-3.ogg`: Hen lays #1 (0975), cut and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s0975.html>
 - `crunch-0.ogg`, `crunch-1.ogg`: Horse eats in a bucket (0620), cut and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s0620.html>
@@ -67,10 +68,11 @@ All CC0: free for any use. The names are here because the people who recorded th
 - `cafe-talk.ogg`: Made voices speaking lines written here, blended until no word is left; glasses from the Versilian Community Sample Library. CC0 1.0. <https://github.com/sgossner/VCSL>
 - `cafe-music.ogg`: Piano of VSCO 2 Community Edition, playing a waltz written here. Versilian Studios, Sam Gossner. CC0 1.0. <https://github.com/sgossner/VSCO-2-CE>
 - `piano.ogg`: Piano of VSCO 2 Community Edition, playing the opening of Erik Satie's first Gymnopedie (1888), itself in the public domain. Versilian Studios, Sam Gossner. CC0 1.0. <https://github.com/sgossner/VSCO-2-CE>
+- `lake.ogg`: Small waves cut from water under a pontoon (1444), calmed. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s1444.html>
 - `train.ogg`, `whistle-0.ogg`, `whistle-1.ogg`: Steam locomotive, passage (3009), cut and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s3009.html>
 - `grass-0.ogg`, `grass-1.ogg`, `grass-2.ogg`, `grass-3.ogg`, `grass-4.ogg`, `grass-5.ogg`, `grass-6.ogg`, `grass-7.ogg`: Steps in short grass (0854), cut and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s0854.html>
 - `path-0.ogg`, `path-1.ogg`, `path-2.ogg`, `path-3.ogg`, `path-4.ogg`, `path-5.ogg`, `path-6.ogg`, `path-7.ogg`: Steps on a mountain path (3216), cut and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s3216.html>
-- `river.ogg`: Water under a pontoon (1444), cut and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s1444.html>
+- `river.ogg`: Water under a pontoon (1444), cut, calmed and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s1444.html>
 - `wheat.ogg`: Wind in tall grass (0908), with a dry hiss made in code laid under it. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s0908.html>
 - `trees.ogg`: Wind in trees (0904), cut and leveled. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s0904.html>
 - `air.ogg`: Wind in trees (0904), two moments of it, one for each ear. Joseph SARDIN, bigsoundbank.com. CC0 1.0. <https://bigsoundbank.com/sound-s0904.html>
@@ -86,7 +88,7 @@ Studios and Sam Gossner <https://github.com/sgossner/VSCO-2-CE>, and the Versili
 
 ## Made for this project
 
-The other 847 files were made here: materials and textures written from numbers in the code, sounds worked out from scratch,
+The other 850 files were made here: materials and textures written from numbers in the code, sounds worked out from scratch,
 and voices. The voices were made with Kokoro-82M (Apache-2.0, https://huggingface.co/hexgrad/Kokoro-82M) and are nobody's in particular.
 
 ## What the cards say

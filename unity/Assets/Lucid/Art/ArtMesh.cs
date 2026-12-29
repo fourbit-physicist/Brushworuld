@@ -490,9 +490,11 @@ namespace Lucid.Art
             Shell(dark, at.center, at.look, _ => r, _ => 0f, _ => 1.5f, 5, 18);
             // Darker toward its rim, where the lids' shadow falls on it.
             Shell(color, at.center, at.look, _ => r * 1.008f, _ => 0f, a => Open(a) + 0.03f, 8, 24, q => 0.02f - 0.62f * Mathf.SmoothStep(0f, 1f, (q - 0.40f) / 0.60f));
-            Shell(dark, at.center, at.look, _ => r * 1.014f, _ => 0f, a => Oval(a, pupil, on.square), 3, 28);
+            // The iris must not show through the pupil. Its faces are flat and lie lower than their corners, so it stands well clear
+            // of the iris; and a small one has fewer corners, since `Tri` leaves out a face too fine to matter.
+            Shell(dark, at.center, at.look, _ => r * 1.024f, _ => 0f, a => Oval(a, pupil, on.square), 3, r < 0.007f ? 14 : 28);
             // The light of the sky in it, high and a little to the front.
-            Shell(light, at.center, (at.look + new Vector3(0f, 0.34f, 0.28f) * edge).normalized, _ => r * 1.022f, _ => 0f, _ => 0.10f * edge * Mathf.Max(1f, 0.0052f / r), 1, 9);
+            Shell(light, at.center, (at.look + new Vector3(0f, 0.34f, 0.28f) * edge).normalized, _ => r * 1.034f, _ => 0f, _ => 0.10f * edge * Mathf.Max(1f, 0.0052f / r), 1, 9);
             // The wet edge of the lid, a thin line, heavier above.
             Shell(dark, at.center, at.look, _ => r * 1.020f, a => Open(a) - (Mathf.Sin(a) < 0f ? 0.045f : 0.015f), a => Open(a) + 0.06f, 1, 24);
             Shell(lid, at.center, at.look, q => r * (1.022f + 0.085f * Mathf.Sin(Mathf.Min(1f, q * 5f) * 1.5708f) - 0.30f * Mathf.Max(0f, q - 0.5f)), a => Open(a) + 0.02f, _ => 1.6f, 9, 24, q => -0.22f * Mathf.Max(0f, 1f - q * 4f));
@@ -518,6 +520,46 @@ namespace Lucid.Art
                 var out_ = ((one + three) * 0.5f - at.center).normalized;
                 Stroke(lid, one, two, three, Vector3.Cross(out_, (three - one).normalized), out_, r * 0.105f, new Vector2(one.z + Hash(k, ring, 64), one.y), (Hash(k, ring, 65) - 0.55f) * 0.55f);
             }
+        }
+
+        /// Half as wide as an eye is open, in angles: where the skin of the head meets the ball.
+        static float Edge(ArtHide.EyeAt at) => Mathf.Acos(Mathf.Min(at.skin > 0f ? at.skin : 0.55f, 0.95f));
+
+        /// Where the lids meet when they are shut: low, and at one height all along. On a ball that is a line that arches while the
+        /// lid is up and hangs like a smile when it is down. A straight one looks like an angry brow.
+        static float Seam(float edge) => -0.42f * edge;
+
+        /// How far a lid turns until all of it is inside the head: the upper one up, the lower one down.
+        public static float LidOpen(ArtHide.EyeAt at, bool upper)
+        {
+            var edge = Edge(at);
+            return upper ? -(edge + 0.15f + 0.42f * edge) : edge + 0.15f - 0.42f * edge + 0.06f;
+        }
+
+        /// A point on the ball of an eye, `x` to the side and `y` up from the way it looks, in angles. Turning a lid only adds to `y`.
+        static Vector3 OnEye(ArtHide.EyeAt at, float r, float x, float y)
+        {
+            var right = Vector3.Cross(Vector3.up, at.look).normalized;
+            var up = Vector3.Cross(at.look, right);
+            return at.center + r * (right * Mathf.Sin(x) + (at.look * Mathf.Cos(y) + up * Mathf.Sin(y)) * Mathf.Cos(x));
+        }
+
+        /// One lid, as it lies when the eye is shut; `ArtLids` turns it. The lower one goes a little way in under the upper. Fine
+        /// enough that its flat faces stay clear of the light in the eye.
+        public void Lid(ArtHide.EyeAt at, bool upper, string lid)
+        {
+            float edge = Edge(at), wide = edge + 0.15f, r = at.size * (upper ? 1.075f : 1.063f);
+            Vector2 Lies(float u, float v) => new Vector2(Mathf.Lerp(-wide, wide, u), upper ? Mathf.Lerp(Seam(edge), wide, v) : Mathf.Lerp(-wide, Seam(edge) + 0.06f, v));
+            Grid(lid, 16, 8, (u, v) => { var p = Lies(u, v); return OnEye(at, r, p.x, p.y); }, (u, v) => new Vector2(0.5f, 0.5f) + 0.3f * Lies(u, v), p => (p - at.center).normalized);
+        }
+
+        /// The dark line along the edge of the upper lid, half sunk into it.
+        public void LidLine(ArtHide.EyeAt at, string dark)
+        {
+            var edge = Edge(at);
+            Vector3 Along(int k) => OnEye(at, at.size * 1.060f, 0.88f * edge * (k / 5f - 1f), Seam(edge));
+            // Each piece goes a little way into the next, for their ends are open.
+            for (var k = 0; k < 10; k++) { Vector3 a = Along(k), b = Along(k + 1), more = (b - a) * 0.12f; Limb(dark, a - more, b + more, at.size * 0.032f, at.size * 0.032f, Vector3.zero, 5); }
         }
 
         /// A round limb from one point to another that narrows on the way and bows a little. Its ends are open:

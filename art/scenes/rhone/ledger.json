@@ -1004,7 +1004,120 @@
    "license": "CC0 1.0",
    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
    "source_url": "https://bigsoundbank.com/sound-s1444.html",
-   "attribution": "Water under a pontoon (1444), cut and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "attribution": "Water under a pontoon (1444), cut, calmed and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-lake",
+   "path": "Resources/LucidArtSound/lake.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s1444.html",
+   "attribution": "Small waves cut from water under a pontoon (1444), calmed. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-flop-0",
+   "path": "Resources/LucidArtSound/flop-0.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-29"
+  },
+  {
+   "id": "sound-flop-1",
+   "path": "Resources/LucidArtSound/flop-1.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-29"
+  },
+  {
+   "id": "sound-flop-2",
+   "path": "Resources/LucidArtSound/flop-2.ogg",
+   "type": "sound",
+   "origin": "generated-here",
+   "author": "Lucid, made in code",
+   "license": "own work, no third-party terms",
+   "made_by": "art/sound/ship.py",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   },
+   "retrieved": "2026-12-29"
+  },
+  {
+   "id": "sound-oar-0",
+   "path": "Resources/LucidArtSound/oar-0.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s1444.html",
+   "attribution": "From water under a pontoon (1444), cut, calmed and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-oar-1",
+   "path": "Resources/LucidArtSound/oar-1.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s1444.html",
+   "attribution": "From water under a pontoon (1444), cut, calmed and leveled. Joseph SARDIN, bigsoundbank.com.",
+   "retrieved": "2026-12-25",
+   "flags": {
+    "noncommercial": false,
+    "sharealike": false,
+    "territorial": false
+   }
+  },
+  {
+   "id": "sound-oar-2",
+   "path": "Resources/LucidArtSound/oar-2.ogg",
+   "type": "sound",
+   "origin": "third-party",
+   "author": "Joseph SARDIN, bigsoundbank.com",
+   "license": "CC0 1.0",
+   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "source_url": "https://bigsoundbank.com/sound-s1444.html",
+   "attribution": "From water under a pontoon (1444), cut, calmed and leveled. Joseph SARDIN, bigsoundbank.com.",
    "retrieved": "2026-12-25",
    "flags": {
     "noncommercial": false,

@@ -46,6 +46,13 @@ namespace Lucid.Art
         /// Whether it carries the person itself just now, in its boat say: then nobody else moves them.
         public bool Afloat => Shown && place.World is IArtCarries one && one.Afloat;
 
+        /// Whether a hand is at the end of one of its oars, to row with: closing it there means the oar and nothing else.
+        public bool AtOar(Vector3 hand)
+        {
+            if (!Shown || !(place.World is Rhone river) || !river.Afloat || river.OarsOut < 1f) return false;
+            return (hand - river.Grip(0)).magnitude < 0.2f || (hand - river.Grip(1)).magnitude < 0.2f;
+        }
+
         /// One frame of building it. What is seen meanwhile keeps its own light.
         public void Rise(float dt, Transform head)
         {

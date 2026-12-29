@@ -173,7 +173,8 @@ namespace LucidArtEditor
                         place.Face(head.position);
                         Shot(camera, folder, id + "-" + name + "-" + i, 900, 900, 42f);
                     }
-                    if (top == null) continue;
+                    // A frog is all of one piece: its face is looked at around the middle of the whole of it.
+                    if (top == null) { top = one; over = bounds.center - one.position; }
                     // Its face, near enough to see the eyes: from the front, half to the side, and from the side.
                     var face = new Bounds(top.position, Vector3.zero);
                     foreach (var r in top.GetComponentsInChildren<Renderer>()) face.Encapsulate(r.bounds);
@@ -184,6 +185,19 @@ namespace LucidArtEditor
                         head.LookAt(top.position + over);
                         place.Face(head.position);
                         Shot(camera, folder, id + "-" + name + "-face-" + turn, 900, 900, 42f);
+                    }
+                    // And as its eyes close, if it can close them: the lids lie on the eye all the way, and nothing shows through them.
+                    foreach (var lids in ArtLids.All)
+                    {
+                        if (!lids.On(one)) continue;
+                        head.position = top.position + over + Quaternion.Euler(-8f, top.eulerAngles.y + 55f, 0f) * Vector3.forward * (face.extents.magnitude * 1.25f);
+                        head.LookAt(top.position + over);
+                        place.Face(head.position);
+                        foreach (var shut in new[] { 30, 60, 100 })
+                        {
+                            lids.Set(shut / 100f);
+                            Shot(camera, folder, id + "-" + name + "-shut-" + shut, 900, 900, 42f);
+                        }
                     }
                     camera.nearClipPlane = 0.05f;
                 }
@@ -1322,7 +1336,7 @@ namespace LucidArtEditor
             Say(wet == 0 && far > 4f, "three minutes: " + wet + " times out of place, the couple went " + far.ToString("0.0") + " m");
         }
 
-        /// Into the boat, once around the river, somewhere by a press on the water, and home.
+        /// Past the two on foot, over the plank and into the boat, rowed to the middle, by hand, home, and somewhere by a press on the water.
         static void RiverSailed(ArtPlace place, ArtScene data, ArtContext ctx, Camera camera, string folder)
         {
             var world = (Rhone)place.World;
@@ -1343,40 +1357,155 @@ namespace LucidArtEditor
                 Shot(camera, folder, data.id + "-" + name, 1600, 1200, wide);
                 ctx.deltaTime = 1f / 72f;
             }
-            Board();
-            Say(world.Afloat && world.Moored, "aboard, and still tied up");
-            float high = head.position.y, sway = 0f, fast = 0f, jolt = 0f, off = 0f, turned = 0f, most = 0f;
+            // On foot: down on the bank, past the two out walking, over the plank and into the boat, all with the stick.
+            foreach (var v in data.viewpoints) if (v.id == "bank") place.Go(v, ctx);
+            head.localPosition = new Vector3(0f, data.Layout("eye_height"), 0f);
+            ctx.deltaTime = 1f / 72f;
+            place.Tick(ctx);
             Vector3 was = head.position, went = Vector3.zero;
-            var facing = head.rotation;
-            var shots = 0;
-            var t = 0f;
-            for (; t < 260f && (t < 10f || !world.Moored); t += 1f / 72f)
+            float walked = 0f, drop = 0f, met = 0f, near = 99f, longest = 0f;
+            var crossed = false;
+            void Toward(Vector3 at, float until, float push)
             {
-                place.Tick(ctx);
-                var by = (head.position - was) * 72f;
-                was = head.position;
-                fast = Mathf.Max(fast, by.magnitude);
-                jolt = Mathf.Max(jolt, (by - went).magnitude * 72f);
-                went = by;
-                sway = Mathf.Max(sway, Mathf.Abs(head.position.y - high));
-                turned = Mathf.Max(turned, Quaternion.Angle(facing, head.rotation));
-                var under = place.Root.InverseTransformPoint(head.position) - world.Spot;
-                off = Mathf.Max(off, new Vector2(under.x, under.z).magnitude);
-                most = Mathf.Max(most, world.Reflects);
-                if (shots == 0 && t > 70f || shots == 1 && t > 110f)
+                for (var k = 0; k < 72 * 40 && !world.Afloat; k++)
                 {
-                    shots++;
-                    Look("afloat-ahead-" + shots, 0f, -8f, 95f);
-                    Look("afloat-stars-" + shots, 10f, -38f, 95f);
-                    Look("afloat-down-" + shots, 330f, -62f, 95f);
-                    Look("afloat-behind-" + shots, 180f, -6f, 95f);
-                    Look("afloat-boat-" + shots, 90f, -40f, 95f);
-                    head.rotation = facing;
+                    var from = ArtWalk.Feet(ctx);
+                    var gap = new Vector3(at.x - from.x, 0f, at.z - from.z);
+                    if (gap.magnitude < until) return;
+                    head.rotation = Quaternion.LookRotation(gap);
+                    ctx.walk = new Vector2(0f, push);
+                    place.Tick(ctx);
+                    walked += 1f / 72f;
+                    crossed |= world.OnTheWay;
+                    met = Mathf.Max(met, world.CoupleSees);
+                    near = Mathf.Min(near, (place.Root.InverseTransformPoint(ArtWalk.Feet(ctx)) - world.Couple).magnitude);
+                    drop = Mathf.Max(drop, Mathf.Abs(head.position.y - was.y));
+                    longest = Mathf.Max(longest, (head.position - was).magnitude);
                     was = head.position;
                 }
             }
-            Say(world.Moored && world.Afloat, "around the river and home again in " + t.ToString("0") + " s");
-            Say(fast < 0.8f && jolt < 0.6f, "at most " + fast.ToString("0.00") + " m/s, gathered at " + jolt.ToString("0.00") + " m/s2");
+            Toward(place.Root.TransformPoint(world.Couple + new Vector3(-1.7f, 0f, 0.4f)), 0.2f, 1f);
+            var fromThem = near;
+            Toward(place.Root.TransformPoint(new Vector3(-1.35f, 0f, 14.6f)), 0.3f, 1f);
+            Look("plank", 0f, -14f, 80f);
+            Toward(place.Root.TransformPoint(world.PlankFoot), 0.12f, 1f);
+            Toward(place.Root.TransformPoint(world.Spot), 0.05f, 1f);
+            ctx.walk = Vector2.zero;
+            for (var k = 0; k < 72; k++) place.Tick(ctx);
+            Say(crossed && world.Afloat && world.Moored, "one walks past the two and over the plank into the boat in " + walked.ToString("0") + " s");
+            Say(met > 0.5f && fromThem > 1f && fromThem < 2.6f, "passing " + fromThem.ToString("0.0") + " m from them, they look up: " + met.ToString("0.00"));
+            Say(longest < 0.035f && drop < 0.02f, "with no jolt on the way: at most " + (longest * 100f).ToString("0.0") + " cm in a frame, " + (drop * 100f).ToString("0.0") + " of them up or down");
+            var turnedBack = (place.Root.InverseTransformPoint(ArtWalk.Feet(ctx)) - world.Spot).magnitude;
+            Say(turnedBack < 0.15f, "and stands at the spot: " + turnedBack.ToString("0.00") + " m off");
+            head.rotation = Quaternion.LookRotation(place.Root.TransformDirection(new Vector3(0.6f, 0f, -0.8f)));
+            ctx.walk = Vector2.up;
+            for (var k = 0; k < 72 * 8; k++) { if (k > 72 * 2) head.rotation = Quaternion.LookRotation(place.Root.TransformDirection(new Vector3(0.24f, 0f, -0.97f))); place.Tick(ctx); }
+            ctx.walk = Vector2.zero;
+            place.Tick(ctx);
+            var back_ = place.Root.InverseTransformPoint(ArtWalk.Feet(ctx));
+            Say(!world.Afloat && !world.OnTheWay && world.Open(back_.x, back_.z), "a push toward the bank takes one ashore again: " + back_);
+            // Halfway over the plank, two steps to the side in one's own room: out over the water, and still on the way aboard.
+            Toward(place.Root.TransformPoint(world.PlankFoot), 0.12f, 1f);
+            var plank = world.Spot - world.PlankFoot;
+            for (var k = 0; k < 72 * 6 && (place.Root.InverseTransformPoint(ArtWalk.Feet(ctx)) - world.PlankFoot).magnitude < 1.4f; k++) { head.rotation = Quaternion.LookRotation(place.Root.TransformDirection(new Vector3(plank.x, 0f, plank.z))); ctx.walk = Vector2.up; place.Tick(ctx); }
+            ctx.walk = Vector2.zero;
+            place.Tick(ctx);
+            var on_ = world.OnTheWay;
+            head.position += place.Root.TransformDirection(new Vector3(-1.1f, 0f, -0.2f));
+            for (var k = 0; k < 36; k++) place.Tick(ctx);
+            on_ &= world.OnTheWay;
+            for (var k = 0; k < 72 * 12 && !world.Afloat; k++) { ctx.walk = Vector2.up; place.Tick(ctx); }
+            ctx.walk = Vector2.zero;
+            place.Tick(ctx);
+            Say(on_ && world.Afloat, "a step off the plank in one's own room leaves nobody in the river");
+            Board();
+            Say(world.Afloat && world.Moored, "aboard, and still tied up");
+            float high = head.position.y, sway = 0f, fast = 0f, jolt = 0f, off = 0f, turned = 0f, most = 0f, still = 0f;
+            var facing = head.rotation;
+            var shots = 0;
+            var dips = 0;
+            var wet = false;
+            was = head.position;
+            went = Vector3.zero;
+            var t = 0f;
+            void Ride(System.Func<bool> until, float limit)
+            {
+                for (t = 0f; t < limit && !until(); t += 1f / 72f)
+                {
+                    place.Tick(ctx);
+                    var by = (head.position - was) * 72f;
+                    was = head.position;
+                    fast = Mathf.Max(fast, by.magnitude);
+                    jolt = Mathf.Max(jolt, (by - went).magnitude * 72f);
+                    went = by;
+                    sway = Mathf.Max(sway, Mathf.Abs(head.position.y - high));
+                    turned = Mathf.Max(turned, Quaternion.Angle(facing, head.rotation));
+                    var under = place.Root.InverseTransformPoint(head.position) - world.Spot;
+                    off = Mathf.Max(off, new Vector2(under.x, under.z).magnitude);
+                    most = Mathf.Max(most, world.Reflects);
+                    var dips_ = place.Root.InverseTransformPoint(world.BladeOf(0)).y < Rhone.WaterHeight;
+                    if (dips_ && !wet) dips++;
+                    wet = dips_;
+                }
+            }
+            void Around(string at)
+            {
+                Look(at + "-ahead", 0f, -8f, 95f);
+                Look(at + "-stars", 10f, 34f, 95f);
+                Look(at + "-down", 330f, -62f, 95f);
+                Look(at + "-behind", 180f, -6f, 95f);
+                Look(at + "-boat", 90f, -40f, 95f);
+                head.rotation = facing;
+                was = head.position;
+            }
+            Ride(() => t > 3.5f, 9f);
+            Say(world.OarsOut > 0.99f && world.Moored, "the oars are out before she leaves");
+            Look("afloat-oars", 275f, -38f, 95f);
+            head.rotation = facing;
+            Ride(() => t > 30f, 40f);
+            Around("rowed");
+            Ride(() => !world.Moored && world.Sails < 0.005f && t > 5f, 150f);
+            var mid = new Vector2(world.Spot.x - 2f, world.Spot.z - 51f).magnitude;
+            Say(mid < 0.2f, "she is rowed to the middle of the river, " + (34f + t).ToString("0") + " s from the bank, " + mid.ToString("0.00") + " m off it, with " + dips + " strokes");
+            Say(dips > 10, "the oars dip all the way");
+            Ride(() => t > 30f, 40f);
+            for (var k = 0; k < 72 * 60; k++) { place.Tick(ctx); still = Mathf.Max(still, world.Sails); }
+            Say(still < 0.001f && !world.Moored, "and lies still there for as long as one likes");
+            was = head.position;
+            Around("middle");
+            // A hand on an oar, drawn to and fro: she goes where one looks, faster than by herself.
+            var sat = new Vector2(world.Spot.x, world.Spot.z);
+            var own = fast;
+            head.rotation = place.Root.rotation * Quaternion.Euler(0f, 20f, 0f);
+            facing = head.rotation;
+            var grip = world.Grip(1);
+            for (var k = 0; k < 72 * 14; k++)
+            {
+                // The hand rides in the boat, as the person's does.
+                var with = place.Root.TransformPoint(world.Spot);
+                if (k == 0) grip -= with;
+                var a = k / 72f * 2.2f;
+                ctx.right = new ArtHand { tracked = true, grip = k < 5 ? 0f : 1f, rotation = Quaternion.identity, position = k < 12 ? world.Grip(1) : with + grip + head.forward * (0.20f * Mathf.Sin(a)) + Vector3.up * (0.09f * Mathf.Cos(a)) };
+                Ride(() => t > 0f, 1f / 72f);
+                if (k == 72 * 9) { Look("rowing-hand", 45f, -30f, 95f); head.rotation = facing; was = head.position; }
+            }
+            var rowed = new Vector2(world.Spot.x, world.Spot.z) - sat;
+            Say(rowed.magnitude > 5f && Vector2.Angle(rowed, new Vector2(Mathf.Sin(20f * Mathf.Deg2Rad), Mathf.Cos(20f * Mathf.Deg2Rad))) < 25f, "a hand on an oar rows her where one looks: " + rowed.magnitude.ToString("0.0") + " m");
+            ctx.right = default;
+            head.rotation = facing = place.Root.rotation;
+            Ride(() => t > 0.1f, 1f);
+            // And home, by a press near the bank.
+            var bank = place.Root.TransformPoint(new Vector3(-2.2f, Rhone.WaterHeight, 21.4f));
+            ctx.pointing = ctx.select = true;
+            ctx.pointerOrigin = head.position;
+            ctx.pointerDirection = (bank - head.position).normalized;
+            place.Tick(ctx);
+            ctx.pointing = ctx.select = false;
+            was = head.position;
+            var slow = fast;
+            Ride(() => world.Moored, 260f);
+            Say(world.Moored && world.Afloat, "a press near the bank brings her home in " + t.ToString("0") + " s");
+            Say(own < 0.8f && slow < 1.1f && jolt < 0.6f, "at most " + own.ToString("0.00") + " m/s by herself and " + slow.ToString("0.00") + " rowed, gathered at " + jolt.ToString("0.00") + " m/s2");
             Say(sway < 0.01f && turned < 0.1f, "the eyes stay level: " + (sway * 1000f).ToString("0") + " mm up or down, turned " + turned.ToString("0.0") + " degrees");
             Say(off < 0.05f, "she stays under the feet: " + (off * 100f).ToString("0.0") + " cm");
             Say(most > 0.99f, "the stars came onto the water: " + most.ToString("0.00"));
@@ -1469,6 +1598,67 @@ namespace LucidArtEditor
                     head.rotation = Quaternion.Euler(Mathf.Lerp(-4f, 0f, k), Mathf.Lerp(40f, -18f, Mathf.SmoothStep(0f, 1f, k)), 0f);
                     Next(84f);
                 }
+            }
+            if (film == "row" || film == "row-out")
+            {
+                // One visit as one would make it: along the bank, past the two, over the plank, out to the middle, and then only looking.
+                // In two halves: Unity once crashed after some 1780 pictures drawn in one run.
+                var out_ = film == "row-out";
+                var looks = Quaternion.identity;
+                bool shown = true, cut = false;
+                Stand(new Vector3(0.3f, 0f, 5.2f), 1.62f);
+                void On(Vector3 look, float ease, float wide)
+                {
+                    var want = Quaternion.LookRotation(look - head.position);
+                    looks = ease <= 0f ? want : Quaternion.Slerp(looks, want, ease);
+                    head.rotation = looks;
+                    ctx.deltaTime = 1f / 30f;
+                    place.Tick(ctx);
+                    Physics.Simulate(1f / 30f);
+                    if (shown) { if (out_ == cut) Shot(camera, folder, "clip-" + frame.ToString("0000"), 1280, 960, wide, false); frame++; }
+                }
+                // Walked as the stick walks, whichever way one looks meanwhile.
+                void Go(Vector3 at, float until, float push, System.Func<Vector3> look, float ease)
+                {
+                    for (var i = 0; i < 900 && !world.Afloat; i++)
+                    {
+                        var from = ArtWalk.Feet(ctx);
+                        var gap = new Vector3(at.x - from.x, 0f, at.z - from.z);
+                        if (gap.magnitude < until) break;
+                        var way = Quaternion.Inverse(Quaternion.Euler(0f, head.eulerAngles.y, 0f)) * gap.normalized;
+                        ctx.walk = new Vector2(way.x, way.z) * push;
+                        On(look(), ease, 78f);
+                    }
+                    ctx.walk = Vector2.zero;
+                }
+                var two = world.Couple;
+                Vector3 Faces() => world.Couple + Vector3.up * 1.45f;
+                On(Faces(), 0f, 78f);
+                Go(new Vector3(two.x - 1.65f, 0f, two.z - 1.2f), 0.2f, 0.75f, Faces, 0.05f);
+                for (var i = 0; i < 45; i++) On(Faces(), 0.06f, 78f);
+                var boat = new Vector3(-1.8f, Rhone.WaterHeight + 1.0f, 22f);
+                Go(new Vector3(two.x - 2.6f, 0f, two.z + 2.2f), 0.25f, 0.75f, () => boat, 0.035f);
+                Go(new Vector3(-1.35f, 0f, 14.8f), 0.3f, 0.8f, () => boat, 0.05f);
+                Go(world.PlankFoot, 0.12f, 0.75f, () => new Vector3(-1.7f, Rhone.WaterHeight + 0.5f, 21.2f), 0.05f);
+                Go(world.Spot, 0.05f, 0.8f, () => new Vector3(-2.6f, Rhone.WaterHeight + 0.4f, 23.5f), 0.04f);
+                Say(world.Afloat, "the film walks aboard");
+                Vector3 Way(float yaw, float up) => head.position + Quaternion.Euler(-up, yaw, 0f) * Vector3.forward * 9f;
+                // The oars come out, she leaves; back over the shoulder to the two on the bank.
+                for (var i = 0; i < 150; i++) On(Way(285f, -28f), 0.05f, 84f);
+                for (var i = 0; i < 150; i++) On(Way(300f, -12f), 0.035f, 84f);
+                for (var i = 0; i < 130; i++) On(world.Couple + Vector3.up * 1.2f, 0.035f, 80f);
+                for (var i = 0; i < 170; i++) On(Way(325f, 2f), 0.035f, 84f);
+                // The rest of the way out, unseen.
+                Debug.Log("LUCID film cut " + frame);
+                shown = false;
+                for (var i = 0; i < 30 * 200 && (world.Sails > 0.55f || i < 60); i++) On(Way(20f, -16f), 0.05f, 84f);
+                shown = cut = true;
+                if (!out_) return;
+                for (var i = 0; i < 200; i++) On(Way(20f, -14f), 0.04f, 84f);
+                // In the middle: all the way around, then up, and down into the stars on the water.
+                for (var i = 0; i < 420; i++) On(Way(20f + 360f * Mathf.SmoothStep(0f, 1f, i / 419f), 3f), 0.12f, 84f);
+                for (var i = 0; i < 240; i++) On(Way(10f - 10f * i / 239f, Mathf.Lerp(3f, 52f, Mathf.SmoothStep(0f, 1f, i / 150f))), 0.08f, 84f);
+                for (var i = 0; i < 230; i++) On(Way(0f, Mathf.Lerp(52f, -26f, Mathf.SmoothStep(0f, 1f, i / 170f))), 0.08f, 84f);
             }
             if (film == "sky")
             {
