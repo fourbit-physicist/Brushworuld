@@ -18,8 +18,8 @@ Two things to try first:
 
 ## See it
 
-[The film](docs/film.mp4) goes through all twelve worlds in two and a half minutes. Below are thirty seconds in each, with sound:
-click a picture to open its video.
+**[The gallery page](https://fourbit-physicist.github.io/Brushworuld/)** plays the film, all twelve worlds in two and a half minutes, and
+thirty seconds in each. The same videos are below: click a picture to open one.
 
 | [![Out on the Rhône](docs/clips/rhone-boat.jpg)](docs/clips/rhone-boat.mp4)<br>Out on the Rhône | [![The Starry Night](docs/clips/starry-night.jpg)](docs/clips/starry-night.mp4)<br>The Starry Night | [![Café Terrace at Night](docs/clips/cafe-terrace.jpg)](docs/clips/cafe-terrace.mp4)<br>Café Terrace at Night |
 | :---: | :---: | :---: |
